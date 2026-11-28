@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-11-28T23:06:25Z",
+  "checkedAt": "2026-11-28T23:07:10Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "e2d12e7b6633c2665c25fe24c74d17e32894b1a2",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-11-28T1543-Texas.json",
+      "sha": "e2221c55d16ba5c6ea1033a3f3ca150673df4edb",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-11-28T21:46:44Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "7cddd08129aab1e5530c7c6a49678949399835b0",
+      "baselineReadmeSha": "97338a9fe4a3b8414dd247ae99638f2e43de76b3",
+      "latestReadmeCommit": "0b6dac537d2f43ce8000f9bda75fba6a993855b9",
+      "latestRawCommit": "0a6c22c77fddd7a7f6788713b7c693662864f7b5",
+      "rawCommitsInspected": [
+        "c9b90992d5a2c427239840fc126e9db9a7ef8729"
+      ],
+      "rawCommitsUninspected": [
+        "35533e8691c947c94b94078df99b3478f42852c4",
+        "cdc2a18b7ce40715d9d0697565041362ac14d4be",
+        "36b93182d622dacdc7be77475ce025b03f556947",
+        "ca74bdf6f83c2464bc22d859aea49ee5f0198795",
+        "2481f57dbe4931e54be6720c7018963767a9d088",
+        "aaea55fd0f076c1d14a10da933f7721921db39da",
+        "1cd47173bac98db8ac9d5607f8ee60f5c9f73ddf",
+        "3b7e18aba9c3d2e65b08957873d598eb589779d3",
+        "312c0f79f413d46095930423c9196200f67d1e79",
+        "85ef9c08c45a76f29f347072f15232930aabeff3",
+        "f48176217cd23469563bf776474cf1a983e7f09d",
+        "61603fe2a34393ac280e70933bc24390970ddaf2",
+        "eda06af5ce90b8d03fb1b9a0354b29908bb479ef",
+        "6c475490e38ea4b8a7c648eba73461808991505d",
+        "2c54db493e22df5f876f4e5d22cd1e7da2ce4910",
+        "7ea9fa88c51f87104fbe990a6f0725109328d659",
+        "d2616170a73b2aa43200e231e12874e97e0b112b",
+        "eef7f8a1f8c46f8aa32b059275329f50743a1b13",
+        "b463bd1567625fb6ff6ddfe73e41f7e58bfd5258",
+        "3895460b745f3807a0111935c428317f5e3d5ce2",
+        "5f654614affbd0fc4b1ae53547be882d66e0e5b9",
+        "6a6d1084f83015b25c1336aaac09f2f1f3141982",
+        "c2bb6c5f9414aba5eb3ee16ff327c22d2dc7de28",
+        "3ea093984ee0f6d8c8783af0e417cd8b0f4a7009",
+        "97197b465d12480d35df633c1449a84f83ab2015",
+        "eb995ab03995beb1b4b0a27247f2dcb5c484c7b0",
+        "e751029bcae7d743d46773a3e0394b536861e781",
+        "39a1f5cbc4d7a4ecfb7247f0c444e3e7df7d5e83",
+        "9b6f9814c44d80fc8cbabc28b1d24959832703a7",
+        "6a568f16d1f839690b49eb4df5fc4daf9d429c55",
+        "043f8f9125cddb6d7cbd1181cfc3f90ea7455559",
+        "fb989cf9d34c8a299c42a1d7b12f17f16decc005",
+        "5a6b6da9fdee1a79225726b65709513e3065c292",
+        "6a3f004ddd4c71d5f5ce0dfecb4e3babd7673c05",
+        "1015ec7a2bef52f4faa9909416687d72569696af",
+        "99e1e5d0490c7a8d1fa23e1253a49bfbe3a9a5c4",
+        "5c52439b4a1a47cedc45dc2b0f2a791ad5e7efbb",
+        "6a2c76b01104f79b741ca43133e72e55e7b63347",
+        "cc84921bf36afb555eb170eb5f83977697cf23d7",
+        "b8cee054afe65d3e87e5cc3572a374158170ab7c",
+        "bab0be53e8d9b42055fe780b9112e19f9f0c47fc",
+        "1857786747660f445d8daf9202eca5ccd50136e1",
+        "066240ac5e7ced58dfd58572bd3959d29c9fee03",
+        "bc3b953a42c490cde16d3b9f53c38dd513ac0edf",
+        "fb44bb7514cf75c9f86ba3aa59d4a441ba9efea2",
+        "0a6c22c77fddd7a7f6788713b7c693662864f7b5"
+      ],
+      "metroDelta": {
+        "before": 33,
+        "after": 33,
+        "added": [],
+        "removed": []
+      },
+      "result": "33 metro URLs unchanged. Readable raw patch removes54already-inactive records,zero added lines; only metro object Dell hardware SystemsDevelopmentEngineer1 alreadyinactive. No official closure inferred.2new raw commits null diff/files twice, retained."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "readmeSha": "64f563ee17679115c119be412864aca22984fba2",
+      "baselineReadmeSha": "7c3fba23c7b5c7ac9070043ee4661370f1c7cc90",
+      "latestCommit": "5c05719c16de835b26a2efd77c959829207ba639",
+      "delta": {
+        "before": 490,
+        "after": 496,
+        "added": [
+          [
+            "https://lifeattiktok.com/search/7668582542044072245",
+            "| **TikTok** | Software Engineer Graduate (Data Arch - E-commerce) - 2027 Start | Seattle, Washington, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7668582542044072245) |"
+          ],
+          [
+            "https://lifeattiktok.com/search/7674029284265838853",
+            "| **TikTok** | Software Engineer - TikTok Search Engine | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7674029284265838853) |"
+          ],
+          [
+            "https://lifeattiktok.com/search/7626968373985429765",
+            "| **TikTok** | Software Engineer, AI Agent | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7626968373985429765) |"
+          ],
+          [
+            "https://lifeattiktok.com/search/7675829388634392837",
+            "| **TikTok** | Software Engineer Graduate (TikTok Search Data Infra) - 2027 Start | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7675829388634392837) |"
+          ],
+          [
+            "https://lifeattiktok.com/search/7668724383120804149",
+            "| **TikTok** | Software Engineer Graduate (Ads Signal & Measurement) - 2027 Start | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7668724383120804149) |"
+          ],
+          [
+            "https://lifeattiktok.com/search/7639632990934960389",
+            "| **TikTok** | Software Engineer, Pangle - SIA | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7639632990934960389) |"
+          ],
+          [
+            "https://lifeattiktok.com/search/7231665935751940413",
+            "| **TikTok** | Software Engineer, Ads Integrity | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7231665935751940413) |"
+          ],
+          [
+            "https://lifeattiktok.com/search/7280570149262117179",
+            "| **TikTok** | Software Engineer - Infrastructure, TikTok Search Engine | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7280570149262117179) |"
+          ],
+          [
+            "https://lifeattiktok.com/search/7527441329384147208",
+            "| **TikTok** | Software Engineer Graduate (Data Arch - Data Ecosystem ) - 2026 (PhD) | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7527441329384147208) |"
+          ],
+          [
+            "https://vitaverstaffing.catsone.com/careers/5543-General/jobs/16876504",
+            "| **Vitaver and Associates** | Data Scientist (onsite) | Oklahoma City, OK | **1d** | [Apply](https://vitaverstaffing.catsone.com/careers/5543-General/jobs/16876504) |"
+          ],
+          [
+            "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Scientist--HYBRID-_R100103423",
+            "| **Umiami** | Data Scientist (HYBRID) | Miami, FL | **1d** | [Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Scientist--HYBRID-_R100103423) |"
+          ]
+        ],
+        "removed": [
+          [
+            "https://careers-mercuryinsurance.icims.com/jobs/7485/job?in_iframe=1",
+            "| **Mercury** | AI Engineer I | California, United States | **5d** | [Apply](https://careers-mercuryinsurance.icims.com/jobs/7485/job?in_iframe=1) |"
+          ],
+          [
+            "https://ats.rippling.com/free-market-health/jobs/23d56451-04d9-48e8-8872-4e97c313a230",
+            "| **Free Market Health's** | AI Engineer I | Pittsburgh, PA | 9d | [Apply](https://ats.rippling.com/free-market-health/jobs/23d56451-04d9-48e8-8872-4e97c313a230) |"
+          ],
+          [
+            "https://careers-here.icims.com/jobs/85071/data-scientist/job",
+            "| **HERE Technologies** | Data Scientist | Chicago, IL | 10d | [Apply](https://careers-here.icims.com/jobs/85071/data-scientist/job) |"
+          ],
+          [
+            "https://careers.cdmsmith.com/jobs/4994?icims=1&lang=en-us",
+            "| **[CDM Smith](https://simplify.jobs/c/CDM-Smith)** | Artificial Intelligence/Machine Learning Developer | Fairfax, VA | 11d | [Apply](https://careers.cdmsmith.com/jobs/4994?icims=1&lang=en-us) |"
+          ],
+          [
+            "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
+            "| **General Motors** | Machine Learning Systems Engineer - Data Labeling Engineering | Sunnyvale, CA | 23d | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939) |"
+          ]
+        ]
+      },
+      "result": "490 to496 Apply URLs;11added,5removed. Added9TikTok WA/CA plus Vitaver Oklahoma and Umiami Florida; all outsideTexas. No relevant new metro lead."
+    },
+    "otherSources": [
+      "Fresh Dallas/Austin2027AI/DS web discovery; official Accenture JD and Booz exactURL/search rechecked; deployed city URLs attempted."
+    ],
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 2,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "previously-seen-unverified",
+        "id": "Accenture-R00372691",
+        "source": "https://www.accenture.com/us-en/careers/jobdetails?id=R00372691_en",
+        "result": "Official JD/Apply available,Austin/IrvingFTearlycareer,BachelorbyJune2027,academic/internprojects accepted,no numericminimum. Fullstack/APIclientdelivery usingAItools,agentexposurepreferred. No visa sponsorship now/future statement doesnotverifyOPT-STEM. PostMay2027start,Texaspay,travel/projectallocation and clearRyanupgrade remain unverified. Otherstatespayranges notTexasoffer."
+      },
+      {
+        "classification": "previously-seen-unverified",
+        "id": "Booz-R0253516",
+        "source": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University--Data-Scientist_R0253516",
+        "result": "ExactofficialURL inaccessible;stronger officialdomainsearch returned distinctR0253519MLand unrelatedroles,not exactR0253516. Cannotconfirm expandedTexaslocations/liveopening/experience/OPT-STEM/start/duties. Keep pending;do notmergeotherreqs."
+      }
+    ],
+    "coverage": "Incremental,not exhaustive335-record/allATSrevalidation. Full main jobs.json,citysources,latestaudit/recentcommits,both upstreamREADME baselines/current read.46rawupstream deltas and2candidateverifications retained,distinctfrompendingGitHubwrites. PublishedURLs inaccessible,sourcepages readable. .github/workflows NOT_FOUND onreadablemain;Pagesdeploynotjobdiscovery. Companyexclusions,applicationstatuses,JDarchives preserved;no scraper created."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "write-pending-verification",
+    "synced": false,
+    "pending": [
+      "Verify independent audit creation and commit readback"
+    ],
+    "pendingVerification": [
+      "35533e8691c947c94b94078df99b3478f42852c4",
+      "cdc2a18b7ce40715d9d0697565041362ac14d4be",
+      "36b93182d622dacdc7be77475ce025b03f556947",
+      "ca74bdf6f83c2464bc22d859aea49ee5f0198795",
+      "2481f57dbe4931e54be6720c7018963767a9d088",
+      "aaea55fd0f076c1d14a10da933f7721921db39da",
+      "1cd47173bac98db8ac9d5607f8ee60f5c9f73ddf",
+      "3b7e18aba9c3d2e65b08957873d598eb589779d3",
+      "312c0f79f413d46095930423c9196200f67d1e79",
+      "85ef9c08c45a76f29f347072f15232930aabeff3",
+      "f48176217cd23469563bf776474cf1a983e7f09d",
+      "61603fe2a34393ac280e70933bc24390970ddaf2",
+      "eda06af5ce90b8d03fb1b9a0354b29908bb479ef",
+      "6c475490e38ea4b8a7c648eba73461808991505d",
+      "2c54db493e22df5f876f4e5d22cd1e7da2ce4910",
+      "7ea9fa88c51f87104fbe990a6f0725109328d659",
+      "d2616170a73b2aa43200e231e12874e97e0b112b",
+      "eef7f8a1f8c46f8aa32b059275329f50743a1b13",
+      "b463bd1567625fb6ff6ddfe73e41f7e58bfd5258",
+      "3895460b745f3807a0111935c428317f5e3d5ce2",
+      "5f654614affbd0fc4b1ae53547be882d66e0e5b9",
+      "6a6d1084f83015b25c1336aaac09f2f1f3141982",
+      "c2bb6c5f9414aba5eb3ee16ff327c22d2dc7de28",
+      "3ea093984ee0f6d8c8783af0e417cd8b0f4a7009",
+      "97197b465d12480d35df633c1449a84f83ab2015",
+      "eb995ab03995beb1b4b0a27247f2dcb5c484c7b0",
+      "e751029bcae7d743d46773a3e0394b536861e781",
+      "39a1f5cbc4d7a4ecfb7247f0c444e3e7df7d5e83",
+      "9b6f9814c44d80fc8cbabc28b1d24959832703a7",
+      "6a568f16d1f839690b49eb4df5fc4daf9d429c55",
+      "043f8f9125cddb6d7cbd1181cfc3f90ea7455559",
+      "fb989cf9d34c8a299c42a1d7b12f17f16decc005",
+      "5a6b6da9fdee1a79225726b65709513e3065c292",
+      "6a3f004ddd4c71d5f5ce0dfecb4e3babd7673c05",
+      "1015ec7a2bef52f4faa9909416687d72569696af",
+      "99e1e5d0490c7a8d1fa23e1253a49bfbe3a9a5c4",
+      "5c52439b4a1a47cedc45dc2b0f2a791ad5e7efbb",
+      "6a2c76b01104f79b741ca43133e72e55e7b63347",
+      "cc84921bf36afb555eb170eb5f83977697cf23d7",
+      "b8cee054afe65d3e87e5cc3572a374158170ab7c",
+      "bab0be53e8d9b42055fe780b9112e19f9f0c47fc",
+      "1857786747660f445d8daf9202eca5ccd50136e1",
+      "066240ac5e7ced58dfd58572bd3959d29c9fee03",
+      "bc3b953a42c490cde16d3b9f53c38dd513ac0edf",
+      "fb44bb7514cf75c9f86ba3aa59d4a441ba9efea2",
+      "0a6c22c77fddd7a7f6788713b7c693662864f7b5"
+    ],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-11-28T21:46:44Z",
+    "consecutiveWriteFailures": 0
+  }
+}
