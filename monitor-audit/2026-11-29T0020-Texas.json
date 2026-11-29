@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-11-29T06:20:22Z",
+  "checkedAt": "2026-11-29T06:20:45Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "39a8a37bd6bef44361c606cb83063975df3a9c62",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-11-28T2341-Texas.json",
+      "sha": "6643bba0baa77d320a59269c3f1ad374e555a028",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-11-29T05:42:32Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "6a310007150166349e5ef4c2045b630112aeaacf",
+      "baselineReadmeSha": "c928f6e994a7683c2aef87fbe79672f53552ac49",
+      "latestReadmeCommit": "007300ec9c2ba2cc205e84c414de8be5dabfb84f",
+      "latestRawCommit": "f39bdc3605168b976405d865fd1e5724f28fb8a3",
+      "rawCommitsInspected": [
+        "f39bdc3605168b976405d865fd1e5724f28fb8a3"
+      ],
+      "rawCommitsUninspected": [
+        "35533e8691c947c94b94078df99b3478f42852c4",
+        "cdc2a18b7ce40715d9d0697565041362ac14d4be",
+        "36b93182d622dacdc7be77475ce025b03f556947",
+        "ca74bdf6f83c2464bc22d859aea49ee5f0198795",
+        "2481f57dbe4931e54be6720c7018963767a9d088",
+        "aaea55fd0f076c1d14a10da933f7721921db39da",
+        "1cd47173bac98db8ac9d5607f8ee60f5c9f73ddf",
+        "3b7e18aba9c3d2e65b08957873d598eb589779d3",
+        "312c0f79f413d46095930423c9196200f67d1e79",
+        "85ef9c08c45a76f29f347072f15232930aabeff3",
+        "f48176217cd23469563bf776474cf1a983e7f09d",
+        "61603fe2a34393ac280e70933bc24390970ddaf2",
+        "eda06af5ce90b8d03fb1b9a0354b29908bb479ef",
+        "6c475490e38ea4b8a7c648eba73461808991505d",
+        "2c54db493e22df5f876f4e5d22cd1e7da2ce4910",
+        "7ea9fa88c51f87104fbe990a6f0725109328d659",
+        "d2616170a73b2aa43200e231e12874e97e0b112b",
+        "eef7f8a1f8c46f8aa32b059275329f50743a1b13",
+        "b463bd1567625fb6ff6ddfe73e41f7e58bfd5258",
+        "3895460b745f3807a0111935c428317f5e3d5ce2",
+        "5f654614affbd0fc4b1ae53547be882d66e0e5b9",
+        "6a6d1084f83015b25c1336aaac09f2f1f3141982",
+        "c2bb6c5f9414aba5eb3ee16ff327c22d2dc7de28",
+        "3ea093984ee0f6d8c8783af0e417cd8b0f4a7009",
+        "97197b465d12480d35df633c1449a84f83ab2015",
+        "eb995ab03995beb1b4b0a27247f2dcb5c484c7b0",
+        "e751029bcae7d743d46773a3e0394b536861e781",
+        "39a1f5cbc4d7a4ecfb7247f0c444e3e7df7d5e83",
+        "9b6f9814c44d80fc8cbabc28b1d24959832703a7",
+        "6a568f16d1f839690b49eb4df5fc4daf9d429c55",
+        "043f8f9125cddb6d7cbd1181cfc3f90ea7455559",
+        "fb989cf9d34c8a299c42a1d7b12f17f16decc005",
+        "5a6b6da9fdee1a79225726b65709513e3065c292",
+        "6a3f004ddd4c71d5f5ce0dfecb4e3babd7673c05",
+        "1015ec7a2bef52f4faa9909416687d72569696af",
+        "99e1e5d0490c7a8d1fa23e1253a49bfbe3a9a5c4",
+        "5c52439b4a1a47cedc45dc2b0f2a791ad5e7efbb",
+        "6a2c76b01104f79b741ca43133e72e55e7b63347",
+        "cc84921bf36afb555eb170eb5f83977697cf23d7",
+        "b8cee054afe65d3e87e5cc3572a374158170ab7c",
+        "bab0be53e8d9b42055fe780b9112e19f9f0c47fc",
+        "1857786747660f445d8daf9202eca5ccd50136e1",
+        "066240ac5e7ced58dfd58572bd3959d29c9fee03",
+        "bc3b953a42c490cde16d3b9f53c38dd513ac0edf",
+        "fb44bb7514cf75c9f86ba3aa59d4a441ba9efea2",
+        "0a6c22c77fddd7a7f6788713b7c693662864f7b5",
+        "1106568dc4a2cb2ce042a57cbac113bbfe52d15c",
+        "8494a34026afb16c7c8048b65903e820fca2df30",
+        "5e711e54aa2087a57bca8943c1d4e3c4a8adebef",
+        "d593e96800b405234d03f6b7fde9da5b25408cfd",
+        "fa9c01da5aaec9b89b47e8a93397af0ad31cb19f",
+        "d56f550e90ed404314b9789859b371f4828c1dee",
+        "7dcb48f80851b602dd326ae54c690aae2b4da9e1",
+        "8883befc3ae0ebe5d66eb85ce27e57da69875688",
+        "e5c8fc6874eb0ea1cf2a58a45c8717850bc3e788"
+      ],
+      "metroDelta": {
+        "before": 33,
+        "after": 33,
+        "added": [],
+        "removed": []
+      },
+      "result": "33 metro URLs unchanged. The new readable raw patch only deactivates L3Harris Associate Software Engineering in Yorba Linda, California. It creates no relevant Texas delta. Prior 55 unreadable raw deltas remain pending."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "readmeSha": "4b6fbd4a4d340225e150ba64170c08ba58ad91be",
+      "baselineReadmeSha": "4b6fbd4a4d340225e150ba64170c08ba58ad91be",
+      "latestCommit": "1bc9561249182843689cb523b3a86bf923377ced",
+      "result": "README and latest commit unchanged."
+    },
+    "otherSources": [
+      "Fresh Dallas/Austin 2027 graduate DS discovery; exact official Wise, Adobe and Southwest URLs rechecked; both published city URLs attempted."
+    ],
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 3,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "existing-closed-preserved",
+        "id": "Wise-jid-4490",
+        "source": "https://wise.jobs/job/graduate-data-scientist-in-austin-jid-4490",
+        "result": "Official exact page still explicitly expired. Historical JD states Austin, Bachelor/Master 2026/2027, September 6 2027 full-time start, ML/Python/SQL,114000 base. University mirror Master's/PhD version does not establish reopening or override exact archived JD. Already closed; no application/status/archive changes."
+      },
+      {
+        "classification": "existing-closed-preserved",
+        "id": "Adobe-R172085",
+        "source": "https://careers.adobe.com/us/en/job/R172085/photoshop",
+        "result": "Official exact requisition still explicitly filled. Already closed; applied state and JD archives preserved. No reopening or verified status change."
+      },
+      {
+        "classification": "existing-closed-watch-preserved",
+        "id": "Southwest-R202672885",
+        "source": "https://careers.southwestair.com/us/en/job/R-2026-72885/Associate-Data-Scientist-Direct-College-Hire",
+        "result": "Official exact URL still HTTP410 Gone. Already closed-watch; no reopening evidence or verified new status change. Prior location, experience, work authorization and duties cannot be freshly revalidated from an unavailable JD."
+      }
+    ],
+    "coverage": "Incremental check, not an exhaustive 335-record/all-ATS revalidation. Full main jobs.json, Dallas/Austin source pages, latest audit/recent commits and current upstream READMEs plus Simplify baseline read. 55 raw upstream deltas and 2 prior candidate verifications retained, distinct from pending GitHub writes. Published URLs inaccessible; main sources readable. .github/workflows returned NOT_FOUND on readable main; Pages deployment is not job discovery. Exclusions, application statuses and JD archives preserved; no scraper created."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "write-pending-verification",
+    "synced": false,
+    "pending": [
+      "Verify independent audit creation and commit readback"
+    ],
+    "pendingVerification": [
+      "35533e8691c947c94b94078df99b3478f42852c4",
+      "cdc2a18b7ce40715d9d0697565041362ac14d4be",
+      "36b93182d622dacdc7be77475ce025b03f556947",
+      "ca74bdf6f83c2464bc22d859aea49ee5f0198795",
+      "2481f57dbe4931e54be6720c7018963767a9d088",
+      "aaea55fd0f076c1d14a10da933f7721921db39da",
+      "1cd47173bac98db8ac9d5607f8ee60f5c9f73ddf",
+      "3b7e18aba9c3d2e65b08957873d598eb589779d3",
+      "312c0f79f413d46095930423c9196200f67d1e79",
+      "85ef9c08c45a76f29f347072f15232930aabeff3",
+      "f48176217cd23469563bf776474cf1a983e7f09d",
+      "61603fe2a34393ac280e70933bc24390970ddaf2",
+      "eda06af5ce90b8d03fb1b9a0354b29908bb479ef",
+      "6c475490e38ea4b8a7c648eba73461808991505d",
+      "2c54db493e22df5f876f4e5d22cd1e7da2ce4910",
+      "7ea9fa88c51f87104fbe990a6f0725109328d659",
+      "d2616170a73b2aa43200e231e12874e97e0b112b",
+      "eef7f8a1f8c46f8aa32b059275329f50743a1b13",
+      "b463bd1567625fb6ff6ddfe73e41f7e58bfd5258",
+      "3895460b745f3807a0111935c428317f5e3d5ce2",
+      "5f654614affbd0fc4b1ae53547be882d66e0e5b9",
+      "6a6d1084f83015b25c1336aaac09f2f1f3141982",
+      "c2bb6c5f9414aba5eb3ee16ff327c22d2dc7de28",
+      "3ea093984ee0f6d8c8783af0e417cd8b0f4a7009",
+      "97197b465d12480d35df633c1449a84f83ab2015",
+      "eb995ab03995beb1b4b0a27247f2dcb5c484c7b0",
+      "e751029bcae7d743d46773a3e0394b536861e781",
+      "39a1f5cbc4d7a4ecfb7247f0c444e3e7df7d5e83",
+      "9b6f9814c44d80fc8cbabc28b1d24959832703a7",
+      "6a568f16d1f839690b49eb4df5fc4daf9d429c55",
+      "043f8f9125cddb6d7cbd1181cfc3f90ea7455559",
+      "fb989cf9d34c8a299c42a1d7b12f17f16decc005",
+      "5a6b6da9fdee1a79225726b65709513e3065c292",
+      "6a3f004ddd4c71d5f5ce0dfecb4e3babd7673c05",
+      "1015ec7a2bef52f4faa9909416687d72569696af",
+      "99e1e5d0490c7a8d1fa23e1253a49bfbe3a9a5c4",
+      "5c52439b4a1a47cedc45dc2b0f2a791ad5e7efbb",
+      "6a2c76b01104f79b741ca43133e72e55e7b63347",
+      "cc84921bf36afb555eb170eb5f83977697cf23d7",
+      "b8cee054afe65d3e87e5cc3572a374158170ab7c",
+      "bab0be53e8d9b42055fe780b9112e19f9f0c47fc",
+      "1857786747660f445d8daf9202eca5ccd50136e1",
+      "066240ac5e7ced58dfd58572bd3959d29c9fee03",
+      "bc3b953a42c490cde16d3b9f53c38dd513ac0edf",
+      "fb44bb7514cf75c9f86ba3aa59d4a441ba9efea2",
+      "0a6c22c77fddd7a7f6788713b7c693662864f7b5",
+      "1106568dc4a2cb2ce042a57cbac113bbfe52d15c",
+      "8494a34026afb16c7c8048b65903e820fca2df30",
+      "5e711e54aa2087a57bca8943c1d4e3c4a8adebef",
+      "d593e96800b405234d03f6b7fde9da5b25408cfd",
+      "fa9c01da5aaec9b89b47e8a93397af0ad31cb19f",
+      "d56f550e90ed404314b9789859b371f4828c1dee",
+      "7dcb48f80851b602dd326ae54c690aae2b4da9e1",
+      "8883befc3ae0ebe5d66eb85ce27e57da69875688",
+      "e5c8fc6874eb0ea1cf2a58a45c8717850bc3e788"
+    ],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-11-29T05:42:32Z",
+    "consecutiveWriteFailures": 0
+  }
+}
