@@ -246,8 +246,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [
       "35533e8691c947c94b94078df99b3478f42852c4",
@@ -345,8 +345,11 @@
       "Booz-R0253516 expanded locations/eligibility",
       "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-11-30T03:12:21Z",
+    "lastSuccessfulWriteAt": "2026-11-30T04:27:02Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "381a39f874246896c7f3515ad1138aeb4e267420",
+      "verifiedAuditBlob": "78f6b391fd2cbcdfd8ebbf8625d87df30e25accf"
+    }
   }
 }
