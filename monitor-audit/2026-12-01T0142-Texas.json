@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-01T07:42:49Z",
+  "checkedAt": "2026-12-01T07:43:53Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "1bc25b7f3abf21c0c74f868e41a52341c7ecb30f",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-01T0022-Texas.json",
+      "sha": "bac0055495d7860d4331ac57517e0453bc5bc65e",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-01T06:24:16Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "67ba4580b9e48f7af5d58b2b002e55d5f7475a08",
+      "baselineReadmeSha": "d2370c95cc070de60c344bb0b85fcd80d6a1a4d9",
+      "latestReadmeCommit": "e7c78f2edece8e58004907e93ac4896d3cacf77b",
+      "latestRawCommit": "5574196228c65615a17497b6185d954b3445a558",
+      "rawCommitsInspected": [
+        "7f6492d21096ce422c58ec8d1dc02b9903809ea7",
+        "bff769f5b0dc0797e929854d6fa4c7386341d3c2",
+        "5574196228c65615a17497b6185d954b3445a558",
+        "aad0b8b788243bc3b5dafb5e400ed59d286d01f6",
+        "87009110640018402f6f777359e1f617c8f59e6a",
+        "905ba0f9f86c724170285678dfdfad8280e5cd27",
+        "2447103aabbb40760ebb5398c26c5531bf046737",
+        "be9ff01f8b4d9b5081d00a249b9ebe748c51d077",
+        "05bf82d5ccd15c144d7f24e0eefe462e19d47e00",
+        "2c8e9c23a3c8aa29be43a277a968d322bf8ca57c",
+        "b5d7d68daee67f81d9da3140c33a3766663dd958",
+        "1aa918c9453763617ebf880930dd655b799c9935",
+        "ff0b13f918bfbb361a4f8ad35c5fa5910a0c29e3",
+        "3bf0f7713be988be90d9b547c866ee0b968d8dee",
+        "d9de274feb93d38bdf48cf0d1dda21061f29e112",
+        "8b2cccacf02ee054af7a04bf848d525c024d5529",
+        "b4d4fc2cdbae91de005f1c6907fb85d65798f46e",
+        "bdbf1ae8fe54c565ad1e4d16353f909d991dd88f",
+        "dc9916559132187d38b4aab2b9555bf79000ce63",
+        "40cd01df2dde228c5db96ee41ca3c7f14eaa8a30",
+        "592461243c0d6334c187557dfb01ac1491677c2d",
+        "ce6ce77fcacf43063c70133852753a3509f20c86",
+        "87549305fa0095dee976ccd1c533d199ebd92dff"
+      ],
+      "rawCommitsUninspected": [
+        "01a0b6c0e2c4700aaf38adf834659cc4ac2c530b",
+        "b0d0f32f2e7e7eedbfe6c2e280048be2ec72802d",
+        "9777bf6f84ccf7e2628e217378bc64d947d01fd8",
+        "29b772aadd8a558f835a8cb8b925185c51953fff",
+        "e2f76a25587ff5679da5aa6d466fbbb036e5e6c9",
+        "4279a6e309d0c5ba3d67fd0038b8bc04fbb08a34",
+        "2b4c2c16020df761cce46ebc3a40339e74f8da6d",
+        "200c99e8bd86bcf9e15e6485cdcb5155143b73f6",
+        "3052eee9814f9816b60119c46ca2121c9d9fe751",
+        "e863d9ad5c14769c9bd1f64486762dde1e2a71b1",
+        "07e3743d195ce117836d1dd59230fdc376833264",
+        "25bd0f8b46349d3e275c733d6ea6147ff8f1401e",
+        "2f3a2258456d24b927a8dcf89bbec2ad11265705",
+        "f10fd87663e604d86d486dd3c3597bea10c1c5b3",
+        "6e8ae48985607103aecdef83cccd109a350516b9",
+        "9e7be7e6fa2a4f82f9b4cb9f46ffc77e0bf3debd",
+        "b751b11eb536a7b4db723b1b0f06738df7a21ea1",
+        "2b48f7be0db54f6f605e2edad9d78f3d7ccc344d",
+        "867b9da66f5c17fab6db17b20b865821a4baf197",
+        "97e775abf9c9491b683ab30d20eda903a877c93c",
+        "76b62ed785fe46b288518a3100d337a99cc09c26",
+        "7a64689255a775820bccf029e9a6447b1b6f2375"
+      ],
+      "metroDelta": {
+        "before": 171,
+        "after": 171,
+        "added": [],
+        "removed": []
+      },
+      "result": "3rawdiffs fullyinspected.2addedrecords:ByLighthardwaretestOrlando/USremoteexcludedhardware,UMBFraudDataStrategyAnalystUSremote/KansasCitypendingofficialJD.13source deactivations:ByteDance/TikToknetwork/research,cameraPhD,HPEsunnyvale,L3Harrishardware,Deloitte376512. Sourceflagsnotverifiedclosure. README585to584URLs,HPEremoved;171metro rowsunchanged.20historicgapsconfirmedempty,22remain.",
+      "urlDelta": {
+        "before": 585,
+        "after": 584,
+        "added": [],
+        "removed": [
+          "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2?utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "historicalGapsResolved": [
+        {
+          "sha": "aad0b8b788243bc3b5dafb5e400ed59d286d01f6",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "87009110640018402f6f777359e1f617c8f59e6a",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "905ba0f9f86c724170285678dfdfad8280e5cd27",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "2447103aabbb40760ebb5398c26c5531bf046737",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "be9ff01f8b4d9b5081d00a249b9ebe748c51d077",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "05bf82d5ccd15c144d7f24e0eefe462e19d47e00",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "2c8e9c23a3c8aa29be43a277a968d322bf8ca57c",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "b5d7d68daee67f81d9da3140c33a3766663dd958",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "1aa918c9453763617ebf880930dd655b799c9935",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "ff0b13f918bfbb361a4f8ad35c5fa5910a0c29e3",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "3bf0f7713be988be90d9b547c866ee0b968d8dee",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "d9de274feb93d38bdf48cf0d1dda21061f29e112",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "8b2cccacf02ee054af7a04bf848d525c024d5529",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "b4d4fc2cdbae91de005f1c6907fb85d65798f46e",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "bdbf1ae8fe54c565ad1e4d16353f909d991dd88f",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "dc9916559132187d38b4aab2b9555bf79000ce63",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "40cd01df2dde228c5db96ee41ca3c7f14eaa8a30",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "592461243c0d6334c187557dfb01ac1491677c2d",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "ce6ce77fcacf43063c70133852753a3509f20c86",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        },
+        {
+          "sha": "87549305fa0095dee976ccd1c533d199ebd92dff",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "verified empty commit;no raw listing delta"
+        }
+      ]
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "eff11a47300b5c82ee8ce016d80bdcae7daee22f",
+      "readmeSha": "0e92fe0f53138ac202facb14f53c6730d5d72672",
+      "latestCommit": "b5dc43724902fadab6cf4b74b08771226b0bbcfb",
+      "result": "479to464uniqueApplyURLs;10added/25removed. AddedITCVA/WA,XfinityNY,DriveTimeAZ,HomeDepotGA,SpaceXCA/WA,ZoomSeattle outsidegeo;NVIDIAJR2030928already-pendingduplicate;SpaceX8949363002Bastropprimarycheckedandfails1+minimum. RemovedsourceURLsnotofficialclosureproof.",
+      "urlDelta": {
+        "before": 479,
+        "after": 464,
+        "added": [
+          "https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false",
+          "https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Machine-Learning-Engineer-1_R445311",
+          "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1",
+          "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+          "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971",
+          "https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002",
+          "https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002",
+          "https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002",
+          "https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002",
+          "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
+        ],
+        "removed": [
+          "https://lifeattiktok.com/search/7668582542044072245",
+          "https://lifeattiktok.com/search/7674029284265838853",
+          "https://lifeattiktok.com/search/7626968373985429765",
+          "https://lifeattiktok.com/search/7675829388634392837",
+          "https://lifeattiktok.com/search/7668724383120804149",
+          "https://lifeattiktok.com/search/7639632990934960389",
+          "https://lifeattiktok.com/search/7231665935751940413",
+          "https://lifeattiktok.com/search/7280570149262117179",
+          "https://lifeattiktok.com/search/7527441329384147208",
+          "https://jobs.smartrecruiters.com/AveryDennison/744000163552489-ai-engineer-scientific-intelligence-and-llm-systems?oga=true",
+          "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173584",
+          "https://www.pinterestcareers.com/jobs/?gh_jid=8140389",
+          "https://go.vansh.nyc/1M6",
+          "https://job-boards.greenhouse.io/kodiak/jobs/4518079009",
+          "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Defense-Lab-Modeling-and-Simulation-Researcher_JR-202624677",
+          "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-REMOTE/Full-Stack-AI-ML-Developer--Remote-_01890761",
+          "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Data-Science-Advisor---EviCore---Remote_26014035",
+          "https://contextlabs.bamboohr.com/careers/187/",
+          "https://go.vansh.nyc/1B3",
+          "https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002",
+          "https://apply.workable.com/teserac-inc/j/01F1C3E218/apply",
+          "https://lbg.wd3.myworkdayjobs.com/en-US/graduate_careers/job/Manchester/Data-Science---AI-Graduate-Scheme--Manchester-_163346-1",
+          "https://horizonmedia.wd1.myworkdayjobs.com/en-US/careeropportunities/job/New-York-New-York/Associate--Data-Science_R0017491",
+          "https://blackstone.wd1.myworkdayjobs.com/en-US/blackstone_careers/job/New-York/AI-Engineer--Associate---Data-Analytics---AI_45237-1",
+          "https://careers-bluehawk.icims.com/jobs/2898/job?mobile=true&needsRedirect=false"
+        ]
+      }
+    },
+    "otherSources": [
+      "PrimarySpaceX8949363002 readablewithJD/applicationform. PrimaryUMBR-9760inaccessible;bothsearchengines no matchingreadableprimaryJD. PublishedcityURLs inaccessible;main sourcepagesread."
+    ],
+    "newTexasLeadsReviewed": 2,
+    "existingOrPreviouslySeenLeadsRechecked": 0,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "official-minimum-experience-rejection",
+        "id": "SpaceX-8949363002",
+        "source": "https://job-boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002",
+        "result": "OfficialJDandapplicationform readable:Bastroponsite,Starshipsupplychaindata/operationsengineering,pipelines/automation/apps/metrics. Explicit1+yearsdataengineering/DS/fullstack/SWE viaresearch/projects/internships/professionalexperience:hardfailsuserzero-minimumruleevenacademicexperienceaccepted. BachelorDS/mathaccepted;travelupto10%. ITARprotectedpersonorrequiredStateDepartmentauthorizationclause,notsolecitizen/GCwording;Qienauthorizationunverified. No2027cohort/postMaystart/payverified. Notin335;independentauditrejectiononly,nojobaddition/notice."
+      },
+      {
+        "classification": "new-USremote-source-lead-unverified",
+        "id": "UMB-R-9760",
+        "source": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760",
+        "result": "RawsourceUSremote/KansasCityFraudDataStrategyAnalyst. OfficialWorkdayinaccessible;exactIDprimarydomainlookupempty,secondaryonlyfraudperformance/datareporting. CoreAppliedAI/DS,Texas,actualopening,experience,2027cohort/postMaystart,OPT/STEM/I983,pay/clearRyanupgradeunverified. Notin335,auditpendingonly."
+      }
+    ],
+    "coverage": "Incrementalboth-source scanplus2newTexas/USremoteleadchecks,notexhaustive335-record/allATS revalidation. Freshfullmainjobs.json/citysources,latestindependentaudit/recentcommits,bothupstreamREADMEs read.20historicgapsresolvedbyparentcompare,22remain;7priorcandidategapsplusUMBretained. Publishedpages inaccessible;.github/workflows NOT_FOUND onreadablemain,Pagesdeploynotjobcrawl. Applications/JDarchives/companyexclusionspreserved;noscraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [
+      "01a0b6c0e2c4700aaf38adf834659cc4ac2c530b",
+      "b0d0f32f2e7e7eedbfe6c2e280048be2ec72802d",
+      "9777bf6f84ccf7e2628e217378bc64d947d01fd8",
+      "29b772aadd8a558f835a8cb8b925185c51953fff",
+      "e2f76a25587ff5679da5aa6d466fbbb036e5e6c9",
+      "4279a6e309d0c5ba3d67fd0038b8bc04fbb08a34",
+      "2b4c2c16020df761cce46ebc3a40339e74f8da6d",
+      "200c99e8bd86bcf9e15e6485cdcb5155143b73f6",
+      "3052eee9814f9816b60119c46ca2121c9d9fe751",
+      "e863d9ad5c14769c9bd1f64486762dde1e2a71b1",
+      "07e3743d195ce117836d1dd59230fdc376833264",
+      "25bd0f8b46349d3e275c733d6ea6147ff8f1401e",
+      "2f3a2258456d24b927a8dcf89bbec2ad11265705",
+      "f10fd87663e604d86d486dd3c3597bea10c1c5b3",
+      "6e8ae48985607103aecdef83cccd109a350516b9",
+      "9e7be7e6fa2a4f82f9b4cb9f46ffc77e0bf3debd",
+      "b751b11eb536a7b4db723b1b0f06738df7a21ea1",
+      "2b48f7be0db54f6f605e2edad9d78f3d7ccc344d",
+      "867b9da66f5c17fab6db17b20b865821a4baf197",
+      "97e775abf9c9491b683ab30d20eda903a877c93c",
+      "76b62ed785fe46b288518a3100d337a99cc09c26",
+      "7a64689255a775820bccf029e9a6447b1b6f2375"
+    ],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-01T06:24:16Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
