@@ -235,8 +235,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [
       "35533e8691c947c94b94078df99b3478f42852c4",
@@ -348,8 +348,11 @@
       "Boeing-JR2026523382 official open status/requirements",
       "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-11-30T23:56:54Z",
+    "lastSuccessfulWriteAt": "2026-12-01T00:30:56Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "4d82c2220e4109ef0abb28229d1ccaba797e4f27",
+      "verifiedAuditBlob": "d67e1a5effde1b369a5cf5db5b899d1b1e1bdcf0"
+    }
   }
 }
