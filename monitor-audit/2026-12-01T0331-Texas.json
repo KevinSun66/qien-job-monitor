@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-01T09:31:13Z",
+  "checkedAt": "2026-12-01T09:31:43Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "330fe05cb07c10ec05a02abb4cdb7437bedb19fc",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-01T0304-Texas.json",
+      "sha": "2535f5da8ae422800bc27dac4d53060d4f61f283",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-01T09:06:05Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "a8d8e12e6d5c8ef1369d66e19236a58933c39eb5",
+      "baselineReadmeSha": "a8d8e12e6d5c8ef1369d66e19236a58933c39eb5",
+      "latestReadmeCommit": "78834c2eb62dc12233d530a4f4a1bda734b07610",
+      "latestRawCommit": "d5b20c2001ab96161e0136c69b4d85cf3ae512a1",
+      "rawCommitsInspected": [],
+      "rawCommitsUninspected": [],
+      "metroDelta": {
+        "before": 171,
+        "after": 171,
+        "added": [],
+        "removed": []
+      },
+      "result": "No upstream commits since the prior checked baseline d5b20c2. Fresh README blob unchanged; 584 Apply URLs and 171 metro rows unchanged. No new source lead or source status delta. Historical raw-gap queue remains empty.",
+      "urlDelta": {
+        "before": 584,
+        "after": 584,
+        "added": [],
+        "removed": []
+      },
+      "historicalGapsResolved": []
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "3a6642f4918f87842d5824dbcd792b0886eb4c9e",
+      "readmeSha": "3a6642f4918f87842d5824dbcd792b0886eb4c9e",
+      "latestCommit": "04cf0512deeee33b0805d41ac97b8eff9797c948",
+      "result": "Fresh README blob and latest commit 04cf0512 unchanged. No delta.",
+      "urlDelta": {
+        "before": 472,
+        "after": 472,
+        "added": [],
+        "removed": []
+      }
+    },
+    "otherSources": [
+      "Fresh official URL attempts and exact-ID searches for UMB R-9760 and Microsoft 1970393557053863. UMB official endpoint inaccessible. Microsoft returned generic configuration/application schema rather than an identifiable role JD. Both deployed city URLs inaccessible; main source pages read."
+    ],
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 2,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "previously-seen-pending-unverified",
+        "id": "UMB-R-9760",
+        "source": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760",
+        "result": "Official endpoint inaccessible and official-domain title search found no matching readable primary JD. Actual opening, core Applied AI/DS, Texas eligibility, experience, 2027 cohort/post-May start, OPT/STEM/I983 and clear Ryan upgrade remain unverified. Pending preserved; no data change."
+      },
+      {
+        "classification": "previously-seen-pending-unverified",
+        "id": "Microsoft-1970393557053863",
+        "source": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
+        "result": "Official URL returns Software Engineer title plus generic careers configuration/application schema. No exact ID or Texas match in returned body; no identifiable role duties/requirements. Official-domain exact-ID search did not resolve it. Opening, Texas, AI scope, experience, post-May-2027 start, OPT/STEM and Ryan upgrade unverified. Pending preserved."
+      }
+    ],
+    "coverage": "Fresh main jobs.json, Dallas/Austin page sources, latest independent audit, recent commits and both upstream READMEs checked. Source scan is incremental and two pending candidates were rechecked; not exhaustive revalidation of all 335 jobs or every employer ATS. No source delta. Historical raw-gap queue empty; eight candidate verification items retained. Published pages inaccessible; .github/workflows NOT_FOUND on readable main. Pages deployment is not job discovery. Exclusions, application states and archives preserved; no scraper created."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-01T09:06:05Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
