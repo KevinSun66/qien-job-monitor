@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-01T09:04:02Z",
+  "checkedAt": "2026-12-01T09:05:06Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "f52fbb47e84e8a9d4d3dd22c0c9114c4f1a93df1",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-01T0142-Texas.json",
+      "sha": "2f49376d6e36eaf52ec89a127e74ad51ec2138d4",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-01T07:44:46Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "a8d8e12e6d5c8ef1369d66e19236a58933c39eb5",
+      "baselineReadmeSha": "67ba4580b9e48f7af5d58b2b002e55d5f7475a08",
+      "latestReadmeCommit": "78834c2eb62dc12233d530a4f4a1bda734b07610",
+      "latestRawCommit": "d5b20c2001ab96161e0136c69b4d85cf3ae512a1",
+      "rawCommitsInspected": [
+        "d24d880d3b5e43464e0acac77dff58780c99d356",
+        "049f020f8b1766b4f245c444fc7fddb7f2dd1c39",
+        "d5b20c2001ab96161e0136c69b4d85cf3ae512a1",
+        "01a0b6c0e2c4700aaf38adf834659cc4ac2c530b",
+        "b0d0f32f2e7e7eedbfe6c2e280048be2ec72802d",
+        "9777bf6f84ccf7e2628e217378bc64d947d01fd8",
+        "29b772aadd8a558f835a8cb8b925185c51953fff",
+        "e2f76a25587ff5679da5aa6d466fbbb036e5e6c9",
+        "4279a6e309d0c5ba3d67fd0038b8bc04fbb08a34",
+        "2b4c2c16020df761cce46ebc3a40339e74f8da6d",
+        "200c99e8bd86bcf9e15e6485cdcb5155143b73f6",
+        "3052eee9814f9816b60119c46ca2121c9d9fe751",
+        "e863d9ad5c14769c9bd1f64486762dde1e2a71b1",
+        "07e3743d195ce117836d1dd59230fdc376833264",
+        "25bd0f8b46349d3e275c733d6ea6147ff8f1401e",
+        "2f3a2258456d24b927a8dcf89bbec2ad11265705",
+        "f10fd87663e604d86d486dd3c3597bea10c1c5b3",
+        "6e8ae48985607103aecdef83cccd109a350516b9",
+        "9e7be7e6fa2a4f82f9b4cb9f46ffc77e0bf3debd",
+        "b751b11eb536a7b4db723b1b0f06738df7a21ea1",
+        "2b48f7be0db54f6f605e2edad9d78f3d7ccc344d",
+        "867b9da66f5c17fab6db17b20b865821a4baf197",
+        "97e775abf9c9491b683ab30d20eda903a877c93c",
+        "76b62ed785fe46b288518a3100d337a99cc09c26",
+        "7a64689255a775820bccf029e9a6447b1b6f2375"
+      ],
+      "rawCommitsUninspected": [],
+      "metroDelta": {
+        "before": 171,
+        "after": 171,
+        "added": [],
+        "removed": []
+      },
+      "result": "Three fresh raw commits accounted for. Two additions: NVIDIA optical package test hardware in Santa Clara and TikTok product DS PhD in San Jose, outside scope. TikTok 7675842865566222597 restored in source, not proof of official reopening. d5b20c2 independently confirmed empty by exact-parent comparison. README Apply URLs remain 584 and 171 metro rows unchanged. All 22 remaining historical null-diff gaps confirmed empty; historical raw-gap queue now empty. This does not establish official eligibility of any candidate.",
+      "urlDelta": {
+        "before": 584,
+        "after": 584,
+        "added": [],
+        "removed": []
+      },
+      "historicalGapsResolved": [
+        {
+          "sha": "01a0b6c0e2c4700aaf38adf834659cc4ac2c530b",
+          "parentSha": "b0d0f32f2e7e7eedbfe6c2e280048be2ec72802d",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "b0d0f32f2e7e7eedbfe6c2e280048be2ec72802d",
+          "parentSha": "ce6ce77fcacf43063c70133852753a3509f20c86",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "9777bf6f84ccf7e2628e217378bc64d947d01fd8",
+          "parentSha": "01a0b6c0e2c4700aaf38adf834659cc4ac2c530b",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "29b772aadd8a558f835a8cb8b925185c51953fff",
+          "parentSha": "e2f76a25587ff5679da5aa6d466fbbb036e5e6c9",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "e2f76a25587ff5679da5aa6d466fbbb036e5e6c9",
+          "parentSha": "9777bf6f84ccf7e2628e217378bc64d947d01fd8",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "4279a6e309d0c5ba3d67fd0038b8bc04fbb08a34",
+          "parentSha": "aed854f893d215a319325893a5bc351f73b8b28c",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "2b4c2c16020df761cce46ebc3a40339e74f8da6d",
+          "parentSha": "200c99e8bd86bcf9e15e6485cdcb5155143b73f6",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "200c99e8bd86bcf9e15e6485cdcb5155143b73f6",
+          "parentSha": "326bc4f01af102ff3d6c221fdb201831ebd0f526",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "3052eee9814f9816b60119c46ca2121c9d9fe751",
+          "parentSha": "62c5eeae34c801d0dbf8872e6d26c1aa8a5eb953",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "e863d9ad5c14769c9bd1f64486762dde1e2a71b1",
+          "parentSha": "d2eaa4f5921cb93d5cff82a6880d990dd3260c40",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "07e3743d195ce117836d1dd59230fdc376833264",
+          "parentSha": "25bd0f8b46349d3e275c733d6ea6147ff8f1401e",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "25bd0f8b46349d3e275c733d6ea6147ff8f1401e",
+          "parentSha": "e863d9ad5c14769c9bd1f64486762dde1e2a71b1",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "2f3a2258456d24b927a8dcf89bbec2ad11265705",
+          "parentSha": "f10fd87663e604d86d486dd3c3597bea10c1c5b3",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "f10fd87663e604d86d486dd3c3597bea10c1c5b3",
+          "parentSha": "07e3743d195ce117836d1dd59230fdc376833264",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "6e8ae48985607103aecdef83cccd109a350516b9",
+          "parentSha": "f4335d511cdb2a629db442bb04cf8bfc97fcdc8f",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "9e7be7e6fa2a4f82f9b4cb9f46ffc77e0bf3debd",
+          "parentSha": "b751b11eb536a7b4db723b1b0f06738df7a21ea1",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "b751b11eb536a7b4db723b1b0f06738df7a21ea1",
+          "parentSha": "6e8ae48985607103aecdef83cccd109a350516b9",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "2b48f7be0db54f6f605e2edad9d78f3d7ccc344d",
+          "parentSha": "867b9da66f5c17fab6db17b20b865821a4baf197",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "867b9da66f5c17fab6db17b20b865821a4baf197",
+          "parentSha": "183e72187bccdbf9dc8c7e28decf59ce29be55ce",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "97e775abf9c9491b683ab30d20eda903a877c93c",
+          "parentSha": "7fd2f9e63c850e09e809ca78e6db4e9bbe4208dd",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "76b62ed785fe46b288518a3100d337a99cc09c26",
+          "parentSha": "aff666adbf38e2705b4aeed50dff7a42220c8127",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        },
+        {
+          "sha": "7a64689255a775820bccf029e9a6447b1b6f2375",
+          "parentSha": "76b62ed785fe46b288518a3100d337a99cc09c26",
+          "method": "GitHub compare sha^...sha",
+          "totalCommits": 1,
+          "filesChanged": 0,
+          "conclusion": "Verified empty commit; no raw listing delta."
+        }
+      ]
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "0e92fe0f53138ac202facb14f53c6730d5d72672",
+      "readmeSha": "3a6642f4918f87842d5824dbcd792b0886eb4c9e",
+      "latestCommit": "04cf0512deeee33b0805d41ac97b8eff9797c948",
+      "result": "Unique Apply URLs 464 to 472: nine additions and one removal. Eight TikTok entries in Seattle/San Jose and Skydio autonomy in San Mateo; no new target Texas role. Source reappearance/removal is not official open/closed evidence.",
+      "urlDelta": {
+        "before": 464,
+        "after": 472,
+        "added": [
+          "https://lifeattiktok.com/search/7668582542044072245",
+          "https://lifeattiktok.com/search/7674029284265838853",
+          "https://lifeattiktok.com/search/7626968373985429765",
+          "https://lifeattiktok.com/search/7675829388634392837",
+          "https://lifeattiktok.com/search/7639632990934960389",
+          "https://lifeattiktok.com/search/7231665935751940413",
+          "https://lifeattiktok.com/search/7668724383120804149",
+          "https://lifeattiktok.com/search/7280570149262117179",
+          "https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854"
+        ],
+        "removed": [
+          "https://lifeattiktok.com/search/7668390999147776309"
+        ]
+      }
+    },
+    "otherSources": [
+      "Fresh official URL attempts and exact-ID official-domain searches for NVIDIA JR2030928 and Rise Internet 9204447887026_1; both official endpoints inaccessible and no matching readable primary JD found. Both deployed city URLs inaccessible; main source pages read."
+    ],
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 2,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "previously-seen-pending-unverified",
+        "id": "NVIDIA-JR2030928",
+        "source": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+        "result": "Official endpoint still inaccessible; exact-ID primary-domain search found no readable matching JD. Actual opening, degree/experience, Texas remote eligibility, duties, post-May-2027 start, OPT/STEM/I983 and clear Ryan upgrade remain unverified. Pending preserved; no data change or notice."
+      },
+      {
+        "classification": "previously-seen-pending-unverified",
+        "id": "RiseInternet-9204447887026_1",
+        "source": "https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1",
+        "result": "Official ADP endpoint still inaccessible; exact-ID search found no readable primary JD. Prior source inactive flag remains insufficient to establish closure. Opening, core AI scope, experience, 2027 start, OPT/STEM/I983, pay and clear Ryan upgrade remain unverified. Pending preserved."
+      }
+    ],
+    "coverage": "Incremental scan of both upstream sources and two pending-candidate checks, not exhaustive revalidation of all 335 records or every employer ATS. Fresh main jobs.json, both city source pages, latest independent audit, recent commits and both upstream READMEs read. Remaining 22 historical null-diff source gaps cleared only after exact-parent comparisons confirmed zero file changes. Eight candidate verification items remain. Published pages inaccessible. .github/workflows returned NOT_FOUND on readable main; Pages deployment is not job discovery. Existing application states, archives and company exclusions preserved; no scraper created."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-01T07:44:46Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
