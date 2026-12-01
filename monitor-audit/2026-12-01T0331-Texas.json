@@ -119,8 +119,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -133,8 +133,11 @@
       "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
       "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-01T09:06:05Z",
+    "lastSuccessfulWriteAt": "2026-12-01T09:32:06Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "01c29a0e098b3c5b503fdb0ca58fe791b02805fc",
+      "verifiedAuditBlob": "4d3a50048b83efc8c1a84cf38bd4f46b41343bfd"
+    }
   }
 }
