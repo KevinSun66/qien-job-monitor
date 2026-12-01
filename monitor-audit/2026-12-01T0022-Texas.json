@@ -320,8 +320,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [
       "aad0b8b788243bc3b5dafb5e400ed59d286d01f6",
@@ -376,8 +376,11 @@
       "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
       "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-01T05:15:57Z",
+    "lastSuccessfulWriteAt": "2026-12-01T06:24:02Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "9863926466b2fb21d5f12a42614470fd76c446cb",
+      "verifiedAuditBlob": "1f7b13b50963745a62c34429a70adc9bc228b560"
+    }
   }
 }
