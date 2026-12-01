@@ -254,8 +254,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [
       "eda06af5ce90b8d03fb1b9a0354b29908bb479ef",
@@ -356,8 +356,11 @@
       "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
       "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-01T02:35:26Z",
+    "lastSuccessfulWriteAt": "2026-12-01T03:30:15Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "95cf17e9d08e7cb7710a8e18cdeb331a776cc58f",
+      "verifiedAuditBlob": "854c07b8cba70fd2689835e418964462c17868f2"
+    }
   }
 }
