@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T08:12:51Z",
+  "checkedAt": "2026-12-02T08:14:13Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "27187022abff0af7f3f6d908f3a91878f9a647a0",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T0114-Texas.json",
+      "sha": "4f21dd872d9081d8ad337c1736def093722b7a7f",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-02T07:16:26Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "99dbab371d4df6aa8889b85f112a572379ca3077",
+      "baselineReadmeSha": "a5a532ada46ab54a32175c7c9c8376c3284bc4ab",
+      "latestReadmeCommit": "5eac0bcba8d4dcd4e4dbbef99c1f2fd4533f13a7",
+      "latestRawCommit": "25cd9f3fd42b1def9059ca575202a469ff4daf99",
+      "rawCommitsInspected": [
+        "15f0e62d663e4ae13914b39a357324673da17b94",
+        "25cd9f3fd42b1def9059ca575202a469ff4daf99"
+      ],
+      "rawCommitsUninspected": [],
+      "metroDelta": {
+        "before": 171,
+        "after": 171,
+        "added": [],
+        "removed": []
+      },
+      "result": "Both fresh raw diffs fully inspected.7addedrecords:3SpaceXAI tutor sources (Oromo/general/math),MicrosoftRedmondSWE,EmersonMNfirmware,NVIDIAAustinV&VhardwareNCG2026. Westinghouse nuclear technician source inactive. No verified target2027softwareAppliedAI addition. README579ApplyURLs and171metro rows unchanged;raw-only entries checked separately. Sourceflags not officialopen/closedproof.",
+      "urlDelta": {
+        "before": 579,
+        "after": 579,
+        "added": [],
+        "removed": []
+      },
+      "historicalGapsResolved": [],
+      "emptyCommitsVerified": [],
+      "rawAddedRecords": 7
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "a1a67bbe1ff0330b7b89dad5180d351ce09691e7",
+      "readmeSha": "a1a67bbe1ff0330b7b89dad5180d351ce09691e7",
+      "latestCommit": "b9f05d4bf73e0f9ce17b68c1216f48baff9d6026",
+      "result": "Fresh README and latest commit b9f05d4 unchanged;460uniqueApplyURLs,no delta.",
+      "urlDelta": {
+        "before": 460,
+        "after": 460,
+        "added": [],
+        "removed": []
+      }
+    },
+    "otherSources": [
+      "Official endpoints and exact-ID primary-domain searches attempted for SpaceXglobal8966645002,8966555002 andNVIDIAJR2030676. Allendpoints inaccessible andno matchingreadableprimaryJD found. BothdeployedcityURLs inaccessible;main sourcepagesread."
+    ],
+    "newTexasLeadsReviewed": 3,
+    "existingOrPreviouslySeenLeadsRechecked": 0,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "source-hardware-2026-lead-not-verified-eligible",
+        "id": "NVIDIA-JR2030676",
+        "source": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676",
+        "result": "Raw source Austin,Hardwarecategory,V&V,NCG2026,MS/PhDtags. OfficialURL inaccessible andprimaryexactIDsearch no matchingJD. Actualduties/degree/experience/start/open/OPT unverified;source label doesnotestablish2027softwareAppliedAIrole. No jobaddition/notice or invented hardqualification."
+      },
+      {
+        "classification": "AI-tutor-source-not-verified-core-engineering",
+        "id": "SpaceXglobal-8966645002",
+        "source": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002",
+        "result": "RawUSremoteAI Tutor,notverifiedcoreAppliedAI/MLE/DSengineering. OfficialURL inaccessible,exactIDprimarysearch empty;FT2027cohort,experience,Texas,start,OPT/STEM/I983,payandclearRyanupgradeunverified. No addition/notice."
+      },
+      {
+        "classification": "AI-tutor-source-not-verified-core-engineering",
+        "id": "SpaceXglobal-8966555002",
+        "source": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002",
+        "result": "RawUSremoteAI TutorMath,notverifiedcoreAppliedAI/MLE/DSengineering. OfficialURL inaccessible,exactIDprimarysearch empty;FT2027cohort,experience,Texas,start,OPT/STEM/I983,payandclearRyanupgradeunverified. No addition/notice."
+      }
+    ],
+    "coverage": "Incremental source scan with2rawdiffs and3newTexas/USremoteprimarycandidateattempts,notexhaustive335-record/allATS revalidation. Freshfullmainjobs.json/citysources,latestindependentaudit/recentcommits,bothupstreamREADMEs checked. No verifiedneweligible role/statuschange. Existing16candidateverification items retained;raw-gapqueueempty. Publishedpages inaccessible;.github/workflows NOT_FOUND onreadablemain;Pagesdeploynotjobcrawl. Exclusions/applicationstates/JDarchivesunchanged;noscraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T07:16:26Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
