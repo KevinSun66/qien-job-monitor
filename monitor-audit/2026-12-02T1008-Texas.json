@@ -134,8 +134,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -161,8 +161,11 @@
       "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
       "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-02T15:36:19Z",
+    "lastSuccessfulWriteAt": "2026-12-02T16:09:35Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "c4636cc8bfd20837fd15b45c67f900f83f896324",
+      "verifiedAuditBlob": "a9cbd921a72ad05757d5d1c2ee13bc506910efe9"
+    }
   }
 }
