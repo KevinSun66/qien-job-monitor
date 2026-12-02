@@ -130,8 +130,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -152,8 +152,11 @@
       "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
       "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM"
     ],
-    "lastSuccessfulWriteAt": "2026-12-02T07:16:26Z",
+    "lastSuccessfulWriteAt": "2026-12-02T08:14:14Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "fd4774055e70e4d4b15f2aee7c09d36f3ec75ea7",
+      "verifiedAuditBlob": "b41b134bc032724714f76f35c7a417f1853b1eec"
+    }
   }
 }
