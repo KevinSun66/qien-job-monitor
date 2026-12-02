@@ -135,8 +135,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -159,8 +159,11 @@
       "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
       "H2Oai-FQrRrbP34W Texas-remote/live-acceptance/post-May2027-start/OPT-STEM/I983/pay/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-02T09:53:29Z",
+    "lastSuccessfulWriteAt": "2026-12-02T10:11:18Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "c3093005d8790defbd9c281f3102da55ea97fa25",
+      "verifiedAuditBlob": "6f980e175a8a987bcd423a7b6a862507d975a3f8"
+    }
   }
 }
