@@ -160,8 +160,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -183,8 +183,11 @@
       "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM",
       "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-02T08:15:27Z",
+    "lastSuccessfulWriteAt": "2026-12-02T09:53:17Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "11ccd8125d0153b8b5cd9e2fae16dde3c81a6549",
+      "verifiedAuditBlob": "580ee94956575b726357dadae05328980a687613"
+    }
   }
 }
