@@ -132,8 +132,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -157,8 +157,11 @@
       "H2Oai-FQrRrbP34W Texas-remote/live-acceptance/post-May2027-start/OPT-STEM/I983/pay/upgrade",
       "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-02T14:07:42Z",
+    "lastSuccessfulWriteAt": "2026-12-02T14:37:09Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "2593d9dd7cadbf2e828590c371296cda244a5f93",
+      "verifiedAuditBlob": "28bec5e0a919a80b8d6817c6f356f6c43f3e78fb"
+    }
   }
 }
