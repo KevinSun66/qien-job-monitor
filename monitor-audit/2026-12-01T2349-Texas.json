@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T05:49:40Z",
+  "checkedAt": "2026-12-02T05:52:35Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "4cba8b30ecd95e1052da1d063393f0484e756129",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-01T0331-Texas.json",
+      "sha": "ea80dfd43588785ad467d684f1584df480078013",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-01T09:32:24Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main.",
+    "auditContinuity": "Fresh recent main commits show no audit later than 0331 before this run. No intervening write success is assumed or backfilled."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "9bc95dd844ed52290dc2801583f073f0169d91f7",
+      "baselineReadmeSha": "a8d8e12e6d5c8ef1369d66e19236a58933c39eb5",
+      "latestReadmeCommit": "770f0d0510e22ad25d346bc5b8c359e50f02b21f",
+      "latestRawCommit": "069c14f4e7928833a333d8b32de73ef152217f39",
+      "rawCommitsInspected": [
+        "069c14f4e7928833a333d8b32de73ef152217f39",
+        "64ec35502ea6e3395402efd8ae67bbb715b9eee3",
+        "c41a6e733fbee2fa7ff96a4e16fd58a19f9a257e",
+        "4d82ba3c7ccdf0196935d53520e891fb2c719b2b",
+        "c9c2c6691efa1d04cf7d478e43f3b0b76337da3e",
+        "6cf0641591b6387375cf040c104d2e1caafc6878",
+        "b0093b6ab9c3b27659a8e705d9cf7d429857fcf1",
+        "469d6493c80cd23880af540d29f8390fb10972e0",
+        "31eb2d0fa2fa499d4b3542126cb747df5721185b",
+        "becaffe213221431acbac99dc6b6b686f1c97ab4",
+        "87c91dd3dd7867f8f65a73edbce4aa0fb295b725",
+        "1998d46c86a3c0d3c27829bfa74732dfe26e6724",
+        "4687c71f37e6ac94b2ff6bda6d48a555f6dc3f73",
+        "e20e5e27c53de1bd783107ca15162bf9f80cf11c",
+        "d7694fa066f8aaf7e2f93382a08014e95a0b5e1f",
+        "f1954d31041c8b9408960106e31bff3713355670",
+        "241e4460541c55666af360260bf8a0035840517a",
+        "a68fe143f555d8cc1148b6d7ef88b17aedfd53d3",
+        "242e37b0e74c013c30deb67bfe9d01c5180b6729",
+        "30da4d577e1ea10ffefbac9a6c4c9640e383478c",
+        "c4959860e9b4b42b758f658546a9bb2d3d62c841",
+        "e50c5cc883354bb7c66378887ccd5492d92019d4",
+        "bf4dc1fd1aa755237ff6daa2d13246789c472a3a",
+        "8024f7fce4b2444ca2fbe546057edfb9aacce22c",
+        "b13d79992c5508448a821579a13036e1fc278cb0",
+        "3ee09f40fee44c822bc45a425d917ae0be4b54b7",
+        "d9be9e1af28658f52b8b9a930f9d527104145e21",
+        "add1260d6e75462c1105bd96167ff31eb658d027",
+        "9868a3d1fa313c8cf1a9f0bc0690dbe80801d761",
+        "e35290b4297270d2b3d2960dcf6d4cf2cf71db58",
+        "587b16b8f1d23f8800b4dcbde50ced2f2a26e3bb",
+        "b6679eaa40995a1e222f70e1d311335d71eb1efc",
+        "b29b3070c524129fa255d7955556d73d04c73bfe",
+        "c18773915c6b226e88395cc87e107408cb08a693",
+        "b52c98b5d4d92beaf463cdcd9b82957b1a0f7469",
+        "fe35fcc196eedc90fb28080ae2f274d545869aa6",
+        "74d996082231e75be91b96c8b79a990de447cf47",
+        "14f568b6523b05a8b6f8c1be631f024d62b62408",
+        "a4db36595f7e58199f8af6b20cd1f04d57b48ead",
+        "d4ff07f1816becc533eb650de35a816e4f7b6925",
+        "5df1ed7f787251c69e6786c44e0da0eed5cfd1db",
+        "c12fa75988f985c61fcab5568f1c032ef2f3f4d1",
+        "266bc3926cea24b2d8721a87d9025f0913ff85e2"
+      ],
+      "rawCommitsUninspected": [],
+      "metroDelta": {
+        "before": 171,
+        "after": 171,
+        "added": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/GlobalFoundries?utm_source=GHList&utm_medium=company\">GlobalFoundries</a></strong></td>\n<td>Tapeout Biz Products & Engineering New Grad</td>\n<td>Austin, TX</td>\n<td>🔒</td>\n\n</tr>"
+        ],
+        "removed": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/GlobalFoundries?utm_source=GHList&utm_medium=company\">GlobalFoundries</a></strong></td>\n<td>Tapeout Biz Products & Engineering New Grad</td>\n<td>Austin, TX</td>\n<td><div align=\"center\"><a href=\"https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Global-Tapeout-and-Mask-Operations--Biz-App-and-Data-Engineer--2026-New-College-Graduate-_JR-2502471-1?utm_source=Simplify&ref=Simplify\"><img src=\"https://i.imgur.com/fbjwDvo.png\" width=\"52\" alt=\"Apply\"></a> <a href=\"https://simplify.jobs/p/c6805667-f7a7-4da9-b10c-bc3a3281ac5c?utm_source=GHList\"><img src=\"https://i.imgur.com/aVnQdox.png\" width=\"28\" alt=\"Simplify\"></a></div></td>\n\n</tr>"
+        ]
+      },
+      "result": "43 raw commits since last persisted baseline accounted for:29 readable diffs and14 independently confirmed empty by exact-parent comparisons.82 added raw records triaged, including duplicate sources; Texas Instruments entries ignored under company exclusion. Most records outside geography or hardware. Relevant Texas/US-remote leads checked below. Source status flags and restorations not official closure/reopening evidence. Apply URLs584to581 (12added,15removed),171metro rows unchanged in count;GlobalFoundriesAustin2026hardware-source row locked. No verified eligible new job or existing-record status change.",
+      "urlDelta": {
+        "before": 584,
+        "after": 581,
+        "added": [
+          "https://job-boards.greenhouse.io/affirm/jobs/8221921003?utm_source=Simplify&ref=Simplify",
+          "https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704?utm_source=Simplify&ref=Simplify",
+          "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007?utm_source=Simplify&ref=Simplify",
+          "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true&utm_source=Simplify&ref=Simplify",
+          "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168?utm_source=Simplify&ref=Simplify",
+          "https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127?utm_source=Simplify&ref=Simplify",
+          "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006?utm_source=Simplify&ref=Simplify",
+          "https://jobs.smartrecruiters.com/Resultant/744000164646320?utm_source=Simplify&ref=Simplify",
+          "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560?utm_source=Simplify&ref=Simplify",
+          "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/SW-Engineer-III---Data-Analytics---Insights_R1153861-1?utm_source=Simplify&ref=Simplify",
+          "https://job-boards.greenhouse.io/verkada/jobs/5298961007?utm_source=Simplify&ref=Simplify",
+          "https://apply.workable.com/persimmons-ai/j/36B8626D97/apply?utm_source=Simplify&ref=Simplify"
+        ],
+        "removed": [
+          "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902/application?embed=true&utm_source=Simplify&ref=Simplify",
+          "https://jobs.ashbyhq.com/brainco/c1788246-305f-4e4f-8b03-8444c76a466e/application?embed=true&utm_source=Simplify&ref=Simplify",
+          "https://careers-gdms.icims.com/jobs/75608/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+          "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Full-Stack-Software-Engineer-I--Onsite-_01881492?utm_source=Simplify&ref=Simplify",
+          "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/7540-Metropolitan-Dr-San-Diego-CA/Software-Engineer--Apps---I_8655?utm_source=Simplify&ref=Simplify",
+          "https://accenture.pinpointhq.com/en/postings/4c48dfbf-568a-42a6-b8b0-00283eceb049?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+          "https://careers.garmin.com/jobs/19098?icims=1&utm_source=Simplify&ref=Simplify",
+          "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Global-Tapeout-and-Mask-Operations--Biz-App-and-Data-Engineer--2026-New-College-Graduate-_JR-2502471-1?utm_source=Simplify&ref=Simplify",
+          "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4121413?utm_source=Simplify&ref=Simplify",
+          "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599?utm_source=Simplify&ref=Simplify",
+          "https://jobs.aon.com/jobs/113794?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+          "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Springfield/Jr-Data-Engineer_R0175096?utm_source=Simplify&ref=Simplify",
+          "https://cadence.wd1.myworkdayjobs.com/University_Talent/job/SAN-JOSE/Software-Engineer---new-college-grad-Dec-2026-_R55738-1?utm_source=Simplify&ref=Simplify",
+          "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineer-I--Onsite-_01889952?utm_source=Simplify&ref=Simplify",
+          "https://boards.greenhouse.io/andurilindustries/jobs/5228868007?utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "historicalGapsResolved": [],
+      "emptyCommitsVerified": [
+        "64ec35502ea6e3395402efd8ae67bbb715b9eee3",
+        "c41a6e733fbee2fa7ff96a4e16fd58a19f9a257e",
+        "4d82ba3c7ccdf0196935d53520e891fb2c719b2b",
+        "6cf0641591b6387375cf040c104d2e1caafc6878",
+        "b0093b6ab9c3b27659a8e705d9cf7d429857fcf1",
+        "1998d46c86a3c0d3c27829bfa74732dfe26e6724",
+        "30da4d577e1ea10ffefbac9a6c4c9640e383478c",
+        "c4959860e9b4b42b758f658546a9bb2d3d62c841",
+        "d9be9e1af28658f52b8b9a930f9d527104145e21",
+        "add1260d6e75462c1105bd96167ff31eb658d027",
+        "fe35fcc196eedc90fb28080ae2f274d545869aa6",
+        "5df1ed7f787251c69e6786c44e0da0eed5cfd1db",
+        "c12fa75988f985c61fcab5568f1c032ef2f3f4d1",
+        "266bc3926cea24b2d8721a87d9025f0913ff85e2"
+      ],
+      "rawAddedRecords": 82
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "3a6642f4918f87842d5824dbcd792b0886eb4c9e",
+      "readmeSha": "a1a67bbe1ff0330b7b89dad5180d351ce09691e7",
+      "latestCommit": "b9f05d4bf73e0f9ce17b68c1216f48baff9d6026",
+      "result": "472to460uniqueApplyURLs,11added23removed. Additions mostly CA/WA/IL/VA/MI/Canada or redirected source links. RTX01890761US-CT-REMOTE checked:official endpoint no readable body;Texas/eligibility unverified. No eligible new role inferred.",
+      "urlDelta": {
+        "before": 472,
+        "after": 460,
+        "added": [
+          "https://lifeattiktok.com/search/7714180602812221701",
+          "https://apply.workable.com/coldquanta/j/F1497F18F3/apply",
+          "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560",
+          "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173584",
+          "https://lifeattiktok.com/search/7668390999147776309",
+          "https://go.vansh.nyc/16i",
+          "https://go.vansh.nyc/179",
+          "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Defense-Lab-Modeling-and-Simulation-Researcher_JR-202624677",
+          "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-REMOTE/Full-Stack-AI-ML-Developer--Remote-_01890761",
+          "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Data-Scientist---Palantir-Developer_2638928-1",
+          "https://job-boards.greenhouse.io/innodatainc/jobs/4438341009"
+        ],
+        "removed": [
+          "https://lifeattiktok.com/search/7668582542044072245",
+          "https://lifeattiktok.com/search/7674029284265838853",
+          "https://lifeattiktok.com/search/7626968373985429765",
+          "https://lifeattiktok.com/search/7675829388634392837",
+          "https://lifeattiktok.com/search/7639632990934960389",
+          "https://lifeattiktok.com/search/7231665935751940413",
+          "https://lifeattiktok.com/search/7668724383120804149",
+          "https://lifeattiktok.com/search/7280570149262117179",
+          "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application",
+          "https://jobs.smartrecruiters.com/Intuitive/744000163734433-machine-learning-engineer?oga=true",
+          "https://go.vansh.nyc/1uk",
+          "https://go.vansh.nyc/16I",
+          "https://careers.amd.com/jobs/91746?lang=en-us",
+          "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/San-Diego-CA/Data-Scientist--Junior_R0251120",
+          "https://go.vansh.nyc/1Kq",
+          "https://jobs.keysight.com/jobs/56742?lang=en-us",
+          "https://boards.greenhouse.io/kodiak/jobs/4511215009",
+          "https://app.dover.io/apply/job/0b93d225-323a-4248-a2eb-8ecc998dd86c/",
+          "https://gamecompanies.com",
+          "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Data-Scientist---Remote-USA_R2603453",
+          "https://jobs.smartrecruiters.com/SOSi1/3743990015026636-data-scientist-ii?oga=true",
+          "https://www.careers.peraton.com/jobs/artificial-intelligence-machine-learning-ai-ml-engineer-1-laurel-maryland-171011-jobs--cms-scientific-research-analysis--",
+          "https://job-boards.greenhouse.io/lilasciences/jobs/4396760009"
+        ]
+      }
+    },
+    "otherSources": [
+      "Official URL attempts for nine raw-source Texas/USremote candidates plus restored Microsoft CEAI and RTX ML remote. Two search engines used to resolve exact primary JDs. Citi corporate JD readable. Dell/Kin primary indexed JDs available but live bodies unreadable/JavaScript-only. Amazon primary careers listing identifies San Francisco. Alternate Affirm search result has a different requisition and Canada location, so not substituted for8221921003. Both deployed city URLs inaccessible; main source pages read."
+    ],
+    "newTexasLeadsReviewed": 9,
+    "existingOrPreviouslySeenLeadsRechecked": 2,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "verified-primary-JD-pending-eligibility",
+        "id": "Citi-261011134",
+        "source": "https://jobs.citi.com/job/irving/product-manager-responsible-ai/287/104037610048",
+        "result": "Official JD readable with Apply link:Irving hybrid fulltime ResponsibleAI model evaluation/safety/fairness/monitoring with DS/Python/SQL;recommended0–3years including internships/projects,not exact user's0–2window;Bachelor or equivalent,Master preferred.107120–160680localbase,anticipatedclose2026-12-08. No2027cohort/postMaystart or OPT/STEM/I983/travel confirmation;finalWorkdayacceptanceunverified. Potentialpay/platformupgrade insufficient for notice. Notin335;pendingauditonly."
+      },
+      {
+        "classification": "primary-indexed-hardware-scope-rejected",
+        "id": "Dell-300879",
+        "source": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/300879",
+        "result": "Primary indexed Dell JD Austin FT describesPCplatformcharacterization,benchmark/labautomation,power/thermals/acoustics,hardwareconfiguration/troubleshooting/BIOS. CorePCsystemperformance hardware scope excluded despite AI title. AdvertisedApplyBefore2026-11-30 is not separately verifiedclosure;liveendpoint no readable body. No jobdata addition/notice."
+      },
+      {
+        "classification": "primary-indexed-noncore-no-clear-upgrade",
+        "id": "Kin-99967c4f-e3cc-42b3-90d0-0f4499140c22",
+        "source": "https://jobs.ashbyhq.com/kin/99967c4f-e3cc-42b3-90d0-0f4499140c22/",
+        "result": "Primary indexed JD:FTremote PricingRiskAnalyst,0–2projects accepted,80–115K+equity. Statepricing/insuranceperformance/reporting usingAIcoding/analytics tools;not established coreAppliedAI/MLE,rangeoverlapsRyan. LivebodyJavaScript-only;Texas/start/OPT unverified. No notice."
+      },
+      {
+        "classification": "primary-listed-outside-target",
+        "id": "Amazon-10618478",
+        "source": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+        "result": "Exact official JD inaccessible. Primary Amazon SanFranciscoBayArea careers listing explicitly locates this requisition inSanFranciscoCA. BroadUSrawtag not proof ofTexasremote. No verifiedTexas/cohort/degree/experience/OPT. No notice."
+      },
+      {
+        "classification": "official-JD-unverified",
+        "company": "Affirm",
+        "source": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+        "result": "Official endpoint inaccessible; exact employer/ID lookups where available did not establish matching readable primary JD. Opening,Texas,coreAI,experience,postMay2027start,OPT/STEM/I983 andclearRyanupgrade unverified. Not in335;no addition ornotice. Source flags not used as status proof."
+      },
+      {
+        "classification": "official-JD-unverified",
+        "company": "PowerSchool Group",
+        "source": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false",
+        "result": "Official endpoint inaccessible; exact employer/ID lookups where available did not establish matching readable primary JD. Opening,Texas,coreAI,experience,postMay2027start,OPT/STEM/I983 andclearRyanupgrade unverified. Not in335;no addition ornotice. Source flags not used as status proof."
+      },
+      {
+        "classification": "official-JD-unverified",
+        "company": "Toyota",
+        "source": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Engineer---Software-Development-Engineering_10340953",
+        "result": "Official endpoint inaccessible; exact employer/ID lookups where available did not establish matching readable primary JD. Opening,Texas,coreAI,experience,postMay2027start,OPT/STEM/I983 andclearRyanupgrade unverified. Not in335;no addition ornotice. Source flags not used as status proof."
+      },
+      {
+        "classification": "official-JD-unverified",
+        "company": "Gruve",
+        "source": "https://gruve.ai/careers/?gh_jid=5496553008",
+        "result": "Official endpoint inaccessible; exact employer/ID lookups where available did not establish matching readable primary JD. Opening,Texas,coreAI,experience,postMay2027start,OPT/STEM/I983 andclearRyanupgrade unverified. Not in335;no addition ornotice. Source flags not used as status proof."
+      },
+      {
+        "classification": "official-JD-unverified",
+        "company": "Coco Robotics",
+        "source": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true",
+        "result": "Official endpoint inaccessible; exact employer/ID lookups where available did not establish matching readable primary JD. Opening,Texas,coreAI,experience,postMay2027start,OPT/STEM/I983 andclearRyanupgrade unverified. Not in335;no addition ornotice. Source flags not used as status proof."
+      },
+      {
+        "classification": "restored-source-official-JD-unverified",
+        "id": "Microsoft-1970393556914839",
+        "source": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
+        "result": "OfficialURL returns CEAI title plus generic configuration/application schema rather than identifiable roleJD/location/requirements. Source restored flag not officialopening evidence. Texas/experience/start/OPT/upgradeunverified."
+      },
+      {
+        "classification": "source-reappearance-official-JD-unverified",
+        "id": "RTX-01890761",
+        "source": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-REMOTE/Full-Stack-AI-ML-Developer--Remote-_01890761",
+        "result": "OfficialWorkday no readable lines. US-CT-REMOTE source label notTexasremoteproof;opening,coreAI/experience/start/citizenship/OPT unverified. No notice."
+      }
+    ],
+    "coverage": "Fresh main jobs.json335records, Dallas/Austin source pages, latest independent audit/recent commits and both upstream README baselines/current snapshots checked.43interveningrawcommits accounted for,14empty independentlyconfirmed;no new raw-gap queue. Incremental discovery and11primary candidate attempts,not exhaustive335-record/all-employerATS revalidation. Existing8candidate verification items retained plus8new unresolved candidate items. Publishedpages inaccessible;.github/workflows NOT_FOUND onreadablemain;Pagesdeployment notjobdiscovery. Applicationstates,JDarchives andexclusions preserved;no scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-01T09:32:24Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
