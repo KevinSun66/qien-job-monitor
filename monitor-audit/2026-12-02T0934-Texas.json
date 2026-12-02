@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T15:34:53Z",
+  "checkedAt": "2026-12-02T15:35:33Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "e41f9b57dc66de8fd29916fd665607cb1a19f331",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T0835-Texas.json",
+      "sha": "f0827aa39a39fcfe62f958301945e24c71a44df4",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-02T14:37:22Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh GitHub Contents API returned NOT_FOUND404 on readable main. No job-discovery workflow verified; Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted and inaccessible; both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "ecfadf65520ff580d6e37f2522606fb9ba5b9aec",
+      "baselineReadmeSha": "9d7de54f948a251e10ba626396134eb4562bd5d1",
+      "latestReadmeCommit": "7e180c4778c3eb42755411f0e156a61b16d090ec",
+      "latestRawCommit": "429f53ce5bd95f327034756e9a80b11a1532393f",
+      "rawCommitsInspected": [
+        "1f35e4a6499e235c5cccf5555e35bebb8df7040a",
+        "429f53ce5bd95f327034756e9a80b11a1532393f"
+      ],
+      "rawCommitsUninspected": [],
+      "emptyCommitsVerified": [],
+      "urlDelta": {
+        "before": 578,
+        "after": 578,
+        "added": [
+          "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Client---Global-Strategy---Macro-Group--Full-Time-Analyst--New-York-City---US--2027_26985336?utm_source=Simplify&ref=Simplify"
+        ],
+        "removed": [
+          "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462?utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 193,
+        "after": 193,
+        "added": [],
+        "removed": [],
+        "method": "Unique HTML rows matching Dallas/Austin/Plano/Irving/Coppell/Richardson/Fort Worth/Remote in USA; numeric d/mo/h/w age normalized in both snapshots. Count differs from prior d-only normalizer; no real metro delta."
+      },
+      "rawAddedRecords": 3,
+      "result": "Both complete raw diffs read. Three source additions: M&T technology program BuffaloNY, Cotiviti associateSWE USremote20757, Citi macro/strategy NYC26985336. Three source inactive transitions: AdobeSanJoseR173462, AccentureBristolR00355282, MassGeneralBostonRQ4088077. README adds NYC Citi and removes CAAdobe;578ApplyURLs. Metro rows unchanged. Source flags not official closure proof; raw-only Cotiviti checked separately."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "readmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "latestCommit": "e6c4daa33696417f107d6695983a96a44f89b08d",
+      "urlDelta": {
+        "before": 472,
+        "after": 472,
+        "added": [],
+        "removed": []
+      },
+      "result": "Fresh README blob and latest commit unchanged;472ApplyURLs."
+    },
+    "otherSources": [
+      "Cotiviti20757 direct source-linked official iCIMS URL inaccessible. Exact-ID primary-domain search produced secondary copies and different official requisitions, not verified exact primary JD. Other Cotiviti requisitions not substituted. Both deployed city URLs inaccessible."
+    ],
+    "newTexasLeadsReviewed": 1,
+    "existingOrPreviouslySeenLeadsRechecked": 0,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "pending-exact-official-JD-and-eligibility",
+        "id": "Cotiviti-20757",
+        "source": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false",
+        "result": "Raw source labels AssociateSoftwareEngineer USremote. Exact official endpoint inaccessible; primary-domain exact-ID search has no readable matchingprimaryJD. Secondary copies insufficient to establish duties/experience/Texas/2027start/OPT/STEM/I983/pay/clearRyanupgrade. Do not infer coreAI from companyanalytics branding orAIcoding-assistant mentions. Add to candidateverification queue only; no jobaddition/notice."
+      },
+      {
+        "classification": "source-outside-target",
+        "id": "MTBank-R92529",
+        "source": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Enterprise-Resilience-Services_R92529",
+        "result": "New source located BuffaloNY, not targetTexas. Not officially verified eligible; no addition/notice."
+      },
+      {
+        "classification": "source-outside-target-and-role",
+        "id": "Citi-26985336",
+        "source": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Client---Global-Strategy---Macro-Group--Full-Time-Analyst--New-York-City---US--2027_26985336",
+        "result": "New source NYC strategy/macro analyst, no targetTexas/coreAppliedAI eligibility established; no addition/notice."
+      }
+    ],
+    "coverage": "Incremental scan of two complete raw diffs and two fresh upstream READMEs; all three new source records triaged, one USremote candidate official-verification attempt. Not exhaustive335-record/allATS revalidation. Fresh main jobs/city sources/latest independent audit/recent commits inspected. Existing19pending retained plusCotiviti20757. No source gaps. Company exclusions/application states/JD archives unchanged; no scraper created."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "H2Oai-FQrRrbP34W Texas-remote/live-acceptance/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T14:37:22Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
