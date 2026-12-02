@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T07:14:53Z",
+  "checkedAt": "2026-12-02T07:16:04Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "cb1f80167ff04ea4e962057be9973667de4dadea",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T0025-Texas.json",
+      "sha": "be27fef06be08972a6232376a613ebd593d7b26c",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-02T06:26:24Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "a5a532ada46ab54a32175c7c9c8376c3284bc4ab",
+      "baselineReadmeSha": "9bc95dd844ed52290dc2801583f073f0169d91f7",
+      "latestReadmeCommit": "046a89c54c736410de51daae53e46e951c9556da",
+      "latestRawCommit": "7cd8b56743818b92e3281f8b8394c6f2c6d344d4",
+      "rawCommitsInspected": [
+        "8c192429ed523f4d355a880483e466c972baccca",
+        "7cd8b56743818b92e3281f8b8394c6f2c6d344d4"
+      ],
+      "rawCommitsUninspected": [],
+      "metroDelta": {
+        "before": 171,
+        "after": 171,
+        "added": [],
+        "removed": []
+      },
+      "result": "Both fresh raw diffs fully inspected. Zero additions. Source removes old AbbottCAinactive,SainsburyUKinactive,SigmaComputingSF/NY and marks E.ONNextUKtechnician and BrainCoMLE inactive. README581to579ApplyURLs removesSigma/BrainCo;171metro rowsunchanged. Source removal/inactive flags are not official closure evidence. No targetTexas delta or verified existing-record status change.",
+      "urlDelta": {
+        "before": 581,
+        "after": 579,
+        "added": [],
+        "removed": [
+          "https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003?utm_source=Simplify&ref=Simplify",
+          "https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd/application?embed=true&utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "historicalGapsResolved": [],
+      "emptyCommitsVerified": [],
+      "rawAddedRecords": 0
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "a1a67bbe1ff0330b7b89dad5180d351ce09691e7",
+      "readmeSha": "a1a67bbe1ff0330b7b89dad5180d351ce09691e7",
+      "latestCommit": "b9f05d4bf73e0f9ce17b68c1216f48baff9d6026",
+      "result": "Fresh README and latest commit b9f05d4 unchanged.460uniqueApplyURLs,no delta.",
+      "urlDelta": {
+        "before": 460,
+        "after": 460,
+        "added": [],
+        "removed": []
+      }
+    },
+    "otherSources": [
+      "Toyota10340953 officialWorkday and corporatejob-ID endpoints attempted,inaccessible. Gruve5496553008 officialendpoint attempted,inaccessible. Exactofficial-domain searches did not establish matchingJDs. NeighboringToyota maintenanceJD anddifferentGruvejobID discarded rather than applied to these roles. BothdeployedcityURLs inaccessible;main sourcepagesread."
+    ],
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 2,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "previously-seen-official-JD-unverified",
+        "id": "Toyota-10340953",
+        "source": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Engineer---Software-Development-Engineering_10340953",
+        "result": "Both Workday and corporate job-ID endpoint inaccessible;official-domain exactID search didnotyieldmatchingJD. NeighborToyota maintenance role's explicitOPTban not transferred to thisjob. CoreAI,liveopening,experience,postMay2027start,OPT/STEM/I983andRyanupgrade remainunverified. Pendingpreserved."
+      },
+      {
+        "classification": "previously-seen-official-JD-unverified",
+        "id": "Gruve-5496553008",
+        "source": "https://gruve.ai/careers/?gh_jid=5496553008",
+        "result": "Official endpoint inaccessible. ExactID search yields corporatepages/differentjobID5493343008,notmatchingJD. Plano corporateoffice notjob-locationproof. Opening,coreAI,Texasremote,experience,start,OPT/STEMandupgrade unverified. Priorupstreaminactiveflag notofficialclosure. Pendingpreserved."
+      }
+    ],
+    "coverage": "Incremental source scan plus2pendingcandidatechecks,notexhaustive335-record/allATS revalidation. Freshfullmainjobs.json/citysources,latestindependentaudit/recentcommits,bothupstreamREADMEs read;2rawdiffs inspected. No new verified eligible opening or existing-record status change.16candidateverification items retained;raw-gapqueue empty. Publishedpages inaccessible;.github/workflows NOT_FOUND onreadablemain;Pagesdeploynotjobcrawl. Companyexclusions/applicationstates/JDarchivesunchanged;no scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T06:26:24Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
