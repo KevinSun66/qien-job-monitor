@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T19:30:13Z",
+  "checkedAt": "2026-12-02T19:30:50Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "a47a8ef6291a0b1d3f35e07dd38732f6c861c8a4",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T1249-Texas.json",
+      "sha": "f6b27f3e6eae0dd530eb0633b0bb4a02476b0fa7",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-02T18:51:25Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh GitHub Contents API returned NOT_FOUND404 on readable main. No job-discovery workflow verified; Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted and inaccessible; fresh main source pages read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "8109f41d6d86ee386330faf55675ed3f87ae3eef",
+      "baselineReadmeSha": "d6fc4705eb63190282298df19ccd13fa30de0b11",
+      "latestReadmeCommit": "c4deae2a6e230cec9fc77e3d224cf5ddfddc2e16",
+      "latestRawCommit": "8385a1a7260e463a36ba840b202fc4dd88cb9c3e",
+      "rawCommitsInspected": [
+        "8385a1a7260e463a36ba840b202fc4dd88cb9c3e"
+      ],
+      "rawCommitsUninspected": [],
+      "emptyCommitsVerified": [],
+      "urlDelta": {
+        "before": 575,
+        "after": 575,
+        "added": [],
+        "removed": []
+      },
+      "metroDelta": {
+        "before": 193,
+        "after": 193,
+        "added": [],
+        "removed": [],
+        "method": "Unique HTML rows matching Dallas/Austin/Plano/Irving/Coppell/Richardson/Fort Worth/Remote in USA; numeric d/mo/h/w age normalized in both snapshots. Count differs from prior d-only normalizer; no real metro delta."
+      },
+      "rawAddedRecords": 0,
+      "result": "Complete fresh rawdiff read: seven active-to-inactive flags for Globus/JHUAPL/Amazon10576161/HP/Draper/HPEembedded/Huntington. No added records. README575ApplyURLs and193normalizedmetro rows unchanged. HPE SpringTX embedded is excluded; no sourceflag promoted to officialclosure."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "readmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "latestCommit": "e6c4daa33696417f107d6695983a96a44f89b08d",
+      "urlDelta": {
+        "before": 472,
+        "after": 472,
+        "added": [],
+        "removed": []
+      },
+      "result": "Fresh README blob and latestcommit unchanged;472ApplyURLs."
+    },
+    "otherSources": [
+      "Amazon10576161 exact officialJD readable (crawl2daysago) despite sourceinactive; fails explicitexperience requirements. RTX01890761 exact official-indexedJD readable via primarydomainsearch (crawl lastweek), directpageinaccessible; explicit UScitizenship and2+years exclude independently of openstate. Microsoft1970393557053863 primaryexact-IDsearch found no matchingJD. Both deployedcityURLs inaccessible."
+    ],
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 3,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "experience-hard-gate-rejected",
+        "id": "Amazon-10576161",
+        "source": "https://amazon.jobs/en/jobs/10576161/software-dev-engineer-prime-video-personalization-discovery",
+        "result": "Official JD readable withApplylink: 3+years noninternshipprofessionalSWE,2+years architecture andadditional1+yearrequirements. Failszeroexperiencegate notwithstanding genericnewgrad/all-US-locationboilerplate mentioningAustin. Jobdetail locationsCA/NY/WA. Sourceinactive notofficialclosureproof; currentacceptance/start/OPT not verified. No localrecord ornotice."
+      },
+      {
+        "classification": "official-index-citizenship-and-experience-rejected",
+        "id": "RTX-01890761",
+        "source": "https://careers.rtx.com/de/de/job/01890761/Full-Stack-AI-ML-Developer-Remote",
+        "result": "Exact official indexedJD explicitly requires UScitizenship toaccessprogram/contractinformation andbachelorswith2+yearsapplicablework. FullstackAI/MLFoundryrole,US-CT-remote. Directpage inaccessible, currentacceptanceunverified; hardeligibilityexclusion independentofstate. Remove thisreqfromcandidatepending; preservehistoryhere/prioraudits. Not in335localjobs; no job/app/archivechange ornotice."
+      },
+      {
+        "classification": "pending-exact-primary-JD",
+        "id": "Microsoft-1970393557053863",
+        "source": "https://careers.microsoft.com",
+        "result": "Fresh exact-ID primarydomainsearch no matching readableJD; no location/experience/start/OPT/openstateinference. Existingcandidateverificationretained."
+      }
+    ],
+    "resolvedCandidateVerification": [
+      {
+        "id": "RTX-01890761",
+        "result": "Excluded: explicit UScitizenship andminimum2+years inexactofficialindexedJD.",
+        "source": "https://careers.rtx.com/de/de/job/01890761/Full-Stack-AI-ML-Developer-Remote"
+      }
+    ],
+    "coverage": "Incremental scanofonecomplete rawdiff/twofreshREADMEs andthreeleadchecks; notexhaustive335-record/allATSrevalidation. Fresh mainjobs/citysources/latestindependentaudit/recentcommits inspected. Prior22candidatepending becomes21afterRTX hardexclusion; nojobdatachanges. No sourcegaps. Companyexclusions/applicationstates/JDarchivespreserved; noscraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "H2Oai-FQrRrbP34W Texas-remote/live-acceptance/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Schwab-129593 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T18:51:25Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
