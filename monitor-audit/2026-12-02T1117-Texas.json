@@ -132,8 +132,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -160,8 +160,11 @@
       "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
       "Schwab-129593 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-02T16:09:46Z",
+    "lastSuccessfulWriteAt": "2026-12-02T17:18:34Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "43b32106070c986758ace12703fd2aa7cbb36408",
+      "verifiedAuditBlob": "ec694219c44730361db34937cf982b794032318a"
+    }
   }
 }
