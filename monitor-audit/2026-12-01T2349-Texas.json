@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "monitor": "Qien Texas Applied AI/ML/Data Science",
   "startedAt": "2026-12-02T05:49:40Z",
-  "checkedAt": "2026-12-02T05:52:35Z",
+  "checkedAt": "2026-12-02T05:53:04Z",
   "repository": "KevinSun66/qien-job-monitor",
   "branch": "main",
   "repositorySnapshotBefore": {
@@ -211,7 +211,7 @@
       "Official URL attempts for nine raw-source Texas/USremote candidates plus restored Microsoft CEAI and RTX ML remote. Two search engines used to resolve exact primary JDs. Citi corporate JD readable. Dell/Kin primary indexed JDs available but live bodies unreadable/JavaScript-only. Amazon primary careers listing identifies San Francisco. Alternate Affirm search result has a different requisition and Canada location, so not substituted for8221921003. Both deployed city URLs inaccessible; main source pages read."
     ],
     "newTexasLeadsReviewed": 9,
-    "existingOrPreviouslySeenLeadsRechecked": 2,
+    "existingOrPreviouslySeenLeadsRechecked": 4,
     "newVerifiedEligibleListings": 0,
     "verifiedStatusChanges": 0,
     "observations": [
@@ -280,9 +280,21 @@
         "id": "RTX-01890761",
         "source": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-REMOTE/Full-Stack-AI-ML-Developer--Remote-_01890761",
         "result": "OfficialWorkday no readable lines. US-CT-REMOTE source label notTexasremoteproof;opening,coreAI/experience/start/citizenship/OPT unverified. No notice."
+      },
+      {
+        "classification": "official-noncore-scope-no-verified-upgrade",
+        "id": "Virtu-5065990002",
+        "source": "https://job-boards.greenhouse.io/virtu/jobs/5065990002",
+        "result": "Live official JD/application form:AutomationDeveloper,Austin;tradeoperations/compliance workflow automation,SQL/Python/Java,internalinterfaces/reconciliation/controls.2+workingyears is preferred andtalentedgraduatesconsidered,not hardminimum. CoreAppliedAI/MLnotdemonstrated. Pay,2027start,OPT/STEMunverified;sponsorshipquestionnotapprovalorban. No notice/jobaddition."
+      },
+      {
+        "classification": "restored-source-official-unverified",
+        "id": "Schneider-141336",
+        "source": "https://se.jibeapply.com/jobs/141336?icims=1&lang=en-us",
+        "result": "Restoredsource lead officialendpoint inaccessible. Texas,coreAI,experience,start,OPTandupgradeunverified. No sourceflagusedasofficialstatus;nojobaddition."
       }
     ],
-    "coverage": "Fresh main jobs.json335records, Dallas/Austin source pages, latest independent audit/recent commits and both upstream README baselines/current snapshots checked.43interveningrawcommits accounted for,14empty independentlyconfirmed;no new raw-gap queue. Incremental discovery and11primary candidate attempts,not exhaustive335-record/all-employerATS revalidation. Existing8candidate verification items retained plus8new unresolved candidate items. Publishedpages inaccessible;.github/workflows NOT_FOUND onreadablemain;Pagesdeployment notjobdiscovery. Applicationstates,JDarchives andexclusions preserved;no scraper."
+    "coverage": "Fresh main jobs.json335records, Dallas/Austin source pages, latest independent audit/recent commits and both upstream README baselines/current snapshots checked.43interveningrawcommits accounted for,14empty independentlyconfirmed;no new raw-gap queue. Incremental discovery and13primary candidate attempts,not exhaustive335-record/all-employerATS revalidation. Existing8candidate verification items retained plus8new unresolved candidate items. Publishedpages inaccessible;.github/workflows NOT_FOUND onreadablemain;Pagesdeployment notjobdiscovery. Applicationstates,JDarchives andexclusions preserved;no scraper."
   },
   "screening": {
     "qualifiedCandidates": 0,
@@ -304,8 +316,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-verification",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -326,8 +338,11 @@
       "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
       "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM"
     ],
-    "lastSuccessfulWriteAt": "2026-12-01T09:32:24Z",
+    "lastSuccessfulWriteAt": "2026-12-02T05:52:35Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "62f5497f5ca507a0af140a336c1cbeeaa09cbf4b",
+      "verifiedAuditBlob": "081ffa5208975dd07c087e46a78c828caf4e837e"
+    }
   }
 }
