@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T16:08:20Z",
+  "checkedAt": "2026-12-02T16:09:03Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "85235457e62560b585a4f72c2a790a6c1f7e7b50",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T0934-Texas.json",
+      "sha": "af19d3798bab2cd5278c4589647b0895d225415e",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-02T15:36:19Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh GitHub Contents API returned NOT_FOUND404 on readable main. No job-discovery workflow verified; Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted and inaccessible; both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "470c041de66fe07cef46351da895b5307dd5e6c4",
+      "baselineReadmeSha": "ecfadf65520ff580d6e37f2522606fb9ba5b9aec",
+      "latestReadmeCommit": "1b0164959bcb57cb475d2ed86719f72de484a971",
+      "latestRawCommit": "15b6baf208732036291a361fc925a969d677eeee",
+      "rawCommitsInspected": [
+        "15b6baf208732036291a361fc925a969d677eeee"
+      ],
+      "rawCommitsUninspected": [],
+      "emptyCommitsVerified": [],
+      "urlDelta": {
+        "before": 578,
+        "after": 578,
+        "added": [
+          "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+          "https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify"
+        ],
+        "removed": [
+          "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5054904101?gh_jid=5054904101&utm_source=Simplify&ref=Simplify",
+          "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99125642?utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 193,
+        "after": 193,
+        "added": [],
+        "removed": [],
+        "method": "Unique HTML rows matching Dallas/Austin/Plano/Irving/Coppell/Richardson/Fort Worth/Remote in USA; numeric d/mo/h/w age normalized in both snapshots. Count differs from prior d-only normalizer; no real metro delta."
+      },
+      "rawAddedRecords": 5,
+      "result": "Complete raw diff read: five additions (RiversideOH, AmentumIN technician, GDMSAL, GruveAI Vibe Coder USremote5496454008, ParsonsMD). Six source active flags changed: ZurichWaterloo/FiservSunnyvale reopened; Barkleyreporting/Honeywell99125642/ThirdBridge5054904101/UMBR-9760 inactive. Source flags are not official status proof. README addsGDMS/Riverside, removesThirdBridge/Honeywell;578ApplyURLs,193normalizedmetro rows unchanged. Raw-only Gruve checked separately."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "readmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "latestCommit": "e6c4daa33696417f107d6695983a96a44f89b08d",
+      "urlDelta": {
+        "before": 472,
+        "after": 472,
+        "added": [],
+        "removed": []
+      },
+      "result": "Fresh README blob and latest commit unchanged;472ApplyURLs."
+    },
+    "otherSources": [
+      "Gruve5496454008 direct official careers URL inaccessible; exact-ID primary-domain and exact-title Greenhouse searches found no matching readable primary JD. UMBR-9760 exact source-linked official Workday URL inaccessible; exact-ID primary search returned other reqs, not matching JD. Secondary Gruve salary/title copies not used as eligibility or upgrade proof. Both deployed city URLs inaccessible."
+    ],
+    "newTexasLeadsReviewed": 1,
+    "existingOrPreviouslySeenLeadsRechecked": 1,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "pending-exact-primary-JD-and-eligibility",
+        "id": "Gruve-5496454008",
+        "source": "https://gruve.ai/careers/?gh_jid=5496454008",
+        "result": "New raw source AI Vibe Coder USremote; exact official endpoint inaccessible and no readable matching primary JD from searches. Distinct req from pending5496553008; do not conflate. Official duties/experience/Texas/start/OPT-STEM/I983/pay/clearRyanupgrade unverified. No jobaddition/notice; add candidateverification item."
+      },
+      {
+        "classification": "source-inactive-official-state-unverified",
+        "id": "UMB-R-9760",
+        "source": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760",
+        "result": "Source active true-to-false in this delta. Exact official endpoint inaccessible; search returns unrelated requisitions. Closure/eligibility not verified; do not change local record/application status. Existing candidateverification retained."
+      },
+      {
+        "classification": "source-outside-target",
+        "id": "Other-new-records",
+        "result": "RiversideBeavercreekOH, AmentumCraneIN electricaltechnician, GDMSHuntsvilleAL andParsonsFortMeadeMD source locations outside Dallas/Austin; no verified Texas eligibility. No additions or notices."
+      }
+    ],
+    "coverage": "Incremental source scan of one complete raw diff and two fresh READMEs; all five new source records triaged, one USremote lead and one prior status-related lead checked against primary sources. Not exhaustive335-record/allATS revalidation. Fresh mainjobs/citysources/latestindependentaudit/recentcommits inspected. Existing20pending retained plusGruve5496454008. No source gaps. Companyexclusions/applicationstates/JDarchives unchanged; no scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "H2Oai-FQrRrbP34W Texas-remote/live-acceptance/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T15:36:19Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
