@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T09:50:57Z",
+  "checkedAt": "2026-12-02T09:52:38Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "fe97c1601001215ffddbe89543c91e91d414efc8",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T0212-Texas.json",
+      "sha": "5d701c2546d997d113e31fa65bcc4d8d29452285",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-02T08:15:27Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API NOT_FOUND (404) on readable main; repository root has no .github directory. Pages deployment is not a job-discovery workflow."
+    },
+    "publishedPages": "Both live URLs attempted but inaccessible; fresh Dallas/Austin main source pages read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "49b41ce78510c7be4989106dc01a75fa3324f8d7",
+      "baselineReadmeSha": "99dbab371d4df6aa8889b85f112a572379ca3077",
+      "latestReadmeCommit": "703b107bed09472f6cc8452f38ac49007442c384",
+      "latestRawCommit": "57fd730d092045952a1f62b10e4678f6fb4a1dc0",
+      "rawCommitsInspected": [
+        "97fa2a582b866cd0f74ad8fea3b3445ca7bdb7f2",
+        "de960b768933ef915f7b0fa24a7e7949eb0dcf80",
+        "57fd730d092045952a1f62b10e4678f6fb4a1dc0"
+      ],
+      "rawCommitsUninspected": [],
+      "emptyCommitsVerified": [
+        "97fa2a582b866cd0f74ad8fea3b3445ca7bdb7f2",
+        "de960b768933ef915f7b0fa24a7e7949eb0dcf80"
+      ],
+      "urlDelta": {
+        "before": 579,
+        "after": 579,
+        "added": [],
+        "removed": []
+      },
+      "metroDelta": {
+        "before": 206,
+        "after": 206,
+        "added": [],
+        "removed": [],
+        "method": "Unique HTML table rows matching Dallas/Austin/Plano/Irving/Coppell/Richardson/Fort Worth/Remote in USA; numeric age normalized. Broader than prior metro matcher; before and after computed with same current matcher."
+      },
+      "rawAddedRecords": 1,
+      "result": "Two commits verified empty through raw GitHub API stats total0/files[]. Latest raw diff fully read: one added Garmin Engineering Technician Olathe KS hardware; four source active-to-inactive transitions (two H2O.ai SWE, Toyota10325070, ByLight hardware11801); eight old inactive non-target entries removed upstream. No local records deleted or source flags treated as official closure."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "a1a67bbe1ff0330b7b89dad5180d351ce09691e7",
+      "readmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "latestCommit": "e6c4daa33696417f107d6695983a96a44f89b08d",
+      "urlDelta": {
+        "before": 460,
+        "after": 472,
+        "added": [
+          "https://go.vansh.nyc/1P8",
+          "https://go.vansh.nyc/1P9",
+          "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511",
+          "https://lifeattiktok.com/search/7668582542044072245",
+          "https://lifeattiktok.com/search/7674029284265838853",
+          "https://lifeattiktok.com/search/7626968373985429765",
+          "https://lifeattiktok.com/search/7675829388634392837",
+          "https://lifeattiktok.com/search/7231665935751940413",
+          "https://lifeattiktok.com/search/7639632990934960389",
+          "https://lifeattiktok.com/search/7668724383120804149",
+          "https://lifeattiktok.com/search/7280570149262117179",
+          "https://careers.qualcomm.com/careers/job/446722250929",
+          "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/396632",
+          "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/396633",
+          "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/34275"
+        ],
+        "removed": [
+          "https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Machine-Learning-Engineer-1_R445311",
+          "https://nro.applytojob.com/apply/ZUqk3KM0Jh/Data-Scientist",
+          "https://go.vansh.nyc/As"
+        ]
+      },
+      "result": "All 15 added Apply URLs triaged; two Honeywell URLs appear to describe same120511. Other additions source-located CA/Seattle/MN/VA, outside Texas; no official eligibility inferred. Three removed URLs not official closure evidence."
+    },
+    "otherSources": [
+      "Four official JD endpoints attempted: Honeywell120511 empty/unreadable including CX_1 alternate; Toyota10325070 inaccessible/empty; two H2O.ai official JazzHR JDs readable. Primary-domain search found Toyota exact official indexed JD (crawled yesterday); current acceptance not established. Search for Honeywell120511 only secondary copies; these are not eligibility/open-state proof. Both live city URLs inaccessible."
+    ],
+    "newTexasLeadsReviewed": 1,
+    "existingOrPreviouslySeenLeadsRechecked": 3,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "pending-official-verification",
+        "id": "Honeywell-120511",
+        "source": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511",
+        "result": "New source labels Remote/US and recent-grad2027. Primary endpoint has no readable JD; CX_1 alternate inaccessible; shortlink inaccessible. Secondary copies differ on remote/on-site. Official location, core AppliedAI/DS responsibilities, experience, post-May2027 start, OPT/STEM/I983 and clear Ryan upgrade unverified. No addition or notice; queued."
+      },
+      {
+        "classification": "experience-hard-gate-rejected",
+        "id": "H2Oai-QwA3SV58KB",
+        "source": "https://h2oai.applytojob.com/apply/QwA3SV58KB/Software-Engineer",
+        "result": "Official JD readable with application form, Atlanta header and US-remote text, full-stack PredictiveAI platform work, explicit minimum two years relevant professional experience. Application 0-2 choice does not override JD minimum. Fails zero-experience rule; Texas/start/OPT/upgrade not established. Do not infer closed from source inactive flag."
+      },
+      {
+        "classification": "experience-hard-gate-rejected",
+        "id": "H2Oai-E5OHXf0U55",
+        "source": "https://h2oai.applytojob.com/apply/E5OHXf0U55/Software-Engineer",
+        "result": "Official JD readable with application form, Denver header and US-remote text, PredictiveAI platform work; explicit minimum two years relevant professional experience. Fails hard gate; no notice. Source inactive is not official closure proof."
+      },
+      {
+        "classification": "official-index-work-authorization-rejected-current-status-unverified",
+        "id": "Toyota-10325070",
+        "source": "https://toyota.wd503.myworkdayjobs.com/en-US/TMNA/job/Software-Engineer_10325070",
+        "result": "Exact official indexed JD: Plano hybrid full-time, up to2years including internships/projects, generic cloud SWE not verified coreAI; expressly no immigration employment support including F-1OPT/STEMOPT/CPT. Source inactive and indexed Dec2enddate are not current closed-state proof: direct page empty/inaccessible. No local job/status change or notice."
+      }
+    ],
+    "coverage": "Incremental scan of two upstream READMEs, three raw Simplify commits (two verified empty), all15newMLsourceURLs, one new potentialUSremote Honeywell lead and three status-change-related SWE JD checks. Not exhaustive335-record/allATS revalidation. Fresh main jobs/city sourcepages/latest independent audit/recent commits inspected. Existing16pending candidates retained plusHoneywell120511. No raw gaps, no scraper, no exclusions/application/archive changes."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T08:15:27Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
