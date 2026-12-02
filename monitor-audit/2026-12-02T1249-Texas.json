@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T18:49:55Z",
+  "checkedAt": "2026-12-02T18:50:43Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "6b2e1452d752608c861b9b1a4c3c2b78b1aaab2d",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T1117-Texas.json",
+      "sha": "afd0d6aae5e7b322de43f40e880a36211818a408",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-02T17:18:45Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh GitHub Contents API returned NOT_FOUND404 on readable main. No job-discovery workflow verified; Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted and inaccessible; both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "d6fc4705eb63190282298df19ccd13fa30de0b11",
+      "baselineReadmeSha": "7351ecd0b6b7e5502ba57cb406bb4375eeee2d36",
+      "latestReadmeCommit": "33f600f223588d5abe8a9341677a94d4040003bb",
+      "latestRawCommit": "18b3dbf12c483b0fa39f4875e511121a8af3a72e",
+      "rawCommitsInspected": [
+        "132afd9112a87861c4da39cb0015e1c4fe8eb07a",
+        "c49c5966f24415a58d37ce2eaa1ff47901d7fbdd",
+        "18b3dbf12c483b0fa39f4875e511121a8af3a72e"
+      ],
+      "rawCommitsUninspected": [],
+      "emptyCommitsVerified": [],
+      "urlDelta": {
+        "before": 578,
+        "after": 575,
+        "added": [],
+        "removed": [
+          "https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program---Software-Engineer--Alpharetta---January-_R117617-1?utm_source=Simplify&ref=Simplify",
+          "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Data-Scientist---Remote-USA_R2603453?utm_source=Simplify&ref=Simplify",
+          "https://jobs.ashbyhq.com/old-mission-capital/a7b34fe6-cd82-4f17-b5d7-983aa354b505/application?embed=true&utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 193,
+        "after": 193,
+        "added": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/ICF-International?utm_source=GHList&utm_medium=company\">ICF International</a></strong></td>\n<td>Junior Data Scientist</td>\n<td>Remote in USA</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>"
+        ],
+        "removed": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/ICF-International?utm_source=GHList&utm_medium=company\">ICF International</a></strong></td>\n<td>Junior Data Scientist</td>\n<td>Remote in USA</td>\n<td><div align=\"center\"><a href=\"https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Data-Scientist---Remote-USA_R2603453?utm_source=Simplify&ref=Simplify\"><img src=\"https://i.imgur.com/fbjwDvo.png\" width=\"52\" alt=\"Apply\"></a> <a href=\"https://simplify.jobs/p/47ffb242-7946-4cbd-832d-ea8e2eb67d2a?utm_source=GHList\"><img src=\"https://i.imgur.com/aVnQdox.png\" width=\"28\" alt=\"Simplify\"></a></div></td>\n<td>AGE</td>\n</tr>"
+        ],
+        "method": "Unique HTML rows matching Dallas/Austin/Plano/Irving/Coppell/Richardson/Fort Worth/Remote in USA; numeric d/mo/h/w age normalized in both snapshots. Count differs from prior d-only normalizer; no real metro delta."
+      },
+      "rawAddedRecords": 1,
+      "result": "All three complete raw diffs inspected. One added Euromonitor freelance market researcher NYC, not target full-time AppliedAI. Eighteen source active-to-inactive flags; relevant checks ICF R2603453 and McMaster4463263009. MicronRichardsonHBMarchitect is hardware-excluded. README575ApplyURLs, down3 (RELX/ICF/OldMission); metro delta only ICF source lock. No source flags automatically promoted to local closure."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "readmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "latestCommit": "e6c4daa33696417f107d6695983a96a44f89b08d",
+      "urlDelta": {
+        "before": 472,
+        "after": 472,
+        "added": [],
+        "removed": []
+      },
+      "result": "Fresh README blob/latest commit unchanged;472ApplyURLs."
+    },
+    "otherSources": [
+      "ICF exact official Workday URL empty; exact-ID primary search returned complete indexed JD (crawl4daysago), enough to identify explicit minimum2years but not current acceptance. McMaster exact official Greenhouse URL redirects board error=true showing no current openings. Neither req exists among335localjobs; no job/app/archive mutation. Both deployed city URLs inaccessible."
+    ],
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 2,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "official-index-experience-hard-gate-rejected",
+        "id": "ICF-R2603453",
+        "source": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Data-Scientist---Remote-USA_R2603453",
+        "result": "Exact official indexed JD: JuniorDataScientist, USremote, Python/SQL/statistical-modeling/Databricks/QuickSight; minimum2+years Python dataanalysis/preparation/statisticalmodeling even though academic/projectexperience also mentioned. Fails explicitminimumexperience rule. PublicTrust andUSresidency3of5years are additional listedconditions, not assumed citizenship restriction. No newH1Bsponsorship doesnot establish OPTcompatibility. DirectJDempty/currentacceptanceunverified; no localrecordchange ornotice."
+      },
+      {
+        "classification": "official-source-unavailable-no-local-record",
+        "id": "McMaster-4463263009",
+        "source": "https://job-boards.greenhouse.io/mcmaster-carr-systems/jobs/4463263009",
+        "result": "Exact officiallink redirects to board?error=true showing no current openings. No matching local335job record; no trackedstatuschange towrite. Retain sourceavailability observation only; no fabricatedJD or localdeletion."
+      },
+      {
+        "classification": "source-outside-target-employment",
+        "id": "Euromonitor-BE2C1A4C98",
+        "source": "https://apply.workable.com/euromonitor/j/BE2C1A4C98/apply",
+        "result": "New source NYC freelance market researcher; no target full-time TexasAppliedAI eligibility established; no jobaddition/notice."
+      }
+    ],
+    "coverage": "Incremental scan of3complete rawdiffs andtwofreshREADMEs; new non-targetfreelanceaddition triaged, two status-related primarychecks. Notexhaustive335-record/allATSrevalidation. Freshmainjobs/citysources/latestindependentaudit/recentcommits inspected. Existing22candidateverification items retained; sourcegaps empty. Allapplicationstatuses/JDarchives/companyexclusions preserved; no scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "H2Oai-FQrRrbP34W Texas-remote/live-acceptance/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Schwab-129593 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T17:18:45Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
