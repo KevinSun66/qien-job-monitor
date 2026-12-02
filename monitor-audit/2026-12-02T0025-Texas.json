@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-02T06:25:01Z",
+  "checkedAt": "2026-12-02T06:25:41Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "b28be8bc8e0a8b865302d85f64be1724264a38e9",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-01T2349-Texas.json",
+      "sha": "59ac04f8e638e598b947eb488374fae67555e7ae",
+      "synced": true,
+      "pending": [],
+      "lastSuccessfulWriteAt": "2026-12-02T05:53:05Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "GitHub Contents API returned NOT_FOUND on readable main. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed URLs attempted but not retrievable; Dallas/Austin source pages read from main."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "9bc95dd844ed52290dc2801583f073f0169d91f7",
+      "baselineReadmeSha": "9bc95dd844ed52290dc2801583f073f0169d91f7",
+      "latestReadmeCommit": "770f0d0510e22ad25d346bc5b8c359e50f02b21f",
+      "latestRawCommit": "75bacb27f096968669d5bb329962d05b986ca745",
+      "rawCommitsInspected": [
+        "75bacb27f096968669d5bb329962d05b986ca745"
+      ],
+      "rawCommitsUninspected": [],
+      "metroDelta": {
+        "before": 171,
+        "after": 171,
+        "added": [],
+        "removed": []
+      },
+      "result": "One fresh raw diff fully inspected: Clemson Statistical and Research Analyst JR-11082 in South Carolina marked inactive by source. Zero added records. Fresh README blob unchanged,581ApplyURLs/171metro rows unchanged. No official closure inferred from source flag; no target Texas delta.",
+      "urlDelta": {
+        "before": 581,
+        "after": 581,
+        "added": [],
+        "removed": []
+      },
+      "historicalGapsResolved": [],
+      "emptyCommitsVerified": [],
+      "rawAddedRecords": 0
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "a1a67bbe1ff0330b7b89dad5180d351ce09691e7",
+      "readmeSha": "a1a67bbe1ff0330b7b89dad5180d351ce09691e7",
+      "latestCommit": "b9f05d4bf73e0f9ce17b68c1216f48baff9d6026",
+      "result": "Fresh README blob and latest commit b9f05d4 unchanged;460uniqueApplyURLs,no delta.",
+      "urlDelta": {
+        "before": 460,
+        "after": 460,
+        "added": [],
+        "removed": []
+      }
+    },
+    "otherSources": [
+      "Citi261011134 primary corporate JD and official Apply target rechecked. PowerSchool53182 exact official endpoint and official-domain search rechecked; unrelated neighboring requisitions discarded. Both deployed city URLs inaccessible; main source pages read."
+    ],
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 2,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "previously-seen-primary-JD-pending-eligibility",
+        "id": "Citi-261011134",
+        "source": "https://jobs.citi.com/job/irving/product-manager-responsible-ai/287/104037610048",
+        "result": "Primary JD still readable with Apply link:IrvinghybridFT,ResponsibleAIevaluation/safety/fairness/monitoring,DS/Python/SQL. Recommended0–3years includingprojects,notexactuser0–2window;Bacheloraccepted,Masterpreferred.107120–160680localbase,anticipatedclose2026-12-08. OfficialApplyWorkday targetreturnszero readablelines;actualacceptance notestablished. No2027cohort/postMaystart,OPT/STEM/I983ortravelconfirmation. No notice/addition;pendingpreserved."
+      },
+      {
+        "classification": "previously-seen-official-JD-unverified",
+        "id": "PowerSchool-53182",
+        "source": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false",
+        "result": "Official endpoint inaccessible. Exact-ID official-domain search returns neighboring jobIDs53183/53184/53185/53188etc,notmatching53182;none substituted. Liveopening,coreAI,experience,Texas,2027start,OPT/STEMandRyanupgrade remainunverified. Pendingpreserved."
+      }
+    ],
+    "coverage": "Fresh main jobs.json335records, Dallas/Austin source pages, latest independent audit/recent commits and both upstream READMEs checked. One fresh raw diff inspected; two pending candidates rechecked. Incremental scan, not exhaustive335-record/all-companyATS revalidation. No new verified eligible role or existing-record status change. Sixteen candidate verification items retained; raw-gap queue remains empty. Published pages inaccessible;.github/workflows NOT_FOUND on readablemain;Pages deployment is not jobdiscovery. Application states, JD archives and exclusions preserved;no scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No verified new opening passes all hard gates and clearly improves on the Ryan Associate Data Scientist return offer."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-verification",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "RTX-01890761 official JD/open/Texas/citizenship/experience/start/OPT-STEM"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T05:53:05Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
