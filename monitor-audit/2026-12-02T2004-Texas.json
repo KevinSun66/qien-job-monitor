@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T02:04:46Z",
+  "checkedAt": "2026-12-03T02:06:18Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "ab0279fa18c0f44a59e1075154d558efede8fc53",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T1821-Texas.json",
+      "sha": "b023e1a3131a431a1ebe3ede5a382178580ebf58",
+      "synced": true,
+      "lastSuccessfulWriteAt": "2026-12-03T00:22:38Z",
+      "verifiedFinalCommit": "ab0279fa18c0f44a59e1075154d558efede8fc53"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main path lookup NOT_FOUND404 on readable repository. No job-discovery workflow verified; Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted this run and inaccessible. Both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "d118c86741387ae11295af4eae95072ea3149866",
+      "readmeSha": "2058c9c3e7a3f406534cc23fadbd4c616b947a33",
+      "latestReadmeCommit": "5c463f0a5b87db83bc793708dff5c4c9a4b38716",
+      "latestRawCommit": "3583f747675aa72ca0e319c10ffe6959dcefa0c4",
+      "rawCommitsInspected": [
+        "f600ea8624c175bdf62114639897a893dd65d0f8",
+        "fe408ab0555c37de7491f6284abea698ef2d9b27",
+        "71bfb63b89c0de8794d4c8d537b9de400600123f",
+        "3583f747675aa72ca0e319c10ffe6959dcefa0c4"
+      ],
+      "rawCommitsUninspected": [],
+      "emptyCommitsVerified": [
+        "fe408ab0555c37de7491f6284abea698ef2d9b27"
+      ],
+      "urlDelta": {
+        "before": 581,
+        "after": 581,
+        "added": [],
+        "removed": []
+      },
+      "metroDelta": {
+        "before": 192,
+        "after": 192,
+        "added": [],
+        "removed": []
+      },
+      "rawAddedRecords": 1,
+      "sourceActiveFlagChanges": 3,
+      "historicalInactiveSourceRecordsRemoved": 7,
+      "result": "Four complete raw commit responses inspected including one verified empty commit. Boeing HuntsvilleAL electrical JR2026527967-1 added, Meta ASIC1451659813754708 reactivated, Schwab129593 and LeidosUK R-00194447 made inactive by source. Seven old inactive source records removed, including Intuit customer supportability with Plano among locations; no local deletion or inferred fresh closure."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "readmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "latestCommit": "e6c4daa33696417f107d6695983a96a44f89b08d",
+      "urlDelta": {
+        "before": 472,
+        "after": 472,
+        "added": [],
+        "removed": []
+      }
+    },
+    "newTexasLeadsReviewed": 0,
+    "existingOrPreviouslySeenLeadsRechecked": 1,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "id": "Schwab-129593",
+        "classification": "official-indexed-JD-hard-gate-rejection-source-state-conflict",
+        "source": "https://www.schwabjobs.com/job/southlake/associate-software-development-and-engineering/33727/102941735568",
+        "result": "Fresh matching official-domain indexed JD requires full-time start February1,2027, before allowed post-May2027 window. Southlake/Austin onsite; early-career NERD general front/back/full-stack software development, not verified core AI. Coursework/project experience accepted; no explicit minimum1+ in indexed requirements. US full-time authorization without sponsorship is stated but does not establish OPT/STEM/I983 compatibility. Official indexed pay $27.60–$52.74/hour and deadline2026-12-04; no clear Ryan upgrade established. Source says inactive while official search still lists role; direct iCIMS and detail opens inaccessible, so live acceptance/closure not verified. No local335-record match. Resolve candidate to hard-gate rejection in audit only; no job/status/application/archive mutation."
+      },
+      {
+        "id": "Boeing-JR2026527967-1",
+        "classification": "source-outside-target-hardware",
+        "source": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Entry-Level-Electrical-Engineer_JR2026527967-1",
+        "result": "Only new raw record is source-listed electrical hardware in HuntsvilleAL. Triage exclusion, not a verified target JD/opening; no addition or notification."
+      }
+    ],
+    "coverage": "Incremental comparison of two fresh READMEs and four complete raw commit responses since18:21CST audit; one new outside-target hardware record and three source flag changes reviewed. Targeted official endpoint/search verification for Schwab pending candidate; official-indexed February2027 start fails user gate. Not exhaustive335-record/all-company ATS revalidation. Original strict minimum experience, post-May2027 start, Dallas/Austin, OPT/STEM, company exclusions, hardware exclusions, Ryan benchmark and dedup rules retained. No scraper created."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No fully verified new actionable role passes all gates and clearly improves on Ryan."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
+    ],
+    "resolvedCandidateVerification": [
+      {
+        "id": "Schwab-129593",
+        "resolution": "Rejected for official-indexed mandatory February1,2027 start; retained in this audit, no history deleted."
+      }
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T00:22:38Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
