@@ -665,8 +665,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -692,8 +692,11 @@
       "Schwab-129593 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
       "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-02T22:21:28Z",
+    "lastSuccessfulWriteAt": "2026-12-03T00:11:08Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "02c63f557ce0d504213f11947cb032df177ac590",
+      "verifiedAuditBlob": "98182107ebaa7372ad5d0705eb7c2b69d539e134"
+    }
   }
 }
