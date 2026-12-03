@@ -113,8 +113,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -145,8 +145,11 @@
         "resolution": "Matching official-indexed JD minimum2+years fails strict experience gate; retained rejection audit, no history deletion."
       }
     ],
-    "lastSuccessfulWriteAt": "2026-12-03T11:40:15Z",
+    "lastSuccessfulWriteAt": "2026-12-03T12:38:14Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "b6e1ce5e311265f1c8548853bf140508091b4fc1",
+      "verifiedAuditBlob": "d28ad9a663432c4fb9b9d74d650f2355bca57aed"
+    }
   }
 }
