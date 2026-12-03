@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T08:40:51Z",
+  "checkedAt": "2026-12-03T08:41:51Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "91d2f7e42525b1c5c3500aec466c13bd25fa8228",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-03T0206-Texas.json",
+      "sha": "7f2429f12c9c2a7ae868295226b1661b4efc3d26",
+      "synced": true,
+      "lastSuccessfulWriteAt": "2026-12-03T08:07:32Z",
+      "verifiedFinalCommit": "91d2f7e42525b1c5c3500aec466c13bd25fa8228"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main directory lookup NOT_FOUND404 while repository/main files/audit readable. No job-discovery workflow verified. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted and inaccessible; both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "87e966b207875fb4bcdd47fd9726e9eb336ec4c5",
+      "readmeSha": "49bad093c4e13d6fdbad8b3183b278dd3f609b7f",
+      "latestReadmeCommit": "a6f80b06ad15fa1c562a88c9f1ef14e5307df7b5",
+      "latestRawCommit": "ee69580dccbb9ec20e6092e7ebcfe82a1e6dd88c",
+      "rawCommitsInspected": [
+        "ee69580dccbb9ec20e6092e7ebcfe82a1e6dd88c"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 577,
+        "after": 578,
+        "added": [
+          "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300?utm_source=Simplify&ref=Simplify"
+        ],
+        "removed": []
+      },
+      "metroDelta": {
+        "before": 192,
+        "after": 192,
+        "added": [],
+        "removed": []
+      },
+      "rawAddedRecords": 1,
+      "sourceActiveFlagChanges": 0,
+      "result": "Complete raw diff adds only Nike SoftwareEngineerI CP&I R-97300 BeavertonOR. No source active-state changes or metro-row delta."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "458eb3e6bb617d023ef64feaf857e1272593c62a",
+      "readmeSha": "458eb3e6bb617d023ef64feaf857e1272593c62a",
+      "latestCommit": "07299f7b69b6a2be015c270edd4d505cce1c6cd5",
+      "urlDelta": {
+        "before": 464,
+        "after": 464,
+        "added": [],
+        "removed": []
+      }
+    },
+    "newTexasLeadsReviewed": 0,
+    "newOutsideTargetLeadsReviewed": 1,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "id": "Nike-R-97300",
+        "classification": "official-indexed-outside-target",
+        "source": "https://careers.nike.com/software-engineer-i/job/R-97300",
+        "result": "Matching official search-indexed JD lists full-time BeavertonOregon, entry software0–2+ experience and merchandising/design web applications. AI/LLM interest is supplementary, not proof of coreAppliedAI role. Workday and official detail opens inaccessible, live acceptance unverified. Fails location; start/OPT/upgrade unverified. No addition/notification."
+      }
+    ],
+    "coverage": "Incremental scan of one complete raw diff and two fresh READMEs/recent commits since02:06CST audit. Sole new non-Texas lead exact official endpoints and primary-domain search checked. Not exhaustive335-record/all-employer ATS revalidation. Original Dallas/Austin/post-May2027/minimum-experience/OPT-STEM/company exclusions/hardware/Ryan-upgrade/dedup rules retained.21pending candidates retained. Applicationstates/JDarchives preserved; no scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No fully verified new actionable opening passes all original hard gates and clearly improves on Ryan."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T08:07:32Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
