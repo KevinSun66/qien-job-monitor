@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T00:07:48Z",
+  "checkedAt": "2026-12-03T00:11:08Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "098d8bb63f3ba3f6e0101564c09e6385388165a7",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-02T1620-Texas.json",
+      "sha": "4784125a25041aa17ae898f7ab3bd7351674b2e9",
+      "synced": true,
+      "lastSuccessfulWriteAt": "2026-12-02T22:21:28Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main directory lookup returned NOT_FOUND404 while repository and main files were readable. No job-discovery workflow verified. GitHub Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted this run and inaccessible. Both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "readmeSha": "d118c86741387ae11295af4eae95072ea3149866",
+      "baselineReadmeSha": "7cd3a29aff0dbfe0e0eeed343e00dbc2a766c17e",
+      "latestReadmeCommit": "74cc8b8261b110c23789660f2c92e6bb36ab4a85",
+      "latestRawCommit": "ad1d96004488abc253e63040cc7dfe4b12a9e2eb",
+      "rawCommitsInspected": [
+        "d618886e53c652d76c1802ee1ad922c40bc690d0",
+        "e3695018fc6e1aaa13a7e7b06c0be8dd4b7b2baa",
+        "9efb8e2d0f71d4cb734e37e1d225a4cbaa2103c2",
+        "ad1d96004488abc253e63040cc7dfe4b12a9e2eb"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 569,
+        "after": 581,
+        "added": [
+          "https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer?utm_source=Simplify&ref=Simplify",
+          "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+          "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376?utm_source=Simplify&ref=Simplify",
+          "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041?utm_source=Simplify&ref=Simplify",
+          "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineer-I--Onsite-_01875568?utm_source=Simplify&ref=Simplify",
+          "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242?utm_source=Simplify&ref=Simplify",
+          "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575?utm_source=Simplify&ref=Simplify",
+          "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589?utm_source=Simplify&ref=Simplify",
+          "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600?utm_source=Simplify&ref=Simplify",
+          "https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002?utm_source=Simplify&ref=Simplify",
+          "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129960?utm_source=Simplify&ref=Simplify",
+          "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003?utm_source=Simplify&ref=Simplify",
+          "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098?utm_source=Simplify&ref=Simplify",
+          "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/PA---Reading/Engineer-I-Product--Analog-IC-_R4727-26?utm_source=Simplify&ref=Simplify"
+        ],
+        "removed": [
+          "https://jobs.ashbyhq.com/keplar/9da9bb8e-d7f1-4247-b6da-8392ebc852bd/application?embed=true&utm_source=Simplify&ref=Simplify",
+          "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Huntsville-Alabama/Software-Engineer_R3001308?utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 193,
+        "after": 192,
+        "added": [],
+        "removed": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/Murj?utm_source=GHList&utm_medium=company\">Murj</a></strong></td>\n<td>Software Engineer 1</td>\n<td>Remote in USA</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>"
+        ]
+      },
+      "rawAddedRecords": 51,
+      "sourceActiveFlagChanges": 20,
+      "result": "Four complete raw diffs inspected: 27+24 new raw records; 20 source active-flag changes; 46 historical inactive source records removed. Source deletions/flags are not official closures and do not justify local deletion or status mutation."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "readmeSha": "ef59eee539dc7bb8a12ffe47adfd86482fd2e933",
+      "latestCommit": "e6c4daa33696417f107d6695983a96a44f89b08d",
+      "urlDelta": {
+        "before": 472,
+        "after": 472,
+        "added": [],
+        "removed": []
+      }
+    },
+    "newSourceRecords": [
+      {
+        "company": "Niagara Bottling",
+        "title": "Systems Development Engineer 1",
+        "locations": [
+          "Diamond Bar, CA"
+        ],
+        "url": "https://niagarawater.wd5.myworkdayjobs.com/niagara/job/Corp-Main---Diamond-Bar-CA/Systems-Development-Engineer-I_R57494"
+      },
+      {
+        "company": "iSoftStone",
+        "title": "Data Analyst",
+        "locations": [
+          "Menlo Park, CA"
+        ],
+        "url": "https://jobs.jobvite.com/isoftstone/job/oUDaBfw2?nl=1&nl=1&fr=false"
+      },
+      {
+        "company": "Moog",
+        "title": "Associate Electrical Engineer / Electronic Design Engineer",
+        "locations": [
+          "Phoenix, AZ"
+        ],
+        "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Phoenix-AZ/Associate-Electrical-Engineer---Electronic-Design-Engineer_R-26-21783"
+      },
+      {
+        "company": "HPR (Hyannis Port Research)",
+        "title": "FPGA Design & Verification Engineer 1",
+        "locations": [
+          "Needham, MA"
+        ],
+        "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003"
+      },
+      {
+        "company": "American Bureau of Shipping",
+        "title": "Data Scientist",
+        "locations": [
+          "Houston, TX"
+        ],
+        "url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091"
+      },
+      {
+        "company": "CTDI",
+        "title": "System Test Engineer",
+        "locations": [
+          "Charlestown, IN"
+        ],
+        "url": "https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=d7149134-67ae-4103-b807-07eb4bfc31df"
+      },
+      {
+        "company": "Panduit",
+        "title": "Embedded Firmware Development Engineer",
+        "locations": [
+          "Tinley Park, IL"
+        ],
+        "url": "https://panduit.wd1.myworkdayjobs.com/international/job/USA-IL-Tinley-Park-Rdg/Embedded-Firmware-Development-Engineer_R-30361-1"
+      },
+      {
+        "company": "Western Digital",
+        "title": "Senior Design & Failure Analysis Engineer",
+        "locations": [
+          "Irvine, CA"
+        ],
+        "url": "https://jobs.smartrecruiters.com/WesternDigital/744000164911129"
+      },
+      {
+        "company": "Space Dynamics Laboratory",
+        "title": "Software Engineer",
+        "locations": [
+          "Logan, UT"
+        ],
+        "url": "https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb/Software-Engineer"
+      },
+      {
+        "company": "Morgan Stanley",
+        "title": "Quantitative Strategist Associate - ETF Desk",
+        "locations": [
+          "NYC"
+        ],
+        "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Associate--ETF-Desk-Quantitative-Strategist---New-York-_JR046962"
+      },
+      {
+        "company": "eBay",
+        "title": "Software Engineer 2 - Search Backend",
+        "locations": [
+          "NYC"
+        ],
+        "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/New-York-City/Software-Engineer-2--Search-Backend_R0077548"
+      },
+      {
+        "company": "Northrop Grumman",
+        "title": "Associate Software Engineer",
+        "locations": [
+          "Palmdale, CA"
+        ],
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843"
+      },
+      {
+        "company": "Capital One",
+        "title": "Software Engineer New Grad - Card Expansion",
+        "locations": [
+          "Toronto, ON, Canada"
+        ],
+        "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041"
+      },
+      {
+        "company": "Microsoft",
+        "title": "Software Engineer",
+        "locations": [
+          "Redmond, WA"
+        ],
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113257"
+      },
+      {
+        "company": "RTX",
+        "title": "Systems Engineer 2 - Navy Radars",
+        "locations": [
+          "Portsmouth, RI"
+        ],
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Systems-Engrg-2--Navy-Radars-Portsmouth--RI_01892539"
+      },
+      {
+        "company": "Boeing",
+        "title": "Entry-Level Electrical Engineer",
+        "locations": [
+          "Huntsville, AL"
+        ],
+        "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Entry-Level-Electrical-Engineer_JR2026527967"
+      },
+      {
+        "company": "RTX",
+        "title": "Software Engineer 1",
+        "locations": [
+          "Sterling, VA"
+        ],
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376"
+      },
+      {
+        "company": "RTX",
+        "title": "Associate Software Engineer 1 - CDS - Engine System Software",
+        "locations": [
+          "East Hartford, CT"
+        ],
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
+      },
+      {
+        "company": "ViaSat",
+        "title": "Engineering Technician",
+        "locations": [
+          "Tempe, AZ"
+        ],
+        "url": "https://careers.viasat.com/jobs/11238?icims=1&lang=en-us"
+      },
+      {
+        "company": "Garmin",
+        "title": "Software Engineer 1",
+        "locations": [
+          "Olathe, KS"
+        ],
+        "url": "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us"
+      },
+      {
+        "company": "North Atlantic Industries",
+        "title": "Test Engineer 1",
+        "locations": [
+          "Bohemia, NY"
+        ],
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704000"
+      },
+      {
+        "company": "Tesla",
+        "title": "Firmware Software Development Engineer - SI Hardware",
+        "locations": [
+          "Austin, TX"
+        ],
+        "url": "https://www.tesla.com/careers/search/job/291734"
+      },
+      {
+        "company": "OUTFRONT Media",
+        "title": "Data Engineer",
+        "locations": [
+          "NYC"
+        ],
+        "url": "https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia/job/New-York-NY/Data-Engineer_R-005326"
+      },
+      {
+        "company": "Rothesay",
+        "title": "Quantitative Credit Risk Trader New Grad",
+        "locations": [
+          "London, UK"
+        ],
+        "url": "https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002"
+      },
+      {
+        "company": "Fin",
+        "title": "Senior Forward Deployed Product Manager",
+        "locations": [
+          "Chicago, IL"
+        ],
+        "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896"
+      },
+      {
+        "company": "Microchip Technology",
+        "title": "Engineer 1 - Product - Analog IC",
+        "locations": [
+          "Reading, PA"
+        ],
+        "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/PA---Reading/Engineer-I-Product--Analog-IC-_R4727-26"
+      },
+      {
+        "company": "Capgemini",
+        "title": "Junior Data & AI Engineer",
+        "locations": [
+          "NYC"
+        ],
+        "url": "https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors"
+      },
+      {
+        "company": "Cummins",
+        "title": "Electronic Systems Engineer - Software",
+        "locations": [
+          "Columbus, IN"
+        ],
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434901"
+      },
+      {
+        "company": "Cummins",
+        "title": "Product Manager",
+        "locations": [
+          "Seymour, IN"
+        ],
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443464"
+      },
+      {
+        "company": "Honeywell Aerospace",
+        "title": "Software Engineer 1",
+        "locations": [
+          "Minneapolis, MN"
+        ],
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129960"
+      },
+      {
+        "company": "Capgemini",
+        "title": "Associate Application Consultant",
+        "locations": [
+          "NYC"
+        ],
+        "url": "https://careers.capgemini.com/job/Bridgewater,-NJ-Campus-C&CA-Associate-Application-Consultant-NJ/1462768933/?ats=successfactors"
+      },
+      {
+        "company": "JP Morgan Chase",
+        "title": "Applied Artificial Intelligence/Machine Learning Senior Associate",
+        "locations": [
+          "Jersey City, NJ"
+        ],
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813440"
+      },
+      {
+        "company": "Air",
+        "title": "Data Engineer",
+        "locations": [
+          "Pittsburgh, PA"
+        ],
+        "url": "https://job-boards.greenhouse.io/air/jobs/4531343009"
+      },
+      {
+        "company": "Rady Children's Health",
+        "title": "BI Data Analyst - Information Systems",
+        "locations": [
+          "Orange, CA"
+        ],
+        "url": "https://rch.wd108.myworkdayjobs.com/Careers/job/Main-Campus---Orange/BI-Data-Analyst--Information-Systems_R-33822"
+      },
+      {
+        "company": "Kairos Power",
+        "title": "Software Engineer - Modeling and Simulation",
+        "locations": [
+          "Alameda, CA"
+        ],
+        "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240950004"
+      },
+      {
+        "company": "Huntington Bancshares",
+        "title": "VMO Governance Analyst 1",
+        "locations": [
+          "Columbus, OH"
+        ],
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/VMO-Governance-Analyst-I_R0077516"
+      },
+      {
+        "company": "Sysmex",
+        "title": "Market Research Contractor - Temp",
+        "locations": [
+          "United States"
+        ],
+        "url": "https://careers-sysmex.icims.com/jobs/5073/job?mobile=true&needsRedirect=false"
+      },
+      {
+        "company": "Hearst",
+        "title": "Audience Insights Analyst",
+        "locations": [
+          "Milwaukee, WI"
+        ],
+        "url": "https://job-boards.greenhouse.io/hearst/jobs/4529649009"
+      },
+      {
+        "company": "Red Arch Solutions",
+        "title": "Junior Software Engineer",
+        "locations": [
+          "Annapolis Junction, MD"
+        ],
+        "url": "https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer"
+      },
+      {
+        "company": "Adobe",
+        "title": "Machine Learning Engineer New Grad",
+        "locations": [
+          "San Jose, CA"
+        ],
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
+      },
+      {
+        "company": "Adobe",
+        "title": "Applied Scientist",
+        "locations": [
+          "Seattle, WA"
+        ],
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577"
+      },
+      {
+        "company": "Adobe",
+        "title": "Research Scientist/Engineer New Grad",
+        "locations": [
+          "SF"
+        ],
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600"
+      },
+      {
+        "company": "Adobe",
+        "title": "Research Scientist/Engineer New Grad",
+        "locations": [
+          "San Jose, CA"
+        ],
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589"
+      },
+      {
+        "company": "Marcus Thomas",
+        "title": "Associate Data Engineer",
+        "locations": [
+          "Cleveland, OH"
+        ],
+        "url": "https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92"
+      },
+      {
+        "company": "L3Harris Technologies",
+        "title": "Associate Integration / Test Engineer 1",
+        "locations": [
+          "Colorado Springs, CO"
+        ],
+        "url": "https://jobs.l3harris.com/job/Colorado-Springs-Associate,-Integration-Test-Engineer-1-CO-80916/1455240700/?ats=successfactors"
+      },
+      {
+        "company": "Cencora",
+        "title": "AI Engineer 1 - Applied/GenAI",
+        "locations": [
+          "Pennsylvania"
+        ],
+        "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668"
+      },
+      {
+        "company": "Axos Bank",
+        "title": "AI Automation Developer",
+        "locations": [
+          "San Diego, CA"
+        ],
+        "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053"
+      },
+      {
+        "company": "TikTok",
+        "title": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations",
+        "locations": [
+          "San Jose, CA"
+        ],
+        "url": "https://lifeattiktok.com/search/7714311398222809397"
+      },
+      {
+        "company": "Leidos",
+        "title": "Data Engineer",
+        "locations": [
+          "Remote in USA"
+        ],
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Engineer_R-00198147-1"
+      },
+      {
+        "company": "Booz Allen",
+        "title": "Lab Technician & Test Engineer",
+        "locations": [
+          "Albuquerque, NM"
+        ],
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Kirtland-AFB-NM/Lab-Technician---Test-Engineer_R0254608"
+      },
+      {
+        "company": "Ciena",
+        "title": "Lab Technician/Technologist",
+        "locations": [
+          "Québec City, QC, Canada"
+        ],
+        "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Technicien-Technologue-de-laboratoire---Lab-Technician-Technologist---onsite-in-Quebec-City_R032192"
+      }
+    ],
+    "sourceFlagChanges": [
+      {
+        "company": "Carvana",
+        "title": "Software Engineering",
+        "url": "https://www.carvana.com/careers/apply?gh_jid=7542940"
+      },
+      {
+        "company": "Abbott",
+        "title": "Associate Product Manager",
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31165697"
+      },
+      {
+        "company": "Dell Technologies",
+        "title": "Data Science Analyst",
+        "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/R271283"
+      },
+      {
+        "company": "Banner Engineering",
+        "title": "Electronic Technician - R&D Engineering",
+        "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=95433ee1-dbae-4f1b-a12c-88c3a0a1e4d4"
+      },
+      {
+        "company": "Trinzic",
+        "title": "Software Engineer 1",
+        "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Huntsville-Alabama/Software-Engineer_R3001308"
+      },
+      {
+        "company": "Accuray",
+        "title": "Motion Controls & Robotics Software Engineer",
+        "url": "https://accuray.wd5.myworkdayjobs.com/external/job/Madison-WI/Motion-Controls---Robotics-Software-Engineer_3259-1"
+      },
+      {
+        "company": "Base Power",
+        "title": "Failure Analysis Technician",
+        "url": "https://jobs.ashbyhq.com/base-power/2fab77c3-d853-41db-8a77-e97761562030/application?embed=true"
+      },
+      {
+        "company": "NVIDIA",
+        "title": "Backend Compiler Engineer New Grad",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
+      },
+      {
+        "company": "Microsoft",
+        "title": "Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425"
+      },
+      {
+        "company": "Litera",
+        "title": "Associate Software Engineer",
+        "url": "https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347"
+      },
+      {
+        "company": "Northrop Grumman",
+        "title": "Associate Software Engineer/Software Engineer - Associate Engineer Software (T01) - Engineer Software (T02)",
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer-Software-Engineer_R10245233"
+      },
+      {
+        "company": "Johnson Controls",
+        "title": "Software Engineer - Nextgen",
+        "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30279369"
+      },
+      {
+        "company": "RTX",
+        "title": "Software Engineer 1",
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineer-I--Onsite-_01875568"
+      },
+      {
+        "company": "Keysight Technologies",
+        "title": "Software Engineer-Semiconductor Technology - C#/.NET",
+        "url": "https://jobs.keysight.com/jobs/56448?icims=1"
+      },
+      {
+        "company": "MFS",
+        "title": "Data Management Analyst",
+        "url": "https://mfs.wd1.myworkdayjobs.com/en-US/MFS-Careers/job/Boston/Data-Management-Analyst_MFS-232021"
+      },
+      {
+        "company": "Empowerly",
+        "title": "Full Stack Software Engineer",
+        "url": "https://ats.rippling.com/empowerly/jobs/bf9b3e41-e94a-409e-8dc6-620f2cc0171b"
+      },
+      {
+        "company": "Keplar",
+        "title": "Software Engineer New Grad",
+        "url": "https://jobs.ashbyhq.com/keplar/9da9bb8e-d7f1-4247-b6da-8392ebc852bd/application?embed=true"
+      },
+      {
+        "company": "Apple",
+        "title": "Systems Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200695350"
+      },
+      {
+        "company": "Regeneron Pharmaceuticals",
+        "title": "Process Development Engineer 1 - Purification Data Analysis",
+        "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Process-Development-Engineer-I---Purification-Data-Analysis_R48653"
+      },
+      {
+        "company": "SECURE",
+        "title": "Operations Intelligence Analyst",
+        "url": "https://careers-canada-secure.icims.com/jobs/2465/job?mobile=true&needsRedirect=false"
+      }
+    ],
+    "newTexasLeadsReviewed": 1,
+    "newRemoteOrPotentialTexasLeadsReviewed": 2,
+    "existingOrPreviouslySeenLeadsRechecked": 1,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "classification": "official-search-index-evidence-hard-gate-failure",
+        "id": "Leidos-R-00198147-1",
+        "source": "https://careers.leidos.com/jobs/18537838-data-engineer",
+        "result": "Matching official search-indexed JD requires US citizenship and five years; duties are supply-chain data modeling/ETL, remote US and full time. Direct Workday and official-detail opens inaccessible; live acceptance not fully verified. Hard-gate rejection, no notification or job mutation."
+      },
+      {
+        "classification": "primary-JD-unavailable",
+        "id": "Cencora-R2613668",
+        "source": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668",
+        "result": "Source lists Pennsylvania/Remote-Pennsylvania. Exact JD inaccessible; primary-domain ID/title searches yielded no matching readable JD. Texas eligibility, live acceptance, duties, minimum experience, post-May2027 start, OPT/STEM/I983 and Ryan upgrade unverified. Unrelated Cencora requisitions not substituted; retain candidate verification only."
+      },
+      {
+        "classification": "source-hardware-excluded-primary-unavailable",
+        "id": "Tesla-291734",
+        "source": "https://www.tesla.com/careers/search/job/291734",
+        "result": "New source record Austin Firmware Software Development Engineer SI Hardware; excluded at source triage for firmware/hardware. Official URL attempted but inaccessible; no claim of verified JD or live state. No job addition or notification."
+      },
+      {
+        "classification": "source-inactive-official-state-unverified",
+        "id": "Dell-R271283",
+        "source": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/R271283",
+        "result": "Source Data Science Analyst active flag became false. Official endpoint redirects to Dell enterpriseplatform with no readable lines; exact-ID search no matching JD. No match in existing335 jobs; no verified closure or status mutation."
+      }
+    ],
+    "coverage": "Incremental scan of two fresh READMEs and four complete raw diffs, source triage of all51 new records and20 flag changes, targeted primary checks of Austin firmware, US-remote data, Pennsylvania AI and Dell source-status leads. Other new source records are outside Dallas/Austin or non-core/temporary, not verified recommendations. Not exhaustive335-record/all-employer ATS revalidation. Fresh main jobs/city source pages/latest audit/recent commits/workflow path inspected. Original company exclusions, Ryan baseline, application states and JD archives preserved; no scraper created."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No fully verified new actionable opening passes all original hard gates and clearly improves on Ryan. No job notification."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Schwab-129593 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-02T22:21:28Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
