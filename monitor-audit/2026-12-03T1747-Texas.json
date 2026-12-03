@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T23:47:43Z",
+  "checkedAt": "2026-12-03T23:49:33Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "67bc946f4e9da53654d3f058c85b63a256ecc013",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-03T1613-Texas.json",
+      "sha": "0e9c6cfd7d26c598eb10c4c16b216c0bdedd0a89",
+      "synced": true,
+      "verifiedFinalCommit": "67bc946f4e9da53654d3f058c85b63a256ecc013",
+      "verifiedFinalCommitAt": "2026-12-03T22:15:12Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main path NOT_FOUND404 while main files/audit readable. No job-discovery workflow verified; Pages deployment is not job discovery."
+    },
+    "publishedPages": {
+      "dallas": "attempted-inaccessible",
+      "austin": "attempted-inaccessible",
+      "sourcePages": "both freshly read on main"
+    }
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "19d1a450eacaac65e4d110bbd728b50a9a6e06fc",
+      "readmeSha": "7065e827fa11242aceb6a5dce509c74e4d0c88ae",
+      "latestReadmeCommit": "86849fab3166085130142ee72b4f48284ee1e77b",
+      "latestRawCommit": "17aded49eacefd78eb0fd35ac0b7f2837b60f842",
+      "rawCommitsInspected": [
+        "137842b9d7717898c0eca63d0f0c95402dfb583e",
+        "df8c1ed74554e6ccc989d18c2ce0ab4a5e8b012f",
+        "17aded49eacefd78eb0fd35ac0b7f2837b60f842"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 573,
+        "after": 569,
+        "added": [],
+        "removed": [
+          "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041?utm_source=Simplify&ref=Simplify",
+          "https://jobs.ashbyhq.com/evenup/19eb22cd-9540-49ed-840b-6422714413b5/application?embed=true&utm_source=Simplify&ref=Simplify",
+          "https://careers.astrion.us/jobs/24705?icims=1&utm_source=Simplify&ref=Simplify",
+          "https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 191,
+        "after": 189,
+        "added": [],
+        "removed": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/GM-Financial?utm_source=GHList&utm_medium=company\">GM financial</a></strong></td>\n<td>Software Development Engineer 1 - React</td>\n<td>Irving, TX</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>",
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/Dv01?utm_source=GHList&utm_medium=company\">dv01</a></strong></td>\n<td>Data Analytics Engineer 1</td>\n<td>Remote in USA</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>"
+        ]
+      }
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "readmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "latestCommit": "dc10b52dc5878ac9275eed7a0fa560c2e56a86d3",
+      "unchangedSincePriorRun": true,
+      "uniqueApplyUrls": 477
+    },
+    "counts": {
+      "newUpstreamSourceRecords": 10,
+      "sourceActiveFlagChanges": 31,
+      "historicalInactiveSourceRecordsRemoved": 58,
+      "newVerifiedEligibleListings": 0,
+      "officialSourceClosuresVerified": 0,
+      "verifiedLocalOpeningStatusChanges": 0,
+      "pendingCandidatesResolved": 0,
+      "notifications": 0,
+      "pendingCandidateVerification": 23
+    },
+    "sourceActiveFlags": [
+      {
+        "company": "Anduril",
+        "id": "7d9873a2-afea-4254-9ea2-9239888b1e16",
+        "title": "Data Analyst - Quality",
+        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5251234007",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "EvenUp",
+        "id": "5d0c84fa-1994-4946-a104-4a9b317a3f9c",
+        "title": "Software Engineer New Grad - AI Entities",
+        "url": "https://jobs.ashbyhq.com/evenup/19eb22cd-9540-49ed-840b-6422714413b5/application?embed=true",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "RTX",
+        "id": "607f542d-7038-47f1-8a20-26215c68cd91",
+        "title": "FPGA/Digital Design Engineer 2",
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/FPGA--Digital-Design-Engineer-II---Onsite_01879342",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Compunetix",
+        "id": "5ddb911a-674b-4f51-90af-01a951c5e2e6",
+        "title": "Software Engineer",
+        "url": "https://jobs.jobvite.com/compunetix/job/o25QAfwh?nl=1&nl=1&fr=false",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Avnet",
+        "id": "84b6f040-038a-4e74-87cc-01ec1cbd7531",
+        "title": "Computer Technician 1",
+        "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025139",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Enigma",
+        "id": "ca0cd3ef-a95c-4dd7-9c4c-88869ed44814",
+        "title": "Data Operations Associate",
+        "url": "https://job-boards.greenhouse.io/enigmaio/jobs/6803803",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Astrion",
+        "id": "9d9eb552-2b86-429d-875e-4c930c609200",
+        "title": "Junior Software Developer - Datalinks Test Flight",
+        "url": "https://careers.astrion.us/jobs/24705?icims=1",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Johns Hopkins Applied Physics Laboratory",
+        "id": "914e3741-1751-407f-8d52-bfa2a697f301",
+        "title": "Robotics & Autonomous Systems Engineer - Tailored Autonomous Systems",
+        "url": "https://careers.jhuapl.edu/jobs/59984?icims=1",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "LSEG",
+        "id": "8c0a75e5-6d0a-483c-9075-3347c814e23f",
+        "title": "Engineering Graduate Programme - New York",
+        "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/USA-New-York-28-Liberty-Street/Engineering-Graduate-Programme--New-York-_R0123409",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Oshkosh",
+        "id": "8fc38d4b-5a17-434f-a6f1-b147edfeebee",
+        "title": "Software Engineer",
+        "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Engineer---Software_R50694",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Discernis",
+        "id": "c7e4210b-fdb9-402c-8f8b-86db118cfd8b",
+        "title": "Software Engineer",
+        "url": "https://jobs.ashbyhq.com/discernis/53496201-b984-4e50-938e-19c21cf26667/application?embed=true",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Howmet Aerospace",
+        "id": "abf26402-60f0-4129-a75c-24adec9f205b",
+        "title": "AI Engineer",
+        "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120703",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Amentum",
+        "id": "b5b9c097-778b-4a2f-a815-d98d4aeeb867",
+        "title": "Vehicle Development Technician",
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MI-Detroit/Vehicle-Development-Technician_R0176143",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Avnet",
+        "id": "be118235-4a01-48da-8ddb-1bf4c1a32773",
+        "title": "Computer Technician 1",
+        "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025109",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Avnet",
+        "id": "aa8366d2-0d8d-4fbf-bd5f-73df7af19577",
+        "title": "Computer Technician 1",
+        "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025140",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Citi",
+        "id": "984b817e-b27f-4390-bc71-76ec217304aa",
+        "title": "Product Manager - Responsible AI",
+        "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Product-Manager--Responsible-AI_261011134",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Riverside Research",
+        "id": "b1a19e54-e96c-4e29-95ee-dc7e81fe9592",
+        "title": "Junior Software Engineer",
+        "url": "https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Capital One",
+        "id": "9fc9a6e2-aa16-4565-82e0-41e03d0a7fdd",
+        "title": "Software Engineer New Grad - Card Expansion",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Boyne Resorts",
+        "id": "8dabfbeb-9470-4bd5-a885-54da976acb82",
+        "title": "Systems Integration and Test Engineer",
+        "url": "https://careers.astrion.us/jobs/24513?icims=1",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Oracle",
+        "id": "cea6352a-da56-4d24-a4d4-4a5f5833eeec",
+        "title": "Undergrad Software Engineer - Oracle Cloud Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Moog",
+        "id": "b0ca25ea-e5fc-4b43-8de9-ced4572e1580",
+        "title": "Associate Design Engineer - PWB Design",
+        "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Associate-Design-Engineer--PWB-Design_R-26-19750",
+        "before": false,
+        "after": true
+      },
+      {
+        "company": "neurohire.ai",
+        "id": "e9a3bdc4-ee68-432d-a3e3-c7172f37b90b",
+        "title": "Business Data Analyst",
+        "url": "https://apply.workable.com/neurohire-dot-a-i/j/516C3CF516/apply",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "neurohire.ai",
+        "id": "c43fb91d-ea1e-4f4a-8ad9-b288107149ff",
+        "title": "Business Data Analyst",
+        "url": "https://apply.workable.com/neurohire-dot-a-i/j/DE75CD20B8/apply",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Charles Schwab",
+        "id": "3894dc6f-4a40-46a7-a802-6df2df2be783",
+        "title": "Associate Software Development & Engineering",
+        "url": "https://career-schwab.icims.com/jobs/129593/job?mobile=true&needsRedirect=false",
+        "before": false,
+        "after": true
+      },
+      {
+        "company": "RTX",
+        "id": "d9b367f5-ba8e-486f-a533-0fa2ef0e7e07",
+        "title": "Digital Design Engineer 1",
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Digital-Design-Engineer-I---onsite_01888918",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Waste Management",
+        "id": "ea459d56-dfe3-4724-b223-3585d6921435",
+        "title": "Analyst 1 – Business Intelligence",
+        "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355959",
+        "before": false,
+        "after": true
+      },
+      {
+        "company": "Zscaler",
+        "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
+        "title": "Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Tenaska",
+        "id": "926eb7dd-2e96-43cb-ba4e-8098af3f4cc6",
+        "title": "Settlement Reporting Analyst",
+        "url": "https://recruiting.ultipro.com/TEN1001TEINC/JobBoard/52989607-07f5-4be5-b6f7-1878fa879db5/OpportunityDetail?opportunityId=24d0c5e7-1915-4583-a00f-18ff44456330",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Avnet",
+        "id": "cf45e050-d44c-426f-9a49-e42f94e1a2c3",
+        "title": "Computer Technician 1",
+        "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025141",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Post Holdings",
+        "id": "e0a54868-af9b-4c9c-aeea-8f6c4cc4e2b0",
+        "title": "Business Intelligence Analyst",
+        "url": "https://jobs.postholdings.com/jobs/34729?icims=1&lang=en-us",
+        "before": true,
+        "after": false
+      },
+      {
+        "company": "Cencora",
+        "id": "d95a71cc-3a7d-4868-a7fa-65cbe84087fb",
+        "title": "AI Engineer 1 - Applied/GenAI",
+        "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668",
+        "before": true,
+        "after": false
+      }
+    ],
+    "newSourceRecords": [
+      {
+        "company": "AMD",
+        "id": "97327",
+        "title": "Software Development Engineer2",
+        "location": "Cambridge UK"
+      },
+      {
+        "company": "WGU",
+        "id": "JR-026780",
+        "title": "Associate Software Engineer",
+        "location": "Salt Lake City UT"
+      },
+      {
+        "company": "WGU",
+        "id": "JR-026778",
+        "title": "Associate Software Engineer",
+        "location": "Salt Lake City UT"
+      },
+      {
+        "company": "Quest Diagnostics",
+        "id": "75644",
+        "title": "Cogito Epic Apprentice",
+        "location": "Schaumburg IL"
+      },
+      {
+        "company": "HPE",
+        "id": "1218732",
+        "title": "VLSI ASIC Logic Design Engineer",
+        "location": "BloomingtonMN/ChippewaFallsWI/FortCollinsCO"
+      },
+      {
+        "company": "Keysight",
+        "id": "60963",
+        "title": "R&D Software Engineer",
+        "location": "Calabasas CA"
+      },
+      {
+        "company": "Sympera AI",
+        "id": "3323",
+        "title": "Forward Deployed Engineer",
+        "location": "London UK"
+      },
+      {
+        "company": "S&P Global",
+        "id": "331927-1",
+        "title": "OTC Derivatives Analyst",
+        "location": "NYC"
+      },
+      {
+        "company": "PNC",
+        "id": "R243415-1",
+        "title": "Product Innovation Development Program Analyst/Associate",
+        "location": "Philadelphia/Pittsburgh PA"
+      },
+      {
+        "company": "TTM",
+        "id": "R19470",
+        "title": "Test EngineerI",
+        "location": "Syracuse NY"
+      }
+    ],
+    "observations": [
+      {
+        "id": "new-source-triage",
+        "result": "10new records list no Dallas/Austin/Texas-remote option; several hardware/finance/ordinary SWE. None verified target AppliedAI role; no recommendation."
+      },
+      {
+        "id": "historical-cleanup",
+        "result": "58 deleted source records were already active:false (58removedsource fields,58removedfalse fields). Includes DallasCambridgeinvestment and IrvingGMReact records; not newclosures. Preserve all335localjobs."
+      },
+      {
+        "id": "Citi-261011134",
+        "url": "https://jobs.citi.com/job/irving/product-manager-responsible-ai/287/104037610048",
+        "result": "Source active true->false. DirectWorkday and officialCareers URLs inaccessible; exactofficialindexedJD still describes Irvinghybrid ResponsibleAIproduct/DS model-evaluation/monitoring and107120-160680salary, postedDec1. Currentacceptance, exactexperience, post-May2027start and OPT/STEM/I983 not confirmed. No verifiedclosure; retain pending."
+      },
+      {
+        "id": "Cencora-R2613668",
+        "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668",
+        "officialIndexedSource": "https://careers.cencora.com/ca/fr/job/R2613668/%C2%A0%C2%BB%20%20%20%20target%3D",
+        "result": "Source active true->false. Both directATS and indexedofficialCareers URL opens inaccessible. Exactofficialindex identifies fulltime RemotePennsylvania AI/ML model/data/preparation/validation/monitoring; relatedbachelors, less-than2years relatedexperience. No verifiedTexas option, actualacceptance, post-May2027start, OPT/STEM/I983/pay/upgrade orclosure. Retain pending."
+      },
+      {
+        "id": "Schwab-129593",
+        "url": "https://www.schwabjobs.com/job/southlake/associate-software-development-and-engineering/33727/102941735568",
+        "result": "Source inactive->active. OfficialexactCareerspage readable with Applylink andDec4deadline, Southlake/Austinonsite generalSWE NERDprogram. Still explicitly requiresFeb1,2027fulltimestart; fails after-May2027gate. Currentauthorization-without-sponsorship wording does not alone prove OPTexclusion. Priorrejection retained; no notification."
+      },
+      {
+        "id": "other-source-flags",
+        "result": "Remainingflags include hardware/BI/finance/outside-target and unverifiedSWE changes; noneis verified eligible localopeningchange. NeurohireDE75CD20B8/516C3CF516 flags concern differentIDs and do not prove pendingEFA503D5EE closed."
+      }
+    ],
+    "coverage": "Incremental run against latestsuccessfulaudit: fresh mainjobs,citysourcepages,latestaudit+commit,workflowspath; bothupstreamREADMEs/recentcommits and3completeSimplifyrawdiffs.10newrecords,31flags,58alreadyinactive source-removals triaged; primarychecks Citi/Cencora/Schwab plusofficialindexedfallbacks. Not full335-record/all-companyATS revalidation. BothdeployedPagesURLs inaccessible. No scraper; original exclusions/Ryan/application/archive/dedup rules retained."
+  },
+  "screening": {
+    "qualifiedNewRoles": 0,
+    "verifiedStatusChanges": 0,
+    "notify": false,
+    "rules": "Preserve existing Dallas/DFW-Austin, post-May2027 start, zero minimum experience (explicit minimum 1+ fails), F1 OPT/STEM OPT/I983 verification, citizenship/GC-only exclusions, hardware/embedded/firmware exclusions, existing company exclusions, Ryan Associate Data Scientist return-offer baseline, applied status/JD archives and dedup rules. No sponsorship alone does not prove OPT eligibility or exclusion.",
+    "pendingCandidateCount": 23,
+    "resolvedPending": []
+  },
+  "changes": {
+    "jobsJson": false,
+    "dallasPage": false,
+    "austinPage": false,
+    "archives": false,
+    "applicationStatuses": false,
+    "deletedRecords": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-eligible-new-role-or-opening-status-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade",
+      "Virtusa-Dallas-AIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade",
+      "HeartCentrix-JuniorAIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade",
+      "BCBST-R-52187 exact official JD/open/Texas-remote/direct-AI-ML-duties/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/Ryan-upgrade",
+      "Neurohire-EFA503D5EE exact official JD/open/fulltime/core-AI-vs-BI/degree/minimum-experience/Texas/post-May2027-start/OPT-STEM/I983/pay/Ryan-upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T22:15:12Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
