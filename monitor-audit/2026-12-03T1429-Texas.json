@@ -117,8 +117,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -145,8 +145,11 @@
       "HeartCentrix-JuniorAIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade",
       "BCBST-R-52187 exact official JD/open/Texas-remote/direct-AI-ML-duties/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/Ryan-upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-03T19:19:18Z",
+    "lastSuccessfulWriteAt": "2026-12-03T20:30:38Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "2ecd3d4d3ec3092dd7c7d3fe2a998ffea407d440",
+      "verifiedAuditBlob": "588f3789a0adb3a7c72229f0a73102feba4138fc"
+    }
   }
 }
