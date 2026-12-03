@@ -114,8 +114,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -140,8 +140,11 @@
       "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
       "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-03T02:56:16Z",
+    "lastSuccessfulWriteAt": "2026-12-03T03:51:20Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "00d85c1f9d4e53e4b0a1ab344b83fc9126b36e15",
+      "verifiedAuditBlob": "2abeb7ab49d0c68e6dd3d3f6a6f9c9c4ee83f8f3"
+    }
   }
 }
