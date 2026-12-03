@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T16:41:09Z",
+  "checkedAt": "2026-12-03T16:42:32Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "c1acde3f70e15f42b1ee284f9aead446828255e3",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-03T0917-Texas.json",
+      "sha": "3e3faadf0df145b383d68be89f3355e65fc5fbf5",
+      "synced": true,
+      "verifiedFinalCommit": "c1acde3f70e15f42b1ee284f9aead446828255e3",
+      "verifiedFinalCommitAt": "2026-12-03T15:19:36Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main path NOT_FOUND404 while main files and audit readable; no job-discovery workflow verified. Pages deployment is not job discovery."
+    },
+    "publishedPages": {
+      "dallas": "attempted-inaccessible",
+      "austin": "attempted-inaccessible",
+      "sourcePages": "both freshly read from main"
+    }
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "856280a1c3b2a4671a75ec8a1991a173113fd3ef",
+      "readmeSha": "549a61087be1e7492e2f290b0987cc9157a97c5e",
+      "latestReadmeCommit": "cd2c63f2b5b21fcfa2bf850eddd9c3f9683e9afa",
+      "latestRawCommit": "25f6dec5b90ecf425a57365e3d126e50971f6f01",
+      "rawCommitsInspected": [
+        "256c3bf162de96e3a162ef901b4550be691af31f",
+        "ea48b40a951ea30b6fe0b6d78349122d67d11a0b",
+        "25f6dec5b90ecf425a57365e3d126e50971f6f01"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 576,
+        "after": 577,
+        "added": [
+          "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187?utm_source=Simplify&ref=Simplify",
+          "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130219?utm_source=Simplify&ref=Simplify"
+        ],
+        "removed": [
+          "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-I_JR-46395-1?utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 190,
+        "after": 191,
+        "added": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/BCBST?utm_source=GHList&utm_medium=company\">BCBST</a></strong></td>\n<td>Associate Software Engineer 1</td>\n<td>Remote in USA</br>Chattanooga, TN</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>",
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/BCBST?utm_source=GHList&utm_medium=company\">BCBST</a></strong></td>\n<td>Associate Data Engineer 1</td>\n<td>Remote in USA</td>\n<td><div align=\"center\"><a href=\"https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187?utm_source=Simplify&ref=Simplify\"><img src=\"https://i.imgur.com/fbjwDvo.png\" width=\"52\" alt=\"Apply\"></a> <a href=\"https://simplify.jobs/p/01d6f284-838b-4e6b-9d48-1049f46ba65b?utm_source=GHList\"><img src=\"https://i.imgur.com/aVnQdox.png\" width=\"28\" alt=\"Simplify\"></a></div></td>\n<td>AGE</td>\n</tr>",
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/BCBST?utm_source=GHList&utm_medium=company\">BCBST</a></strong></td>\n<td>Associate Data Engineer 1</td>\n<td>Remote in USA</br>Chattanooga, TN</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>"
+        ],
+        "removed": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/6624eec0-5300-4435-a8f4-e88cda773305?utm_source=GHList&utm_medium=company\">BCBST</a></strong></td>\n<td>Associate Software Engineer 1</td>\n<td>Remote in USA</br>Chattanooga, TN</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>",
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/6624eec0-5300-4435-a8f4-e88cda773305?utm_source=GHList&utm_medium=company\">BCBST</a></strong></td>\n<td>Associate Data Engineer 1</td>\n<td>Remote in USA</br>Chattanooga, TN</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>"
+        ]
+      }
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "readmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "latestCommit": "dc10b52dc5878ac9275eed7a0fa560c2e56a86d3",
+      "unchangedSincePriorRun": true,
+      "uniqueApplyUrls": 477
+    },
+    "counts": {
+      "newUpstreamSourceRecords": 13,
+      "sourceActiveFlagChanges": 3,
+      "newPotentialTexasRemoteCandidates": 1,
+      "newVerifiedEligibleListings": 0,
+      "verifiedOpeningStatusChanges": 0,
+      "notifications": 0,
+      "pendingCandidateVerification": 23
+    },
+    "newSourceRecords": [
+      {
+        "company": "HBK",
+        "id": "19123",
+        "title": "Real-Time Software Engineer",
+        "sourceLocation": "Pompano Beach FL",
+        "result": "Outside target; no verified Texas/core applied-AI role"
+      },
+      {
+        "company": "Honeywell Aerospace",
+        "id": "130219",
+        "title": "Software Engineer 1",
+        "sourceLocation": "Tewkesbury UK",
+        "result": "Outside target; source hardware category"
+      },
+      {
+        "company": "BCBST",
+        "id": "R-52187",
+        "title": "Associate Data Engineer I",
+        "sourceLocation": "Remote in USA",
+        "result": "Pending exact official JD; not inferred eligible"
+      },
+      {
+        "company": "Booz Allen",
+        "id": "R0254667",
+        "title": "Engineering Technician",
+        "sourceLocation": "California MD",
+        "result": "Outside target; source hardware category"
+      },
+      {
+        "company": "Parsons",
+        "id": "R189257",
+        "title": "Software Developer",
+        "sourceLocation": "Fort Meade MD",
+        "result": "Outside target; no verified Texas/core applied-AI role"
+      },
+      {
+        "company": "KSB",
+        "id": "JR_31401",
+        "title": "Digital Transformation Strategist",
+        "sourceLocation": "Grovetown GA",
+        "result": "Outside target; no verified Texas/core applied-AI role"
+      },
+      {
+        "company": "Medtronic",
+        "id": "R81394",
+        "title": "Data Annotator",
+        "sourceLocation": "Remote UK",
+        "result": "Outside US/target; annotation not verified core AppliedAI"
+      },
+      {
+        "company": "Medtronic",
+        "id": "R81394-1",
+        "title": "Data Annotator",
+        "sourceLocation": "Remote UK",
+        "result": "Alternate requisition; outside US/target"
+      },
+      {
+        "company": "Anton Paar",
+        "id": "744000165061080",
+        "title": "Hardware Test Engineer",
+        "sourceLocation": "Ashland VA",
+        "result": "Hardware exclusion/outside target"
+      },
+      {
+        "company": "Huntington",
+        "id": "R0077485",
+        "title": "Technology Delivery Analyst",
+        "sourceLocation": "Columbus OH",
+        "result": "Outside target; no verified core applied-AI"
+      },
+      {
+        "company": "Select Medical",
+        "id": "393484",
+        "title": "Application Engineer 1",
+        "sourceLocation": "Mechanicsburg PA",
+        "result": "Outside target; no verified core applied-AI"
+      },
+      {
+        "company": "Zebra",
+        "id": "JR104225",
+        "title": "Software Developer 1",
+        "sourceLocation": "Montreal Canada",
+        "result": "Outside US/target"
+      },
+      {
+        "company": "PayPal",
+        "id": "R0139483",
+        "title": "Machine Learning Engineer",
+        "sourceLocation": "San Jose CA",
+        "result": "Exact official page attempted inaccessible; no verified Texas option"
+      }
+    ],
+    "observations": [
+      {
+        "id": "BCBST-R-52187",
+        "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
+        "result": "Exact official URL attempted inaccessible. Targeted searches failed to identify exact requisition JD. Nearby results were AssociateDataEngineerII/R-51973, a distinct requisition, and were not substituted. Texas remote permission, direct AI/ML duties, minimum experience, post-May2027 start, F1 OPT/STEM/I983, pay and Ryan upgrade unverified. Audit pending only; no jobs.json entry."
+      },
+      {
+        "id": "PayPal-R0139483",
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
+        "result": "Official exact page inaccessible; source SanJoseCA. No verified target location, experience, start or OPT/STEM; no addition."
+      },
+      {
+        "id": "source-active-flags",
+        "result": "ExpediaR-110175-1 LondonDataScientist false->true; Porsche554165A1E9 BusinessAnalyst true->false; NorthwesternMutualJR-46395-1 MilwaukeeSWE true->false. None constitutes verified target employer opening/closure; preserve local records."
+      },
+      {
+        "id": "readme-only-metadata",
+        "result": "BCBST company profile link changed on two already-locked historical rows. Not new openings/closures. Latest raw PayPal addition not yet represented by README; complete raw diff included in this check."
+      }
+    ],
+    "coverage": "Incremental scan against last successful audit: fresh main jobs/both city source pages/latest audit and commit/workflows; two upstream README and recent-commit comparisons plus all three complete new Simplify raw diffs.13new source records triaged; exact BCBST and PayPal official pages attempted and targeted search verification. Not full335-record/all-employer ATS revalidation. Both deployed Pages URLs inaccessible. No scraper."
+  },
+  "screening": {
+    "qualifiedNewRoles": 0,
+    "verifiedStatusChanges": 0,
+    "notify": false,
+    "rules": "Preserve existing Dallas/DFW-Austin, post-May2027 start, zero minimum experience (explicit minimum 1+ fails), F1 OPT/STEM OPT/I983 verification, citizenship/GC-only exclusions, hardware/embedded/firmware exclusions, existing company exclusions, Ryan Associate Data Scientist return-offer baseline, applied status/JD archives and dedup rules. No sponsorship alone does not prove OPT eligibility or exclusion.",
+    "pendingCandidateCount": 23
+  },
+  "changes": {
+    "jobsJson": false,
+    "dallasPage": false,
+    "austinPage": false,
+    "archives": false,
+    "applicationStatuses": false,
+    "deletedRecords": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-eligible-new-role-or-opening-status-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade",
+      "Virtusa-Dallas-AIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade",
+      "HeartCentrix-JuniorAIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade",
+      "BCBST-R-52187 exact official JD/open/Texas-remote/direct-AI-ML-duties/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/Ryan-upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T15:19:36Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
