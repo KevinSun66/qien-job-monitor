@@ -1,0 +1,3195 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T14:06:29Z",
+  "checkedAt": "2026-12-03T14:08:36Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "07425f8509e97e7615824bb5560f80965219320a",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-03T0637-Texas.json",
+      "sha": "c20539c94e15769a708a1928d78dd75d927f42c9",
+      "synced": true,
+      "lastSuccessfulWriteAt": "2026-12-03T12:38:25Z",
+      "verifiedFinalCommit": "07425f8509e97e7615824bb5560f80965219320a"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main path NOT_FOUND404 on readable repository/main files/audit. No job-discovery workflow verified. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted and inaccessible; both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "21373f238ed7e612126db3984715152c86b29428",
+      "readmeSha": "15952d1b0e3bc46b0097763a1a4a7a305624d32f",
+      "latestReadmeCommit": "8777575ae737b8fa1cb3d8110d8c92b5e2263336",
+      "latestRawCommit": "e91b8fd1c759deed718f1d670fe89102e7be15d6",
+      "rawCommitsInspected": [
+        "b74d65b99a17109f4a75ed435e23a40d4de100a0",
+        "893e40415c23174bb25d226cd3d71fe2900d6bdb",
+        "e91b8fd1c759deed718f1d670fe89102e7be15d6"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 578,
+        "after": 577,
+        "added": [],
+        "removed": [
+          "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Product---Market-Planning-Graduate-Programme--Risk-Intelligence-_R0124725?utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 192,
+        "after": 192,
+        "added": [],
+        "removed": []
+      },
+      "rawAddedRecords": 1,
+      "sourceActiveFlagChanges": 6,
+      "result": "Three complete raw diffs: GDITDataScientistRQ230485-1 HurlburtFL added; source inactive NCGuestSurveyorJR-117679, HuntingtonR0077516, LSEGR0124725, NLRpostdocR14603, MFS232021, HuntingtonR0077483. Sourceflags not officialclosures."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "458eb3e6bb617d023ef64feaf857e1272593c62a",
+      "readmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "latestCommit": "dc10b52dc5878ac9275eed7a0fa560c2e56a86d3",
+      "urlDelta": {
+        "before": 464,
+        "after": 477,
+        "added": [
+          "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true",
+          "https://job-boards.greenhouse.io/talkdesk2/jobs/8400416",
+          "https://lifeattiktok.com/search/7668582542044072245",
+          "https://lifeattiktok.com/search/7674029284265838853",
+          "https://lifeattiktok.com/search/7626968373985429765",
+          "https://lifeattiktok.com/search/7675829388634392837",
+          "https://lifeattiktok.com/search/7639632990934960389",
+          "https://lifeattiktok.com/search/7231665935751940413",
+          "https://lifeattiktok.com/search/7668724383120804149",
+          "https://lifeattiktok.com/search/7280570149262117179",
+          "https://career5.successfactors.eu/careers?company=capgemitecP3&career_ns=job_listing&career_job_req_id=603325",
+          "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285",
+          "https://lockheedmartin.eightfold.ai/careers/job/996476762414",
+          "https://ats.rippling.com/metis-strategy/jobs/ae2ba2d5-f5f0-4a45-ab1a-e679c3a7b628",
+          "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/396633",
+          "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/396632",
+          "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1",
+          "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/AI-Engineer-Data-Scientist-NCG--Bachelor-s--Santa-Clara--CA-_R2633703",
+          "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485",
+          "https://job-boards.greenhouse.io/innodatainc/jobs/4438341009"
+        ],
+        "removed": [
+          "https://careers.adobe.com/us/en/job/R173462/2027-University-Graduate-Data-Scientist",
+          "https://www.google.com/about/careers/applications/jobs/results/87036934903210694",
+          "https://www.google.com/about/careers/applications/jobs/results/125520823275397830",
+          "https://amat.wd1.myworkdayjobs.com/external/job/santa-claraca/ai-engineer-data-scientist-ncg--bachelor-s--santa-clara--ca-_r2633703",
+          "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1",
+          "http://careers.jhuapl.edu/jobs/59653",
+          "https://jobs.ashbyhq.com/arizent/5f246f2b-8cd1-41ec-916c-9ed37a6b07a5"
+        ]
+      },
+      "rawDataSha": "780824caaf7884e67bb31eaf9f177e473383e468",
+      "baselineRawDataSha": "cc0ea0d1ab677e46c310f1d5c300dbd9011cc581",
+      "rawCounts": {
+        "before": 4924,
+        "after": 4964,
+        "added": 41,
+        "removed": 1,
+        "changed": 123
+      },
+      "result": "Full baseline/current data files compared byID:41new sourceIDs,1removed,123 location/active/verification-label changes. Many are thirdparty/duplicate/previouslyseen records; none are automatically new employer openings.477unique READMEApplyURLs,20add/7remove includes casing andduplicates. SourceUSAflags not trusted. No officialclosures inferred."
+    },
+    "newSourceRecords": [
+      {
+        "id": "2aa5b5034e8d",
+        "company": "Scout AI",
+        "title": "Research Engineer - Simulation",
+        "locations": [
+          "Sunnyvale, CA"
+        ],
+        "url": "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true",
+        "officialCandidateUrl": "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true"
+      },
+      {
+        "id": "59f6411ff6a5",
+        "company": "Talkdesk",
+        "title": "Applied AI Engineer",
+        "locations": [
+          "Remote - USA"
+        ],
+        "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8400416",
+        "officialCandidateUrl": "https://job-boards.greenhouse.io/talkdesk2/jobs/8400416"
+      },
+      {
+        "id": "f88060bfbd5f",
+        "company": "Mayo Clinic",
+        "title": "Associate AI/ML Engineer",
+        "locations": [
+          "Rochester, MN, United States"
+        ],
+        "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/396632",
+        "officialCandidateUrl": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/396632"
+      },
+      {
+        "id": "2eb376957e12",
+        "company": "Adobe",
+        "title": "2027 University Graduate - User Researcher",
+        "locations": [
+          "San Jose, CA, United States"
+        ],
+        "url": "https://jobright.ai/jobs/info/6b10b8283cc7346fb0b29364",
+        "officialCandidateUrl": null
+      },
+      {
+        "id": "c45987f19c46",
+        "company": "Mayo Clinic",
+        "title": "AI/ML Engineer",
+        "locations": [
+          "Rochester, MN, United States"
+        ],
+        "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/396633",
+        "officialCandidateUrl": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/396633"
+      },
+      {
+        "id": "5ab4ebcb414d",
+        "company": "Navy Federal",
+        "title": "Data Scientist",
+        "locations": [
+          "Vienna, VA, United States"
+        ],
+        "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/34275",
+        "officialCandidateUrl": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/34275"
+      },
+      {
+        "id": "1eb358cca487",
+        "company": "TikTok",
+        "title": "Software Engineer Graduate (Data Arch - E-commerce) - 2027 Start",
+        "locations": [
+          "Seattle, Washington, United States of America"
+        ],
+        "url": "https://lifeattiktok.com/search/7668582542044072245",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7668582542044072245"
+      },
+      {
+        "id": "14632b709838",
+        "company": "TikTok",
+        "title": "Software Engineer - TikTok Search Engine",
+        "locations": [
+          "San Jose, California, United States of America"
+        ],
+        "url": "https://lifeattiktok.com/search/7674029284265838853",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7674029284265838853"
+      },
+      {
+        "id": "faa17f31e130",
+        "company": "TikTok",
+        "title": "Software Engineer, AI Agent",
+        "locations": [
+          "San Jose, California, United States of America"
+        ],
+        "url": "https://lifeattiktok.com/search/7626968373985429765",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7626968373985429765"
+      },
+      {
+        "id": "dcdb7d7708b0",
+        "company": "TikTok",
+        "title": "Software Engineer Graduate (TikTok Search Data Infra) - 2027 Start",
+        "locations": [
+          "San Jose, California, United States of America"
+        ],
+        "url": "https://lifeattiktok.com/search/7675829388634392837",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7675829388634392837"
+      },
+      {
+        "id": "6017dfe36177",
+        "company": "TikTok",
+        "title": "Software Engineer, Pangle - SIA",
+        "locations": [
+          "San Jose, California, United States of America"
+        ],
+        "url": "https://lifeattiktok.com/search/7639632990934960389",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7639632990934960389"
+      },
+      {
+        "id": "c63e890710d1",
+        "company": "TikTok",
+        "title": "Software Engineer, Ads Integrity",
+        "locations": [
+          "San Jose, California, United States of America"
+        ],
+        "url": "https://lifeattiktok.com/search/7231665935751940413",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7231665935751940413"
+      },
+      {
+        "id": "24962c917cba",
+        "company": "TikTok",
+        "title": "Software Engineer Graduate (Ads Signal & Measurement) - 2027 Start",
+        "locations": [
+          "San Jose, California, United States of America"
+        ],
+        "url": "https://lifeattiktok.com/search/7668724383120804149",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7668724383120804149"
+      },
+      {
+        "id": "4f2301fc23ec",
+        "company": "TikTok",
+        "title": "Software Engineer - Infrastructure, TikTok Search Engine",
+        "locations": [
+          "San Jose, California, United States of America"
+        ],
+        "url": "https://lifeattiktok.com/search/7280570149262117179",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7280570149262117179"
+      },
+      {
+        "id": "d3f1ebe1aec0",
+        "company": "TikTok",
+        "title": "Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS)",
+        "locations": [
+          "Sydney, New South Wales, Australia"
+        ],
+        "url": "https://lifeattiktok.com/search/7657821105365027077",
+        "officialCandidateUrl": "https://lifeattiktok.com/search/7657821105365027077"
+      },
+      {
+        "id": "b8fba4759d27",
+        "company": "Adobe",
+        "title": "2027 University Graduate - Machine Learning Engineer",
+        "locations": [
+          "San Jose"
+        ],
+        "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173575?s=gh-new-grad-jobs-2027",
+        "officialCandidateUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
+      },
+      {
+        "id": "bdd18acb580a",
+        "company": "Adobe",
+        "title": "2027 University Graduate - User Researcher",
+        "locations": [
+          "San Jose"
+        ],
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---User-Researcher_R173576",
+        "officialCandidateUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---User-Researcher_R173576"
+      },
+      {
+        "id": "7b802a10706b",
+        "company": "Adobe",
+        "title": "2027 University Graduate - Research Scientist/Engineer",
+        "locations": [
+          "San Francisco"
+        ],
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600",
+        "officialCandidateUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600"
+      },
+      {
+        "id": "e0d1aa5cfaf7",
+        "company": "Capgemini",
+        "title": "Junior Data & AI Engineer",
+        "locations": [],
+        "url": "https://www.dreamworkhq.com/job/881dcab1-718b-4edd-ac69-a63b6ddbd348",
+        "officialCandidateUrl": "https://career5.successfactors.eu/careers?company=capgemitecP3&career_ns=job_listing&career_job_req_id=603325"
+      },
+      {
+        "id": "c5e48ee096a7",
+        "company": "Brooklyn Sports & Entertainment",
+        "title": "AI Engineer",
+        "locations": [
+          "Brooklyn, NY 11232"
+        ],
+        "url": "https://www.dreamworkhq.com/job/6415d907-6036-472a-abe2-73616561d3b6",
+        "officialCandidateUrl": "https://boards.greenhouse.io/bseglobal/jobs/8221248003"
+      },
+      {
+        "id": "dab592c68a0e",
+        "company": "Gartner",
+        "title": "Associate Data Scientist",
+        "locations": [
+          "Arlington - 1201 Wilson"
+        ],
+        "url": "https://www.dreamworkhq.com/job/df84b18f-0a00-4060-8274-a73734c631dc",
+        "officialCandidateUrl": "https://gartner.wd5.myworkdayjobs.com/ext/job/arlington-va/associate-data-scientist_109825"
+      },
+      {
+        "id": "1dc30708b69c",
+        "company": "Tencent",
+        "title": "Multimodal Large Language Model Data Engineer",
+        "locations": [
+          "US-California-Palo Alto"
+        ],
+        "url": "https://www.dreamworkhq.com/job/e154a16c-6223-42ab-8f2d-ed793f5494fa",
+        "officialCandidateUrl": "https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/us-california-palo-alto/multimodal-large-language-model-data-engineer_r108372"
+      },
+      {
+        "id": "68f4f01a188a",
+        "company": "Booz Allen Hamilton",
+        "title": "Data Scientist",
+        "locations": [
+          "USA, VA, Langley AFB (209 Thornell Ave)"
+        ],
+        "url": "https://www.dreamworkhq.com/job/087936e1-5ffe-4436-ad38-1b7011fc07e6",
+        "officialCandidateUrl": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/langley-afb-va/data-scientist_r0254141-1"
+      },
+      {
+        "id": "de933ace38b7",
+        "company": "Skadden",
+        "title": "AI Engineer, Knowledge Systems",
+        "locations": [
+          "White Plains"
+        ],
+        "url": "https://www.dreamworkhq.com/job/59dc5d37-5425-447e-8ea9-435c8fd0c4fc",
+        "officialCandidateUrl": "https://skadden.wd5.myworkdayjobs.com/skadden_careers/job/white-plains/ai-engineer--knowledge-systems_jr_2755"
+      },
+      {
+        "id": "03d968af8290",
+        "company": "Northeastern University",
+        "title": "Data Scientist",
+        "locations": [
+          "Boston, MA (Main Campus)"
+        ],
+        "url": "https://www.dreamworkhq.com/job/23d22909-ecba-452f-a1d0-645de8a9f118",
+        "officialCandidateUrl": "https://northeastern.wd1.myworkdayjobs.com/careers/job/boston-ma-main-campus/data-scientist_r143534-1"
+      },
+      {
+        "id": "21d7419fe972",
+        "company": "TOGA Technology",
+        "title": "Junior AI Engineer",
+        "locations": [
+          "Naperville, IL"
+        ],
+        "url": "https://www.dreamworkhq.com/job/8287639a-2298-42eb-bc12-483de01ae830",
+        "officialCandidateUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285"
+      },
+      {
+        "id": "1102c17d000f",
+        "company": "Best Buy",
+        "title": "Assoc Data Scientist",
+        "locations": [
+          "Saint Paul, Minnesota, 55101, United States"
+        ],
+        "url": "https://www.dreamworkhq.com/job/3caf4e4e-8f0b-4a5c-8fef-1eb883fd6029",
+        "officialCandidateUrl": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25632&siteid=5832&pagetype=jobdetails&jobid=3776540"
+      },
+      {
+        "id": "dacff7e69bf2",
+        "company": "Infleqtion",
+        "title": "Associate Machine Learning Engineer",
+        "locations": [
+          "Chicago, Illinois, United States"
+        ],
+        "url": "https://www.dreamworkhq.com/job/febcd9ba-012e-4544-b540-a90ed960e1e5",
+        "officialCandidateUrl": "https://apply.workable.com/coldquanta/j/F1497F18F3"
+      },
+      {
+        "id": "1601c668de87",
+        "company": "Lockheed Martin",
+        "title": "Associate AI/ML Engineer",
+        "locations": [
+          "Cherry Hill, NJ"
+        ],
+        "url": "https://www.dreamworkhq.com/job/dba118e4-4db0-4ce6-8426-26eb5c013c32",
+        "officialCandidateUrl": "https://lockheedmartin.eightfold.ai/careers/job/996476762414"
+      },
+      {
+        "id": "5e641bf40f71",
+        "company": "Booz Allen Hamilton",
+        "title": "Data Scientist",
+        "locations": [
+          "USA, VA, Chantilly (14151 Park Meadow Dr)"
+        ],
+        "url": "https://www.dreamworkhq.com/job/91558aed-f103-409d-8eb5-01e7deb6982f",
+        "officialCandidateUrl": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/chantilly-va/data-scientist_r0254485"
+      },
+      {
+        "id": "553d71ae86b4",
+        "company": "Metis Strategy",
+        "title": "Associate, AI Engineer - Internal Technology",
+        "locations": [
+          "Washington, DC"
+        ],
+        "url": "https://www.dreamworkhq.com/job/f1dddd5d-9371-4485-9c5c-56bde299e89f",
+        "officialCandidateUrl": "https://ats.rippling.com/metis-strategy/jobs/ae2ba2d5-f5f0-4a45-ab1a-e679c3a7b628"
+      },
+      {
+        "id": "a02b798ee969",
+        "company": "Texas Capital Bank",
+        "title": "AI Engineer",
+        "locations": [
+          "North Dallas"
+        ],
+        "url": "https://www.dreamworkhq.com/job/12b46c58-12e8-4b1a-8f59-d6b6a0062e78",
+        "officialCandidateUrl": "https://texascapitalbank.wd12.myworkdayjobs.com/careers/job/richardson-tx/ai-engineer_jr106399"
+      },
+      {
+        "id": "af4ca2276876",
+        "company": "Applied Systems",
+        "title": "Data Scientist",
+        "locations": [
+          "US"
+        ],
+        "url": "https://www.dreamworkhq.com/job/e6bfe9b8-7dde-4b4e-82ce-c5c34cba94d4",
+        "officialCandidateUrl": "https://careers-appliedsystems.icims.com/jobs/7996/data-scientist/job"
+      },
+      {
+        "id": "841bf856d56d",
+        "company": "American Bureau Of Shipping",
+        "title": "Data Scientist",
+        "locations": [
+          "Houston, TX, United States"
+        ],
+        "url": "https://www.dreamworkhq.com/job/0a40440c-ad3a-4dde-8c1c-4288276c08a8",
+        "officialCandidateUrl": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091"
+      },
+      {
+        "id": "0c871fa78b4b",
+        "company": "Myhrabc",
+        "title": "Engineer I, AI Engineering (Applied/GenAI)",
+        "locations": [
+          "Remote, Pennsylvania"
+        ],
+        "url": "https://www.dreamworkhq.com/job/0d04314d-6764-490d-ab69-43343291b913",
+        "officialCandidateUrl": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668"
+      },
+      {
+        "id": "1b852aaca050",
+        "company": "Bseglobal",
+        "title": "AI Engineer",
+        "locations": [
+          "Brooklyn, NY 11232"
+        ],
+        "url": "https://www.dreamworkhq.com/job/a506c065-abe6-4ad0-aefd-9be995d37a20",
+        "officialCandidateUrl": "https://bkse.com/careers/job/8221248003?gh_jid=8221248003&gh_jid=8221248003"
+      },
+      {
+        "id": "6cbe55dd4294",
+        "company": "Talkdesk",
+        "title": "Applied AI Engineer",
+        "locations": [
+          "Remote - United States"
+        ],
+        "url": "https://www.dreamworkhq.com/job/d7e5ff41-c90c-4ad4-8066-3c07fdb2f4d5",
+        "officialCandidateUrl": "https://job-boards.greenhouse.io/talkdesk2/jobs/8400416"
+      },
+      {
+        "id": "408d1c6179f6",
+        "company": "Mayo US",
+        "title": "AI/ML Engineer",
+        "locations": [
+          "Rochester, MN, United States"
+        ],
+        "url": "https://www.dreamworkhq.com/job/e4f90d8b-f53d-4894-9840-ec32a8c1aff8",
+        "officialCandidateUrl": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/396633"
+      },
+      {
+        "id": "be6273eba2f8",
+        "company": "Mayo US",
+        "title": "Associate AI/ML Engineer",
+        "locations": [
+          "Rochester, MN, United States"
+        ],
+        "url": "https://www.dreamworkhq.com/job/86bc5b7d-0216-4d17-ae13-d669bfd1e87c",
+        "officialCandidateUrl": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/396632"
+      },
+      {
+        "id": "c234626d7f16",
+        "company": "SpaceX",
+        "title": "Application Software Engineer, Applied AI",
+        "locations": [
+          "Starbase, TX",
+          "Bastrop, TX",
+          "McGregor, TX"
+        ],
+        "url": "https://boards.greenhouse.io/spacex/jobs/8658738002?gh_jid=8658738002",
+        "officialCandidateUrl": "https://boards.greenhouse.io/spacex/jobs/8658738002?gh_jid=8658738002"
+      },
+      {
+        "id": "994e4efaae37",
+        "company": "GM Financial",
+        "title": "Cybersecurity Machine Learning Engineer",
+        "locations": [
+          "Irving, TX, United States"
+        ],
+        "url": "https://www.dreamworkhq.com/job/42f887b6-5042-4055-b0ee-fa94defde382",
+        "officialCandidateUrl": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260225"
+      }
+    ],
+    "sourceRecordChanges": [
+      {
+        "id": "34fa2533dec5",
+        "company": "Adobe",
+        "title": "2027 University Graduate - Research Scientist/Engineer",
+        "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173589?s=gh-new-grad-jobs-2027",
+        "before": {
+          "locations": [
+            "San Jose"
+          ],
+          "active": true,
+          "status": "unresolvable"
+        },
+        "after": {
+          "locations": [
+            "San Jose"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "d233954ae8e8",
+        "company": "Adobe",
+        "title": "Machine Learning Engineer New Grad",
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575",
+        "before": {
+          "locations": [
+            "San Jose, CA",
+            "San Francisco, CA +4"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Francisco, CA +4",
+            "San Jose, CA +8"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "0a004b2b861b",
+        "company": "Adobe",
+        "title": "Applied Scientist",
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "6124e83a2e5c",
+        "company": "Adobe",
+        "title": "Research Scientist/Engineer New Grad",
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "da1546a61cab",
+        "company": "Relativity",
+        "title": "Advanced AI Engineer",
+        "url": "https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois/Advanced-AI-Engineer_26-0536",
+        "before": {
+          "locations": [
+            "Illinois"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Illinois",
+            "Illinois, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "5e248aec6382",
+        "company": "Headlands Technologies",
+        "title": "Quantitative Researcher – New Grad",
+        "url": "https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009",
+        "before": {
+          "locations": [
+            "Amsterdam, Chicago +2",
+            "Chicago",
+            "New York City",
+            "US"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Amsterdam",
+            "Chicago, IL",
+            "London",
+            "New York, NY",
+            "Amsterdam, Chicago +2",
+            "Chicago",
+            "New York City",
+            "US"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "cd0b3b1f3206",
+        "company": "Huron",
+        "title": "GenAI Engineer, Associate",
+        "url": "https://www.dreamworkhq.com/job/a9f812c6-ac59-44b4-9d82-8ce79a54fcd2",
+        "before": {
+          "locations": [
+            "Chicago - 550 Van Buren"
+          ],
+          "active": false,
+          "status": "unresolvable"
+        },
+        "after": {
+          "locations": [
+            "Chicago - 550 Van Buren"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "33a268c21bcd",
+        "company": "General Dynamics Information Technology",
+        "title": "Data Scientist",
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1",
+        "before": {
+          "locations": [
+            "USA FL Hurlburt Field - 229 Cody Ave (FLC017) / USA",
+            "USA FL Hurlburt Field - 229 Cody Ave (FLC017)"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Hurlburt Field, FL",
+            "USA FL Hurlburt Field - 229 Cody Ave (FLC017) / USA",
+            "USA FL Hurlburt Field - 229 Cody Ave (FLC017)"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "351778031024",
+        "company": "Caterpillar",
+        "title": "Data Scientist I, Lens Customer Analytics",
+        "url": "https://www.dreamworkhq.com/job/d38dee62-5066-479b-b2c4-0e8d9441b083",
+        "before": {
+          "locations": [
+            "Peoria, Illinois"
+          ],
+          "active": false,
+          "status": "unresolvable"
+        },
+        "after": {
+          "locations": [
+            "Peoria, Illinois"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "55858ff6e859",
+        "company": "Quora",
+        "title": "Machine Learning Engineer New Grad",
+        "url": "https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3/application?embed=true",
+        "before": {
+          "locations": [
+            "Remote in USA",
+            "Remote in Canada",
+            "Remote - USA +1",
+            "Remote in USA +3",
+            "Remote, U.S.",
+            "Remote - Multiple Locations"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Remote in USA",
+            "Remote in Canada",
+            "Remote - USA +1",
+            "Remote (US)",
+            "Remote in USA +3",
+            "Remote, U.S.",
+            "Remote - Multiple Locations"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "82eaa8081027",
+        "company": "Quora",
+        "title": "Software Engineer New Grad - Machine Learning Platform",
+        "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application?embed=true",
+        "before": {
+          "locations": [
+            "Remote in USA",
+            "Remote in Canada",
+            "Remote - USA +1",
+            "Remote in USA +3",
+            "Remote - Multiple Locations"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Remote in USA",
+            "Remote in Canada",
+            "Remote - USA +1",
+            "Remote (US)",
+            "Remote in USA +3",
+            "Remote - Multiple Locations"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "a36d31709a02",
+        "company": "Penta Group",
+        "title": "Quantitative Research Associate",
+        "url": "https://jobs.lever.co/pentagrp/32e124e9-1980-452e-9e03-6e98ccf094a9",
+        "before": {
+          "locations": [
+            "Washington, DC"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Washington, DC"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "d0bc6f7ef4f5",
+        "company": "TikTok",
+        "title": "Data Scientist Graduate - Product",
+        "url": "https://lifeattiktok.com/search/7714180602812221701",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "57abfb39e267",
+        "company": "Cencora",
+        "title": "AI Engineer 1 - Applied/GenAI",
+        "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668",
+        "before": {
+          "locations": [
+            "Pennsylvania"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Pennsylvania"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "e79aa5c15aee",
+        "company": "SAIC",
+        "title": "Data Scientist",
+        "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2617967",
+        "before": {
+          "locations": [
+            "Camp Smith, HI, United States / Chantilly, VA, United States"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Camp Smith, HI, United States / Chantilly, VA, United States",
+            "Camp Smith, HI, United States"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "810a8fc901df",
+        "company": "Zoom",
+        "title": "AI Engineer",
+        "url": "https://www.dreamworkhq.com/job/51981f9d-3ecf-4632-8587-61dca9796711",
+        "before": {
+          "locations": [
+            "Seattle (WA)"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Seattle (WA)"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "e09edd59589a",
+        "company": "Johns Hopkins Applied Physics Laboratory",
+        "title": "2027 Graduate - Software Engineer; Machine Learning Engineer; Data Scientist - Tactical Intelligence Systems",
+        "url": "https://www.dreamworkhq.com/job/cb698fa0-5fec-46f4-b84a-295c891c143c",
+        "before": {
+          "locations": [
+            "JHU/APL Main Facility"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "JHU/APL Main Facility"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "6d1901b16d7a",
+        "company": "Amazon",
+        "title": "Amazon Dedicated Cloud Engineer, AI/ML",
+        "url": "https://www.dreamworkhq.com/job/fb07921d-afbf-4eb7-b951-73378fc0cf06",
+        "before": {
+          "locations": [
+            "US, VA, Arlington"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "US, VA, Arlington"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "479db1b3fb7d",
+        "company": "Safran.AI",
+        "title": "Junior Deep Learning Scientist - H/F",
+        "url": "https://jobs.lever.co/safran-ai/934211e0-993c-49ec-998b-51fb586e32f8",
+        "before": {
+          "locations": [
+            "Paris, France"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Paris, France"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "4cbefb416f14",
+        "company": "Adobe",
+        "title": "2027 University Graduate - Data Scientist",
+        "url": "https://careers.adobe.com/us/en/job/R173462/2027-University-Graduate-Data-Scientist",
+        "before": {
+          "locations": [
+            "San Jose, California, United States of America",
+            "San Jose, California, United States of America / San Jose, CA, United States"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, California, United States of America",
+            "San Jose, California, United States of America / San Jose, CA, United States"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "f438ac72455b",
+        "company": "Truist Bank",
+        "title": "Data Scientist I",
+        "url": "https://www.dreamworkhq.com/job/e046ae2f-f8f6-4c7a-82be-d81f805d8aa5",
+        "before": {
+          "locations": [
+            "Charlotte NC - 214 North Tryon Street"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Charlotte NC - 214 North Tryon Street"
+          ],
+          "active": true,
+          "status": "unresolvable"
+        }
+      },
+      {
+        "id": "554a872ff06e",
+        "company": "Applied Materials",
+        "title": "AI Engineer/Data Scientist NCG- Bachelor's (Santa Clara, CA)",
+        "url": "https://www.dreamworkhq.com/job/b0f5859d-b399-4c7b-ae71-718b686a2ea2",
+        "before": {
+          "locations": [
+            "Santa Clara,CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Santa Clara,CA"
+          ],
+          "active": true,
+          "status": "unresolvable"
+        }
+      },
+      {
+        "id": "3b606dffcb38",
+        "company": "Jobgether",
+        "title": "Video Gen AI Engineer",
+        "url": "https://www.dreamworkhq.com/job/ed42c92c-0bcb-4a93-ae9d-504d8c8d1f89",
+        "before": {
+          "locations": [
+            "India"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "India"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "d9dcc3063a85",
+        "company": "Amazon",
+        "title": "Robotics SDE, Safe Autonomy, Compass",
+        "url": "https://www.amazon.jobs/en/jobs/10602707/robotics-sde-safe-autonomy-compass",
+        "before": {
+          "locations": [
+            "Pasadena, California, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Pasadena, California, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "1a1815fea7b8",
+        "company": "Amazon",
+        "title": "Research Scientist II",
+        "url": "https://account.amazon.jobs/jobs/10604692/apply",
+        "before": {
+          "locations": [
+            "Pasadena, California, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Pasadena, California, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "313dbf118e15",
+        "company": "Amazon",
+        "title": "Software Development Engineer - ML, Prime Video Personalization, Harmonia Optimizer",
+        "url": "https://www.amazon.jobs/en/jobs/10604970/software-development-engineer-ml-prime-video-personalization-harmonia-optimizer",
+        "before": {
+          "locations": [
+            "Seattle, Washington, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Seattle, Washington, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "0baffdc235de",
+        "company": "Google",
+        "title": "Research Scientist - Human-AI Interaction and Simulation - DeepMind",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/87036934903210694",
+        "before": {
+          "locations": [
+            "Cambridge, MA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Cambridge, MA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "05b55e91e3ff",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer New Grad - Search Quality",
+        "url": "https://lifeattiktok.com/search/7665793152026740997",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "75ee429c13c8",
+        "company": "Shield AI",
+        "title": "Engineer I, Software - Autonomy Capabilities - New Grad - 6129",
+        "url": "https://jobs.lever.co/shieldai/f8e0f87f-0e12-4e05-a491-4e8272494896",
+        "before": {
+          "locations": [
+            "Remote (US)",
+            "United States +2",
+            "USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Remote (US)",
+            "United States +2",
+            "USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "a43c2200c05a",
+        "company": "Shield AI",
+        "title": "Engineer I - Software - Perception - New Grad - 6135",
+        "url": "https://jobs.lever.co/shieldai/cd641bcb-f613-44dd-b66d-2df360067319",
+        "before": {
+          "locations": [
+            "Washington, DC"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Washington, DC"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "d994007ed88e",
+        "company": "Shield AI",
+        "title": "Engineer II, Software - Autonomy Capabilities - New Grad - 6131",
+        "url": "https://jobs.lever.co/shieldai/d2050861-fd48-4ac6-9606-e1e502a817af",
+        "before": {
+          "locations": [
+            "Remote (US)"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Remote (US)"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "79aaf57c5763",
+        "company": "Amazon",
+        "title": "Data Scientist I, NEST",
+        "url": "https://amazon.jobs/jobs/10600616",
+        "before": {
+          "locations": [
+            "Bellevue, Washington, USA",
+            "Bellevue, WA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Bellevue, Washington, USA",
+            "Bellevue, WA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "d05634e9f411",
+        "company": "Shield AI",
+        "title": "Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139",
+        "url": "https://jobs.lever.co/shieldai/9017c8c2-2668-45d6-aff5-a7e348107c12",
+        "before": {
+          "locations": [
+            "Remote (US)"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Remote (US)"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "517df1ba0a83",
+        "company": "Amazon",
+        "title": "Applied Scientist I - Tablet Product Software",
+        "url": "https://www.amazon.jobs/jobs/10601943/apply",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "2316cbb0b67c",
+        "company": "Amazon",
+        "title": "Applied Scientist II (AMZ1513176)",
+        "url": "https://account.amazon.jobs/jobs/10601059/apply",
+        "before": {
+          "locations": [
+            "Seattle, Washington, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Seattle, Washington, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "d7896558ea3f",
+        "company": "Amazon",
+        "title": "Applied Scientist II - AMZ1513176",
+        "url": "https://www.amazon.jobs/jobs/10601059/apply",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "b53d93d40ae9",
+        "company": "Apple",
+        "title": "Platform Engineer - Privacy Preserving ML",
+        "url": "https://jobs.apple.com/en-us/details/200658504-3337",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "1549f1fe3e1d",
+        "company": "Apple",
+        "title": "Platform Engineer - Privacy Preserving ML",
+        "url": "https://jobs.apple.com/en-us/details/200658504-0836",
+        "before": {
+          "locations": [
+            "Cupertino, CA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Cupertino, CA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "d0e5624b466a",
+        "company": "Amazon",
+        "title": "Data Scientist II - AMZ10564077",
+        "url": "https://www.amazon.jobs/jobs/10577453/apply",
+        "before": {
+          "locations": [
+            "Sunnyvale, CA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Sunnyvale, CA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "dcb0aacf010a",
+        "company": "Amazon",
+        "title": "Applied Scientist-LLM - Buy For Me",
+        "url": "https://www.amazon.jobs/jobs/10571881/apply",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "ad144d6d1e2b",
+        "company": "Stripe",
+        "title": "AI Engineer",
+        "url": "https://stripe.com/jobs/search?gh_jid=8144196",
+        "before": {
+          "locations": [
+            "Chicago",
+            "Seattle, New York City",
+            "San Francisco",
+            "Seattle"
+          ],
+          "active": true,
+          "status": "too_senior"
+        },
+        "after": {
+          "locations": [
+            "Chicago",
+            "Seattle, New York City",
+            "Seattle"
+          ],
+          "active": true,
+          "status": "too_senior"
+        }
+      },
+      {
+        "id": "92d517ae0753",
+        "company": "Hospital for Special Surgery",
+        "title": "Data Scientist",
+        "url": "https://hss.wd1.myworkdayjobs.com/HSS_Careers/job/New-York-NY/Data-Scientist_JR2026-106598",
+        "before": {
+          "locations": [
+            "NYC"
+          ],
+          "active": true,
+          "status": "too_senior"
+        },
+        "after": {
+          "locations": [
+            "NYC"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "b5bc425a8d00",
+        "company": "Google",
+        "title": "Software Engineer, AI/ML, Ads Quality",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/125520823275397830",
+        "before": {
+          "locations": [
+            "New York, NY, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "New York, NY, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "887f11c59a43",
+        "company": "NVIDIA",
+        "title": "Research Scientist New Grad - AI for Graphics and Gaming",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--AI-for-Graphics-and-Gaming---New-College-Grad-2026_JR2011267",
+        "before": {
+          "locations": [
+            "Canada +3"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Canada +3"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "2a388bafb7fa",
+        "company": "Google",
+        "title": "Software Engineer, AI/ML, Ads Quality",
+        "url": "https://www.dreamworkhq.com/job/b54bec35-3756-4817-81f2-ad8b05b8833f",
+        "before": {
+          "locations": [
+            "New York, NY, USA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "New York, NY, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "b4ee28dca743",
+        "company": "Abbott",
+        "title": "Data Scientist",
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Illinois---Abbott-Park/Data-Scientist--Abbott-Park--IL_31165701",
+        "before": {
+          "locations": [
+            "Abbott Park, Green Oaks, IL / United States - Illinois - Abbott Park"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Abbott Park, Green Oaks, IL / United States - Illinois - Abbott Park"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "9104119bde28",
+        "company": "Reply",
+        "title": "Edge AI/Computer Vision Engineer",
+        "url": "https://jobs.lever.co/reply/790c1fc7-d76c-4603-b879-922e61fc7a90/apply",
+        "before": {
+          "locations": [
+            "Chicago, IL / Michigan"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Chicago, IL / Michigan"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "3305de935287",
+        "company": "Amazon",
+        "title": "Applied Scientist II",
+        "url": "https://account.amazon.jobs/jobs/10585203/apply",
+        "before": {
+          "locations": [
+            "North Reading, Massachusetts, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "North Reading, Massachusetts, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "cdaefbdd61a1",
+        "company": "Amazon",
+        "title": "Software Development Engineer, ML Symphony, ML-Symphony",
+        "url": "https://www.amazon.jobs/en/jobs/10587772/software-development-engineer-ml-symphony-ml-symphony",
+        "before": {
+          "locations": [
+            "Santa Clara, California, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Santa Clara, California, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "076120a9c1e2",
+        "company": "Applied Underwriters",
+        "title": "AI Engineer - Data Science",
+        "url": "https://jobs.lever.co/auw/6f317af6-4362-4dea-accc-e86ec1d102a5",
+        "before": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "afd2c3b89aa8",
+        "company": "Amazon",
+        "title": "Software Development Engineer 1 - AI/ML Network Infrastructure",
+        "url": "https://amazon.jobs/en/jobs/10584797/software-development-engineer-i-ai-ml-network-infrastructure-annapurna-labs",
+        "before": {
+          "locations": [
+            "Cupertino, CA +2"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Cupertino, CA +2"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "1bac2fb7ba0e",
+        "company": "Amazon",
+        "title": "Software Development Engineer I – AI/ML Network Infrastructure, Annapurna Labs",
+        "url": "https://account.amazon.jobs/jobs/10584797/apply",
+        "before": {
+          "locations": [
+            "Cupertino, California, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Cupertino, California, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "a4dc32bbc477",
+        "company": "Google",
+        "title": "UX Quantitative Researcher, Geo Makers",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/96109534967145158",
+        "before": {
+          "locations": [
+            "United States"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "United States"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "219f31e88a3c",
+        "company": "General Motors",
+        "title": "Machine Learning Engineer, AI Inference Solutions (Early in Career)",
+        "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Machine-Learning-Engineer--AI-Inference-Solutions--University-Grad-_JR-202610103",
+        "before": {
+          "locations": [
+            "Sunnyvale, California, United States of America"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Sunnyvale, California, United States of America"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "77dfbda43954",
+        "company": "Johns Hopkins Applied Physics Laboratory",
+        "title": "2027 Graduate - Software Engineer; Machine Learning Engineer; Data Scientist - Tactical Intelligence Systems",
+        "url": "http://careers.jhuapl.edu/jobs/59653",
+        "before": {
+          "locations": [
+            "Laurel, Maryland, United States"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Laurel, Maryland, United States"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "619d8af9fbac",
+        "company": "Amazon",
+        "title": "Data Scientist , Amazon Transportation Services (NEST)",
+        "url": "https://www.amazon.jobs/en/jobs/10523945/data-scientist-amazon-transportation-services-nest",
+        "before": {
+          "locations": [
+            "Bellevue, Washington, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Bellevue, Washington, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "97be2dfdd7ac",
+        "company": "Amazon",
+        "title": "Research Scientist II - AMZ9898222",
+        "url": "https://account.amazon.jobs/jobs/10508073/apply",
+        "before": {
+          "locations": [
+            "New York, New York, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "New York, New York, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "8b972e3b90d2",
+        "company": "Google",
+        "title": "Data Scientist",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/93873755381473990",
+        "before": {
+          "locations": [
+            "New York, NY, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "New York, NY, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "5cb1e71e578d",
+        "company": "Republic",
+        "title": "Data Scientist I",
+        "url": "https://republic.wd5.myworkdayjobs.com/republic/job/Phoenix-AZ-USA/Data-Scientist-I_R-181844",
+        "before": {
+          "locations": [
+            "Phoenix, AZ, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Phoenix, AZ, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "095bbfeb8ac9",
+        "company": "Applied Underwriters",
+        "title": "AI Engineer - Infrustructure",
+        "url": "https://jobs.lever.co/auw/515a3498-4257-4e68-91ff-cf82e854f12d",
+        "before": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "05a234735127",
+        "company": "Applied Underwriters",
+        "title": "AI Engineer - Application Development",
+        "url": "https://jobs.lever.co/auw/9234d6e2-f306-48d9-9cd6-9192d34d889c",
+        "before": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "d5bff587cafb",
+        "company": "Northmark",
+        "title": "AI Engineer I",
+        "url": "https://www.dreamworkhq.com/job/a2409d5e-3fcf-430a-8c14-91bcd100362a",
+        "before": {
+          "locations": [
+            "Dallas TX"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Dallas TX"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "f43c7666cfd3",
+        "company": "TikTok",
+        "title": "Research Engineer New Grad - Realtime Codec Optimizations-Video Codec",
+        "url": "https://lifeattiktok.com/search/7670335888371927349",
+        "before": {
+          "locations": [
+            "San Diego, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Diego, CA",
+            "San Diego, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "3a2d3d2aade0",
+        "company": "TikTok",
+        "title": "Research Scientist Graduate",
+        "url": "https://lifeattiktok.com/search/7695929967028750645",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "b8fc10a8033e",
+        "company": "TikTok",
+        "title": "Research Scientist New Grad",
+        "url": "https://lifeattiktok.com/search/7695927144126253317",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "8f77c778628d",
+        "company": "TikTok",
+        "title": "Research Scientist New Grad - Conversational AI",
+        "url": "https://lifeattiktok.com/search/7670685496821713205",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "97b40f3196a7",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
+        "url": "https://lifeattiktok.com/search/7694351754099804469",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "3e3ae904a77e",
+        "company": "Innodatainc",
+        "title": "Gen AI Engineer",
+        "url": "https://www.dreamworkhq.com/job/4fdfcfca-a8e6-4b7a-9697-51bce2e48282",
+        "before": {
+          "locations": [
+            "Remote - Canada"
+          ],
+          "active": false,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Remote - Canada"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "a07b88b576c0",
+        "company": "Dealer Tire",
+        "title": "Associate Data Scientist",
+        "url": "https://dealertire.wd5.myworkdayjobs.com/en-US/dealertirellc-careers/job/Remote-California/Associate-Data-Scientist_R13774",
+        "before": {
+          "locations": [
+            "Remote - California, USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Remote - California, USA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "e10fd6a82508",
+        "company": "Laminar",
+        "title": "Junior Machine Learning Engineer - ML - Developer",
+        "url": "https://jobs.lever.co/runlaminar/827f30da-67cd-4274-91e7-87fb12019a23/apply",
+        "before": {
+          "locations": [
+            "Somerville, MA / Boston, MA",
+            "Boston, MA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Somerville, MA / Boston, MA",
+            "Boston, MA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "692bce35f139",
+        "company": "TikTok",
+        "title": "CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD",
+        "url": "https://lifeattiktok.com/search/7688653987118106933",
+        "before": {
+          "locations": [
+            "Singapore"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Singapore",
+            "Singapore, Singapore, Singapore"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "a4fb3c9b808a",
+        "company": "TikTok",
+        "title": "US Ecosystem Analyst Graduate - LLM/Enforcement - TikTok LIVE - 2026 Start",
+        "url": "https://lifeattiktok.com/search/7687813753283332357",
+        "before": {
+          "locations": [
+            "Los Angeles, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Los Angeles, CA",
+            "Los Angeles, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "38d7547ed0f7",
+        "company": "Rover",
+        "title": "Entry Level Software Engineer, Recommendations",
+        "url": "https://jobs.lever.co/rover/303b3b2f-9679-4a77-8908-456e29240486",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "e2472c600048",
+        "company": "VTG",
+        "title": "Data Scientist I",
+        "url": "https://internal-vtgdefense.icims.com/jobs/9560/data-scientist-i/job",
+        "before": {
+          "locations": [
+            "Chantilly, VA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Chantilly, VA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "2f5f82f1e671",
+        "company": "VTG",
+        "title": "Data Scientist I",
+        "url": "https://careers-vtgdefense.icims.com/jobs/9560/job",
+        "before": {
+          "locations": [
+            "Chantilly, VA"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Chantilly, VA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "e47803c53932",
+        "company": "Cirrus Logic",
+        "title": "AI Applications Engineer",
+        "url": "https://jobs.eu.lever.co/cirrus/39e72f1c-e12b-4395-8f42-7e23b4928e98",
+        "before": {
+          "locations": [
+            "Austin, TX"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Austin, TX"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "36859b29016c",
+        "company": "dentsu",
+        "title": "AI Engineer",
+        "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/dan_global/job/Chicago---N-State/AI-Engineer_R1131381",
+        "before": {
+          "locations": [
+            "Remote - Chicago, IL +2"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Remote - Chicago, IL +2"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "dea905424271",
+        "company": "Caterpillar",
+        "title": "Data Scientist / Technical Analyst",
+        "url": "https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Chicago-Illinois/Data-Scientist---Technical-Analyst_R0000392872",
+        "before": {
+          "locations": [
+            "Chicago, IL +3"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "Chicago, IL +3"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "b19ce96c5e9d",
+        "company": "Layup Parts",
+        "title": "Machine Learning Engineer",
+        "url": "https://jobs.lever.co/layup/024d2772-e251-4cdf-9b12-0cd919390b8e",
+        "before": {
+          "locations": [
+            "Huntington Beach, CA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Huntington Beach, CA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "c5efe0d1497b",
+        "company": "Field AI",
+        "title": "3D Machine Learning Engineer",
+        "url": "https://jobs.lever.co/field-ai/b600a2ab-cff1-4b8f-9940-4bd851c05e37",
+        "before": {
+          "locations": [
+            "Irvine, CA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Irvine, CA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "aee64f7d12d8",
+        "company": "Shield AI",
+        "title": "Software Engineer II, Autonomy Behavi...",
+        "url": "https://jobs.lever.co/shieldai/b682f55e-ca09-444b-8251-38422567ada8",
+        "before": {
+          "locations": [
+            "Boston, MA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Boston, MA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "56f7ee924035",
+        "company": "TikTok",
+        "title": "Research Scientist Graduate - Conversational AI",
+        "url": "https://lifeattiktok.com/search/7670681152383813893",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "eeb74369ef66",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer - E-Commerce Knowledge Graph",
+        "url": "https://lifeattiktok.com/search/7676647728043280645",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "d5e9b309994e",
+        "company": "Hewlett Packard Enterprise",
+        "title": "Data Science Graduate",
+        "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Spring-Texas-United-States-of-America/Data-Science-Graduate_1213631-1",
+        "before": {
+          "locations": [
+            "Spring, TX +9"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Spring, TX +9"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "345ab591ccf9",
+        "company": "TikTok",
+        "title": "LLM Agents Platform R&D Graduate - AI Innovation Center - 2027 Start - PhD",
+        "url": "https://lifeattiktok.com/search/7677848679684655413",
+        "before": {
+          "locations": [
+            "Singapore"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Singapore",
+            "Singapore, Singapore, Singapore"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "81e0d3921b03",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - PhD",
+        "url": "https://lifeattiktok.com/search/7676650760662157621",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "34284503a532",
+        "company": "Lilly",
+        "title": "Translational Data Scientist - Multi-Omics & Target Biology",
+        "url": "https://lilly.wd115.myworkdayjobs.com/en-US/lly/job/US-Boston-MA/Translational-Data-Scientist--Multi-Omics---Target-Biology_R-110354",
+        "before": {
+          "locations": [
+            "Boston, MA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Boston, MA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "bb99d27bf1d7",
+        "company": "TikTok",
+        "title": "Research Scientist/Engineer – Neural Graphics and World Models Graduate - Engine & Tools",
+        "url": "https://lifeattiktok.com/search/7668831188103481605",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "8f0bcb632983",
+        "company": "Radian",
+        "title": "Data Scientist I - MIRS - Hybrid - at least 3 days in NYC office",
+        "url": "https://compass.wd501.myworkdayjobs.com/en-US/radian_external_career_site/job/New-York-NY/Data-Scientist-I--MIRS--Hybrid---at-least-3-days-in-NYC-office-_R20260095",
+        "before": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "6a2740381d59",
+        "company": "TikTok",
+        "title": "Data Scientist - PGC - TikTok",
+        "url": "https://lifeattiktok.com/search/7673215338318367029",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "0e04913a56c4",
+        "company": "TikTok",
+        "title": "LLM Post-Training Engineer Graduate - Research & Product",
+        "url": "https://lifeattiktok.com/search/7673672141012093189",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "0e51182b81a2",
+        "company": "TikTok",
+        "title": "Data Science Graduate - Advertisement Team",
+        "url": "https://lifeattiktok.com/search/7673232905797880069",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "7ec9835d6ca8",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - E-Commerce Governance - PhD",
+        "url": "https://lifeattiktok.com/search/7672928557537954053",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "0f08e3250c97",
+        "company": "TikTok",
+        "title": "Large Language Model Post-training Engineer Graduate - Research & Product",
+        "url": "https://lifeattiktok.com/search/7670285949976201477",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "d5011b956601",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Mall - PhD",
+        "url": "https://lifeattiktok.com/search/7672883737036654853",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "a97905cfc1a3",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation - PhD",
+        "url": "https://lifeattiktok.com/search/7672877778696407301",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "26d121b4eae9",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation - PhD",
+        "url": "https://lifeattiktok.com/search/7672879948538284341",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "6a35f702da6a",
+        "company": "TikTok",
+        "title": "Software Engineer Graduate - Recommendation",
+        "url": "https://lifeattiktok.com/search/7672517471946000645",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "6076f993370a",
+        "company": "TikTok",
+        "title": "Research Scientist New Grad - TikTok Recommendation",
+        "url": "https://lifeattiktok.com/search/7663389956951918853",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "56e5684330af",
+        "company": "TikTok",
+        "title": "Research Engineer Graduate - Agentic Arch - PhD",
+        "url": "https://lifeattiktok.com/search/7669824148794575109",
+        "before": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "5f64a7bd7836",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - Brand Ads",
+        "url": "https://lifeattiktok.com/search/7668698260232702261",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "2e5c32ef933b",
+        "company": "TikTok",
+        "title": "Research Scientist - Monetization Technology - Business Integrity",
+        "url": "https://lifeattiktok.com/search/7667770207780194613",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "a9727e1f38f7",
+        "company": "TikTok",
+        "title": "Graduate Machine Learning Engineer",
+        "url": "https://lifeattiktok.com/search/7669702699627661573",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "3b462b57222f",
+        "company": "TikTok",
+        "title": "Machine Learning Scientist Graduate - Trust and Safety",
+        "url": "https://lifeattiktok.com/search/7665985896410368261",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "e909070d1045",
+        "company": "TikTok",
+        "title": "AI Engineer Graduate (Client Arch) - 2027 Start",
+        "url": "https://lifeattiktok.com/search/7664978367107713333",
+        "before": {
+          "locations": [
+            "San Jose, California, United States of America",
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, California, United States of America",
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "fea551cdffc3",
+        "company": "Booz Allen",
+        "title": "Artificial Intelligence Engineer",
+        "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Atlanta-GA/Artificial-Intelligence-Engineer_R0233274",
+        "before": {
+          "locations": [
+            "Atlanta, GA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Atlanta, GA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "7130aee04509",
+        "company": "Salesforce",
+        "title": "Software Engineer - Machine Learning - SWE II & SWE I",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineer--Machine-Learning--Senior--SWE-II---SWE-I-_JR328085-1",
+        "before": {
+          "locations": [
+            "California, USA +10"
+          ],
+          "active": true,
+          "status": "unknown"
+        },
+        "after": {
+          "locations": [
+            "California, USA +10"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "f5fd6fcb3748",
+        "company": "Equifax",
+        "title": "Generative AI Engineer",
+        "url": "https://equifax.wd5.myworkdayjobs.com/en-US/external/job/USA---Atlanta---One-Atlantic-Center/Generative-AI-Engineer_J00178093",
+        "before": {
+          "locations": [
+            "Atlanta, GA +1"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Atlanta, GA +1"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "d359fcfc5829",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate (TikTok BRIC Singapore) - 2027 Start",
+        "url": "https://lifeattiktok.com/search/7669769460664174901",
+        "before": {
+          "locations": [
+            "Singapore",
+            "Singapore, Singapore, Singapore"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Singapore, Singapore, Singapore"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "3903c4224e5e",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - Performance Monetization",
+        "url": "https://lifeattiktok.com/search/7669691057987520773",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "be9234d3d2cc",
+        "company": "TikTok",
+        "title": "Research Engineer Graduate - Agentic Arch - PhD",
+        "url": "https://lifeattiktok.com/search/7669824354636613941",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "a8b596d23ecf",
+        "company": "TikTok",
+        "title": "Research Engineer Graduate - Monetization Technology - Business Integrity",
+        "url": "https://lifeattiktok.com/search/7667769079948347701",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "c6d061e58ffc",
+        "company": "TikTok",
+        "title": "Machine Learning Scientist New Grad - Recommendation",
+        "url": "https://lifeattiktok.com/search/7663389363824773381",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "7ec9290fe0ab",
+        "company": "TikTok",
+        "title": "Research Engineer New Grad - Multiple Teams",
+        "url": "https://lifeattiktok.com/search/7667767820142643461",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "207a32fe6c9e",
+        "company": "TikTok",
+        "title": "Research Scientist New Grad - Recommendation",
+        "url": "https://lifeattiktok.com/search/7663388039600883973",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "b11b8e787516",
+        "company": "TikTok",
+        "title": "Machine Learning Engineer Graduate - Data Search Basic Ranking",
+        "url": "https://lifeattiktok.com/search/7667344111675246901",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "a81e142092a2",
+        "company": "TikTok",
+        "title": "Research Scientist New Grad - Trust and Safety",
+        "url": "https://lifeattiktok.com/search/7665973724622342453",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "ad7870b779b4",
+        "company": "TikTok",
+        "title": "Machine Learning Scientist New Grad - Trust and Safety",
+        "url": "https://lifeattiktok.com/search/7665989163791403269",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA",
+            "San Jose, California, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "bfadda216b10",
+        "company": "TikTok",
+        "title": "Research Scientist New Grad - Trust and Safety",
+        "url": "https://lifeattiktok.com/search/7665977123255896325",
+        "before": {
+          "locations": [
+            "Seattle, WA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "Seattle, WA",
+            "Seattle, Washington, United States of America"
+          ],
+          "active": true,
+          "status": "live"
+        }
+      },
+      {
+        "id": "166ba01e7a00",
+        "company": "Arizent",
+        "title": "Data & AI Engineer",
+        "url": "https://jobs.ashbyhq.com/arizent/5f246f2b-8cd1-41ec-916c-9ed37a6b07a5",
+        "before": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "New York City, NY"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      },
+      {
+        "id": "0814105f385d",
+        "company": "CrowdStrike",
+        "title": "Engineer I - Data Scientist - New Grad - Hybrid",
+        "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Engineer-I--Data-Scientist---New-Grad--Hybrid-_R29382-1",
+        "before": {
+          "locations": [
+            "Sunnyvale, CA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "Sunnyvale, CA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "dc0179f771e0",
+        "company": "GDIT",
+        "title": "Human Performance Data Scientist I",
+        "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Human-Performance-Data-Scientist-I_RQ210954",
+        "before": {
+          "locations": [
+            "USA"
+          ],
+          "active": true,
+          "status": "closed"
+        },
+        "after": {
+          "locations": [
+            "USA"
+          ],
+          "active": true,
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "6083c32a5488",
+        "company": "TikTok",
+        "title": "Research Scientist Graduate - Compute Platform - Database Acceleration",
+        "url": "https://lifeattiktok.com/search/7631070662808160565",
+        "before": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "live"
+        },
+        "after": {
+          "locations": [
+            "San Jose, CA"
+          ],
+          "active": true,
+          "status": "closed"
+        }
+      }
+    ],
+    "newTexasSourceRecordsReviewed": 3,
+    "newRemotePotentialTexasEmployersReviewed": 2,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "id": "Talkdesk-8400416",
+        "classification": "official-experience-rejection",
+        "source": "https://job-boards.greenhouse.io/talkdesk2/jobs/8400416",
+        "result": "Official USremote page with application form: AIagent templates/integrations/evaluation/labs, minimum1–5years software/solutions experience; projects/internships counting does not waive minimum1year. Travelupto15%,base126000–189000. SponsorshipanswerYes not automaticdisqualification but OPT/STEM/I983/start/Texas details unverified. Fails strict experience; no notification."
+      },
+      {
+        "id": "TexasCapital-JR106399",
+        "classification": "official-indexed-experience-rejection",
+        "source": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/AI-Engineer_JR106399",
+        "result": "Matching officialindexed JD Richardson fulltime MLmodels/agenticAI, requires2–3years hands-on MLdevelopment. Directpage zero readablelines; indexeddeadlineDec3 not proof of currentacceptance. Experiencefails; start/OPT-STEM/I983/pay/upgrade not established. No notification/addition."
+      },
+      {
+        "id": "GMFinancial-260225",
+        "classification": "official-indexed-experience-rejection",
+        "source": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260225/",
+        "result": "Matching officialindexed CybersecurityAI_MLEngineer JD Irving/Arlingtonhybrid fulltime, securitytelemetry/threatdetection MLdeployment. WorkExperience lists1–5years cybersecurity/infosec/datascience (separate preferred1–5business and1–3securityML bullets). Fails minimumexperience gate. No visasponsorship does not itself prove OPTineligible; OPT/STEM/start unverified. Directpage has no readablelines, acceptance not fullyverified."
+      },
+      {
+        "id": "AppliedSystems-7996",
+        "classification": "official-indexed-experience-rejection",
+        "source": "https://careers-appliedsystems.icims.com/jobs/7996/data-scientist/job",
+        "result": "Matching officialindexed JD USremoteDataScientist predictive/productionML andRAG/agenticAI, requires2+yearsDS/ML. Directopen inaccessible. Fails experience; Texas/start/OPT-STEM/liveacceptance unverified. No addition/notification."
+      },
+      {
+        "id": "SpaceX-8658738002",
+        "classification": "official-location-experience-rejection",
+        "source": "https://job-boards.greenhouse.io/spacex/jobs/8658738002?gh_jid=8658738002",
+        "result": "Source re-added alternateAppliedAI record with Bastropamonglocations, but exactofficial page identifies Starbase, onsite, minimum1+fullstack and ITARprotectedcategories/orStateDepartmentauthorization. Page has Applyform. Location/experiencefail; no F1compatibility inferred. Removed8658737002 is distinct and not inferredclosed."
+      },
+      {
+        "id": "NorthMark-R13431",
+        "classification": "source-status-change-not-confirmed",
+        "source": "https://northmark.wd108.myworkdayjobs.com/en-US/nms/job/Dallas-TX/AI-Engineer-I_R13431",
+        "result": "ThirdpartyDallasrecord changed verificationlive-to-closed. Exactofficialpagezero readablelines; no verifiedclosure. Existinglocalrejection retained; no status/application/archive mutation. Priorno-sponsorship wording not newly treated as automaticF1bar."
+      },
+      {
+        "id": "Mayo-396632-396633",
+        "classification": "source-outside-target-primary-unavailable",
+        "source": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/396632",
+        "result": "Newsource duplicates AssociateAI/ML andAI/MLengineer list RochesterMN; both exactofficialURLs attempted inaccessible. No verifiedTexasremote orothereligibility; no recommendation."
+      }
+    ],
+    "coverage": "Incremental scan of three completeSimplifyrawdiffs/twoREADMEcomparisons plusfullTarbaseline/currentdata comparison.41newTarIDs and123source-metadatachanges triaged forDallas/Austin/USremote, withnewTexas/remote primarychecks andNorthMarkstatusattempt. Othernewrecords outside-target/duplicates/companyexcluded; Gartnerexcluded retained. Not exhaustive335-record/all-company ATS revalidation. Original post-May2027,zero-minimumexperience,OPT-STEM,hardware,company exclusions,Ryanupgrade,dedup rules retained.20pending candidates retained. No scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No fully verified new actionable opening passes all original hard gates and clearly improves on Ryan."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-eligible-new-role-or-opening-status-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T12:38:25Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
