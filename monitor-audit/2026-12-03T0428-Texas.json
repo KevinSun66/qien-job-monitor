@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T10:28:22Z",
+  "checkedAt": "2026-12-03T10:29:23Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "74491ebc2b3952c88316dcccbd08bf65e5fa63bf",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-03T0342-Texas.json",
+      "sha": "c860559440302a3f239bce8f6b004b369609ad88",
+      "synced": true,
+      "lastSuccessfulWriteAt": "2026-12-03T09:43:49Z",
+      "verifiedFinalCommit": "74491ebc2b3952c88316dcccbd08bf65e5fa63bf"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main directory lookup NOT_FOUND404 on readable repository/main files/audit. No job-discovery workflow verified. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted and inaccessible; both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "a31b91516529167b119f213681dbfa80fea2748d",
+      "readmeSha": "f1363d52808dfb87d04d80f2f0bda1781cfc86a4",
+      "latestReadmeCommit": "aad42762dde1a7de7dda2605e00f85f1c05520e1",
+      "latestRawCommit": "59208e793b671fecbe91df4d9cab5d6d434ed829",
+      "rawCommitsInspected": [
+        "59208e793b671fecbe91df4d9cab5d6d434ed829"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 578,
+        "after": 577,
+        "added": [],
+        "removed": [
+          "https://job-boards.eu.greenhouse.io/thgingenuity/jobs/4975587101?utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 192,
+        "after": 192,
+        "added": [],
+        "removed": []
+      },
+      "rawAddedRecords": 1,
+      "sourceActiveFlagChanges": 3,
+      "result": "Complete raw diff adds Groundswell TechnicalConsultant CampusEntry JR101106 McLeanVA; reactivates ElevenLabs2d0016e0 ForwardDeployedEngineer; makes AeroVironment embedded9055 and THGJuniorDS4975587101 inactive. Source flags not official closures/reopenings; no local335record matches for new/reactivated lead."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "458eb3e6bb617d023ef64feaf857e1272593c62a",
+      "readmeSha": "458eb3e6bb617d023ef64feaf857e1272593c62a",
+      "latestCommit": "07299f7b69b6a2be015c270edd4d505cce1c6cd5",
+      "urlDelta": {
+        "before": 464,
+        "after": 464,
+        "added": [],
+        "removed": []
+      }
+    },
+    "newTexasLeadsReviewed": 0,
+    "newOutsideTargetLeadsReviewed": 1,
+    "existingOrPreviouslySeenLeadsRechecked": 1,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "id": "ElevenLabs-2d0016e0-3cc2-4ec7-b164-bc2b83990fb6",
+        "classification": "official-location-exclusion",
+        "source": "https://elevenlabs.io/careers/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6/forward-deployed-engineer-software-engineer-united-kingdom",
+        "result": "Official employer page readable with ApplyNow; fulltime FDE building customer integrations. Remote limited to UK, London preferred; customer onsite travel expected. Studentclub/project customer experience accepted, Python/software/API skills required, no numeric minimum1+ shown. Fails Dallas/Austin/Texas gate. Post-May2027 start/OPT-STEM/pay/clearRyanupgrade not established; no recommendation or addition. Ashbyendpoint inaccessible; employer page recovered via exactIDsearch."
+      },
+      {
+        "id": "Groundswell-JR101106",
+        "classification": "source-outside-target",
+        "source": "https://groundswell.wd12.myworkdayjobs.com/groundswell/job/McLean-VA/Technical-Consultant--Campus-Recruiting---Entry-Level-_JR101106",
+        "result": "Only new source record campusentry TechnicalConsultant McLeanVA; no verifiedTexas/coreAppliedAI role. Source triage outside target, not verifiedJD/openstate; no addition or notification."
+      }
+    ],
+    "coverage": "Incremental scan of one complete raw diff/two fresh READMEs/recentcommits since03:42CST audit, plus official verification of reactivated ElevenLabslead. One newMcLeanVA record and three source flags triaged. Not exhaustive335-record/all-employer ATS revalidation. Original Dallas/Austin/post-May2027/minimum-experience/OPT-STEM/company exclusions/hardware/Ryan-upgrade/dedup rules retained.21pending candidates preserved. Applicationstates/JDarchives unchanged; no scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No fully verified new actionable opening passes all original hard gates and clearly improves on Ryan."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T09:43:49Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
