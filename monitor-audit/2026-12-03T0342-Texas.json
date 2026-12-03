@@ -124,8 +124,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -151,8 +151,11 @@
       "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
       "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-03T08:42:02Z",
+    "lastSuccessfulWriteAt": "2026-12-03T09:43:35Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "4e1f6c181c44666c2fbf8526c9cc70cf6a74e80d",
+      "verifiedAuditBlob": "13ef7722f3d5c683cc741a3940d552915e450362"
+    }
   }
 }
