@@ -125,8 +125,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -157,8 +157,11 @@
         "resolution": "Rejected for official-indexed mandatory February1,2027 start; retained in this audit, no history deleted."
       }
     ],
-    "lastSuccessfulWriteAt": "2026-12-03T00:22:38Z",
+    "lastSuccessfulWriteAt": "2026-12-03T02:06:18Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "4d828cd29d71c96b8c6294c942d7c7f4231b4755",
+      "verifiedAuditBlob": "56502059b28fdc83fa2fac65d73fc0a858a20d0d"
+    }
   }
 }
