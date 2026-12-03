@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T09:42:36Z",
+  "checkedAt": "2026-12-03T09:43:35Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "d281c97deb44c286cd106b2ee7bbe719186be890",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-03T0240-Texas.json",
+      "sha": "9974c7132b7190fc472bdd4606e92be367a7ef7e",
+      "synced": true,
+      "lastSuccessfulWriteAt": "2026-12-03T08:42:02Z",
+      "verifiedFinalCommit": "d281c97deb44c286cd106b2ee7bbe719186be890"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main directory lookup NOT_FOUND404 while main files/audit readable. No job-discovery workflow verified. Pages deployment is not job discovery."
+    },
+    "publishedPages": "Both deployed city URLs attempted and inaccessible; both main source pages freshly read."
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "49bad093c4e13d6fdbad8b3183b278dd3f609b7f",
+      "readmeSha": "a31b91516529167b119f213681dbfa80fea2748d",
+      "latestReadmeCommit": "3ee78a48289e0466f9a805bd3eded89dbeec8ff7",
+      "latestRawCommit": "46ef991b3a6fb3706a0ca5c86d2d0c5186274ad5",
+      "rawCommitsInspected": [
+        "3f19d5894b4fdf2ec061c8afb57e2e25a00e8797",
+        "46ef991b3a6fb3706a0ca5c86d2d0c5186274ad5"
+      ],
+      "emptyCommitsVerified": [
+        "3f19d5894b4fdf2ec061c8afb57e2e25a00e8797"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 578,
+        "after": 578,
+        "added": [],
+        "removed": []
+      },
+      "metroDelta": {
+        "before": 192,
+        "after": 192,
+        "added": [],
+        "removed": []
+      },
+      "rawAddedRecords": 1,
+      "sourceActiveFlagChanges": 1,
+      "historicalInactiveSourceRecordsRemoved": 5,
+      "result": "Two complete raw responses: one empty; other adds Cummins InstrumentationEngineeringTechnician2441434 ColumbusIN hardware, makes Euromonitor freelanceBE2C1A4C98 inactive, removes five already-inactive UK Sainsburys/JPM records. No Texas/remote newlead; source flags/deletions not official closures."
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "458eb3e6bb617d023ef64feaf857e1272593c62a",
+      "readmeSha": "458eb3e6bb617d023ef64feaf857e1272593c62a",
+      "latestCommit": "07299f7b69b6a2be015c270edd4d505cce1c6cd5",
+      "urlDelta": {
+        "before": 464,
+        "after": 464,
+        "added": [],
+        "removed": []
+      }
+    },
+    "newTexasLeadsReviewed": 0,
+    "newOutsideTargetLeadsReviewed": 1,
+    "existingOrPreviouslySeenLeadsRechecked": 1,
+    "newVerifiedEligibleListings": 0,
+    "verifiedStatusChanges": 0,
+    "observations": [
+      {
+        "id": "Cummins-2441434",
+        "classification": "source-outside-target-hardware",
+        "source": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441434",
+        "result": "Only new source record InstrumentationEngineeringTechnician ColumbusIN, hardware category; source triage outside location and role scope. No claim of verifiedJD/openstate, no recommendation or addition."
+      },
+      {
+        "id": "SpaceXGlobal-8968065002",
+        "classification": "pending-primary-JD-unavailable",
+        "source": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002",
+        "result": "Existing remote AI Tutor AppliedMath candidate rechecked; exact official endpoint inaccessible, exact-ID primary-domain search no matching readableJD. Texas/fulltime/coreAI-vs-tutoring/degree/minimumexperience/post-May2027start/OPT-STEM-I983/liveacceptance/Ryanupgrade unresolved. Retained pending, no addition/notification."
+      }
+    ],
+    "coverage": "Incremental scan of two complete raw commit responses and two fresh READMEs/recentcommits since02:40CST audit, plus one pending primary-JD check. One new outside-target hardware record, one source inactiveflag andfive historical UKsource deletions. Not exhaustive335-record/all-employer ATS revalidation. Original Dallas/Austin/post-May2027/minimum-experience/OPT-STEM/company exclusions/hardware/Ryan-upgrade/dedup rules retained.21pending candidates preserved. Applicationstates/JDarchives unchanged; no scraper."
+  },
+  "screening": {
+    "qualifiedCandidates": 0,
+    "notificationCandidates": 0,
+    "result": "No fully verified new actionable opening passes all original hard gates and clearly improves on Ryan."
+  },
+  "changes": {
+    "jobsJsonChanged": false,
+    "dallasPageChanged": false,
+    "austinPageChanged": false,
+    "archivesChanged": false,
+    "applicationStatusesChanged": false,
+    "addedRecords": 0,
+    "deletedRecords": 0,
+    "statusChanges": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-data-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "NVIDIA-JR2030928 official JD/degree/experience/Texas/open/start/OPT-STEM/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T08:42:02Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
