@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T15:17:45Z",
+  "checkedAt": "2026-12-03T15:19:24Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "820093948e34998e2ec1a67f7c1c0a40a0a01dda",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-03T0833-Texas.json",
+      "sha": "e5bde3be99c4adefa96b8b87cc1c712d0b5e69f2",
+      "synced": true,
+      "verifiedFinalCommit": "820093948e34998e2ec1a67f7c1c0a40a0a01dda",
+      "verifiedFinalCommitAt": "2026-12-03T14:35:36Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main path NOT_FOUND404 on readable repository. No job-discovery workflow verified; Pages deployment is not job discovery."
+    },
+    "publishedPages": {
+      "dallas": "attempted-inaccessible",
+      "austin": "attempted-inaccessible",
+      "sourcePages": "both freshly read from main"
+    }
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "90e2ef0cfa84d30b7e41be0dab6380f2980334a3",
+      "readmeSha": "856280a1c3b2a4671a75ec8a1991a173113fd3ef",
+      "latestReadmeCommit": "e995ff56493f5a491c4584ee4e2a67405100887e",
+      "latestRawCommit": "6c8ff0574fd6e222dc6824471943967178ac1103",
+      "rawCommitsInspected": [
+        "6c8ff0574fd6e222dc6824471943967178ac1103"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 576,
+        "after": 576,
+        "added": [],
+        "removed": []
+      },
+      "metroDelta": {
+        "before": 190,
+        "after": 190,
+        "added": [],
+        "removed": []
+      }
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "readmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "latestCommit": "dc10b52dc5878ac9275eed7a0fa560c2e56a86d3",
+      "unchangedSincePriorRun": true,
+      "uniqueApplyUrls": 477
+    },
+    "counts": {
+      "newUpstreamSourceRecords": 0,
+      "sourceActiveFlagChanges": 3,
+      "newVerifiedEligibleListings": 0,
+      "verifiedOpeningStatusChanges": 0,
+      "supplementalUnverifiedLeads": 2,
+      "notifications": 0,
+      "pendingCandidateVerification": 22
+    },
+    "observations": [
+      {
+        "id": "BakerHughes-R165866",
+        "result": "Source inactive to active, Electronic Engineer, Farnborough UK. Outside geography and hardware exclusion. Not a verified employer reopening; no local modification."
+      },
+      {
+        "id": "Huntington-R0077450",
+        "result": "Source active to inactive, Technology Delivery Analyst, Columbus OH. Outside target geography/role; no employer closure inferred."
+      },
+      {
+        "id": "Cummins-2443464",
+        "result": "Source active to inactive, Product Manager. No verified target applied AI role or employer closure; no mutation."
+      },
+      {
+        "id": "Honeywell-120511",
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511",
+        "result": "Exact official page attempted; zero readable lines. Opening, duties, Texas, experience, post-May2027 start, OPT/STEM/I983 and upgrade remain pending."
+      },
+      {
+        "id": "Wise-jid4490",
+        "url": "https://wise.jobs/job/graduate-data-scientist-in-austin-jid-4490",
+        "result": "Official exact page freshly opened: vacancy expired. Existing local closed status retained despite thirdparty open claims; no change."
+      },
+      {
+        "id": "Brillio-21202",
+        "url": "https://careers.brillio.com/job-details/?job-id=21202",
+        "result": "Official page with Apply link: Coppell onsite, 0-2 years including internships/projects, fullstack applications and agents. Salary75000-90000; OPT/STEM/I983 and post-May2027 start not disclosed. Does not establish clear Ryan upgrade. Same role already archived; no duplicate addition or notice."
+      },
+      {
+        "id": "Virtusa-Dallas-AIEngineer-unresolved",
+        "source": "https://jobs.latitude.so/jobs/781540559-ai-engineer",
+        "result": "Secondary Dallas0-2 AI/ML/GenAI listing found in supplemental search. Official-domain searches did not identify an exact official requisition. Cannot verify live opening, exact minimum experience/duties, start, OPT/STEM/I983, client/employment/pay or Ryan upgrade. Audit pending only; no jobs.json addition."
+      },
+      {
+        "id": "HeartCentrix-JuniorAIEngineer-unresolved",
+        "source": "https://getfirsthire.com/jobs/cfeca1a66668d88533fff6438823d8328538abb6873fdba030cfb7a8dca5ff0b",
+        "officialCareers": "https://heartcentrix.com/find-a-job/",
+        "result": "Secondary DFW0-2 JuniorAIEngineer listing not in current335 local records. Official company/careers pages opened, careers redirects to LinkedIn ExploreRoles; exact official requisition/JD unverified. Thirdparty H1B history not proof of OPT/STEM/I983 eligibility. Live status, duties, employment/client, experience, post-May2027 start, pay and Ryan upgrade unresolved. Audit pending only."
+      }
+    ],
+    "coverage": "Fresh main jobs, Dallas/Austin source pages, latest audit+commit and workflows path; both upstream READMEs/recent commits and complete new Simplify raw diff; supplemental current Dallas/Austin searches followed by official-domain searches and exact primary checks. No full335-record/all-ATS revalidation. Both deployed Pages URLs inaccessible. Honeywell exact JD zero readable lines. No scraper or application/old-record mutations."
+  },
+  "screening": {
+    "qualifiedNewRoles": 0,
+    "verifiedStatusChanges": 0,
+    "notify": false,
+    "rules": "Preserve existing Dallas/DFW-Austin, post-May2027 start, zero minimum experience (explicit minimum 1+ fails), F1 OPT/STEM OPT/I983 verification, citizenship/GC-only exclusions, hardware/embedded/firmware exclusions, existing company exclusions, Ryan Associate Data Scientist return-offer baseline, applied status/JD archives and dedup rules. No sponsorship alone does not prove OPT eligibility or exclusion.",
+    "pendingCandidateCount": 22
+  },
+  "changes": {
+    "jobsJson": false,
+    "dallasPage": false,
+    "austinPage": false,
+    "archives": false,
+    "applicationStatuses": false,
+    "deletedRecords": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-eligible-new-role-or-opening-status-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade",
+      "Virtusa-Dallas-AIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade",
+      "HeartCentrix-JuniorAIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T14:35:36Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
