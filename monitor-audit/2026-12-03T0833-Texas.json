@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "monitor": "Qien Texas Applied AI/ML/Data Science",
+  "startedAt": "2026-12-03T14:33:01Z",
+  "checkedAt": "2026-12-03T14:35:21Z",
+  "repository": "KevinSun66/qien-job-monitor",
+  "branch": "main",
+  "repositorySnapshotBefore": {
+    "headCommit": "8d57bb82db0b7af8b6946aa3d048cd2612cf60ce",
+    "jobs": {
+      "path": "jobs.json",
+      "sha": "36233a5464fc1721d1a41ee2bd81e22ee1250f78",
+      "count": 335,
+      "updatedAt": "2026-11-16T11:29:04Z"
+    },
+    "pages": {
+      "dallas": {
+        "path": "index.html",
+        "sha": "971f257a9e5560f5bec0e686d4f6fc10e0b7464c"
+      },
+      "austin": {
+        "path": "austin.html",
+        "sha": "e66fd23f929add492622813acbdb373e4b3021d1"
+      }
+    },
+    "latestAudit": {
+      "path": "monitor-audit/2026-12-03T0806-Texas.json",
+      "sha": "d5ae04cc892636708de51583177a7531a412d1f9",
+      "synced": true,
+      "verifiedFinalCommit": "8d57bb82db0b7af8b6946aa3d048cd2612cf60ce",
+      "verifiedFinalCommitAt": "2026-12-03T14:08:50Z"
+    },
+    "workflows": {
+      "path": ".github/workflows",
+      "exists": false,
+      "result": "Fresh main path returned NOT_FOUND404 while main files and audits were readable. No job-discovery workflow verified. GitHub Pages deployment is not job discovery."
+    },
+    "publishedPages": {
+      "dallas": "attempted-inaccessible",
+      "austin": "attempted-inaccessible",
+      "sourcePages": "both freshly read on main"
+    }
+  },
+  "discovery": {
+    "upstream": {
+      "repository": "SimplifyJobs/New-Grad-Positions",
+      "branch": "dev",
+      "baselineReadmeSha": "15952d1b0e3bc46b0097763a1a4a7a305624d32f",
+      "readmeSha": "90e2ef0cfa84d30b7e41be0dab6380f2980334a3",
+      "latestReadmeCommit": "dbcbe05b334363f6b371342e2341dd5f4b02f286",
+      "latestRawCommit": "dca1c2845ba8933f6f24e46808f03b3d494af88b",
+      "rawCommitsInspected": [
+        "dca1c2845ba8933f6f24e46808f03b3d494af88b"
+      ],
+      "rawCommitsUninspected": [],
+      "urlDelta": {
+        "before": 577,
+        "after": 576,
+        "added": [],
+        "removed": [
+          "https://careers.ocadogroup.com/jobs/details?gh_jid=5018802101&gh_jid=5018802101&utm_source=Simplify&ref=Simplify"
+        ]
+      },
+      "metroDelta": {
+        "before": 192,
+        "after": 190,
+        "added": [],
+        "removed": [
+          "<tr>\n<td><strong><a href=\"https://simplify.jobs/c/Visa?utm_source=GHList&utm_medium=company\">🔥 Visa</a></strong></td>\n<td>Software Engineer – New College Grad</td>\n<td>Austin, TX</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>",
+          "<tr>\n<td>↳</td>\n<td>Software Engineer – New College Grad 🛂</td>\n<td>Austin, TX</td>\n<td>🔒</td>\n<td>AGE</td>\n</tr>"
+        ]
+      }
+    },
+    "sourceDelta": {
+      "repository": "Tar-ive/ML_Newgrad_2027",
+      "branch": "main",
+      "baselineReadmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "readmeSha": "b3e766b43d2be8b593b4e84fde40fe4de657fb98",
+      "latestCommit": "dc10b52dc5878ac9275eed7a0fa560c2e56a86d3",
+      "unchangedSincePriorRun": true,
+      "uniqueApplyUrls": 477
+    },
+    "counts": {
+      "newSourceRecords": 0,
+      "sourceActiveFlagChanges": 2,
+      "historicalInactiveSourceRecordsRemoved": 23,
+      "newVerifiedEligibleListings": 0,
+      "verifiedOpeningStatusChanges": 0,
+      "notifications": 0,
+      "pendingCandidateVerification": 20
+    },
+    "observations": [
+      {
+        "id": "AutoOwners-R_14525",
+        "result": "Source active true to false. Lansing MI Business Intelligence Developer; outside target location and role. Not an official closure verification; no local status change."
+      },
+      {
+        "id": "Ocado-5018802101",
+        "result": "Source active true to false and Apply link removed. Software Engineer New Grad; no verified target Applied AI role or employer closure; no local status change."
+      },
+      {
+        "id": "source-history-cleanup",
+        "result": "23 already-inactive historical source records removed, including two Visa Austin SWE records. This is not evidence of new closures; preserve all local records."
+      },
+      {
+        "id": "Cencora-R2613668",
+        "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668",
+        "result": "Exact official URL attempted this run and inaccessible. Current opening, exact duties, Texas eligibility, minimum experience, post-May2027 start, OPT/STEM/I983 and Ryan upgrade remain unverified. Retained pending; no notification."
+      }
+    ],
+    "coverage": "Incremental monitoring against latest successful audit: fresh main jobs, both city source pages, latest audit and commit, workflows path, both upstream READMEs/recent commits and complete new Simplify raw diff. Not a full 335-record/all-employer ATS revalidation. Both deployed Pages URLs and Cencora exact official JD attempted but inaccessible. No new scraper."
+  },
+  "screening": {
+    "qualifiedNewRoles": 0,
+    "verifiedStatusChanges": 0,
+    "notify": false,
+    "rules": "Preserve existing Dallas/DFW-Austin, post-May2027 start, zero minimum experience (explicit minimum 1+ fails), F1 OPT/STEM OPT/I983 verification, citizenship/GC-only exclusions, hardware/embedded/firmware exclusions, existing company exclusions, Ryan Associate Data Scientist return-offer baseline, applied status/JD archives and dedup rules. No sponsorship alone does not prove OPT eligibility or exclusion.",
+    "pendingCandidateCount": 20
+  },
+  "changes": {
+    "jobsJson": false,
+    "dallasPage": false,
+    "austinPage": false,
+    "archives": false,
+    "applicationStatuses": false,
+    "deletedRecords": 0
+  },
+  "githubWrites": {
+    "jobsJson": "not-attempted-no-verified-eligible-new-role-or-opening-status-change",
+    "dallasPage": "not-attempted",
+    "austinPage": "not-attempted",
+    "archives": "not-attempted",
+    "audit": "pending-write-and-readback",
+    "synced": false,
+    "pending": [],
+    "pendingVerification": [],
+    "pendingCandidateVerification": [
+      "Booz-R0253516 expanded locations/eligibility",
+      "Accenture-R00372691 start/OPT-STEM/Texaspay/travel/upgrade",
+      "Varsity-JR114516 official JD/location/AI/experience/start/OPT/upgrade",
+      "Microsoft-1970393557053863 identifiable official JD/location/eligibility",
+      "EideBailly-10092 live official acceptance/start/OPT/Texas/upgrade",
+      "RiseInternet-9204447887026_1 official opening/JD/core-AI/experience/start/OPT-STEM/pay/upgrade",
+      "UMB-R-9760 official JD/core-AI/Texas/open/experience/2027-start/OPT-STEM/pay/upgrade",
+      "Citi-261011134 2027start/OPT-STEM/experience-window/travel/acceptance/upgrade",
+      "PowerSchool-53182 official JD/Texas/coreAI/eligibility/upgrade",
+      "Toyota-10340953 official JD/coreAI/experience/start/OPT-STEM/upgrade",
+      "Affirm-8221921003 exact US JD/coreAI/Texas/start/OPT-STEM/upgrade",
+      "Gruve-5496553008 official JD/status/coreAI/Texas/eligibility/upgrade",
+      "Coco-c7f03bf4-2a9a-4b34-acd4-e770ad326f64 official JD/Texas/coreAI/eligibility/upgrade",
+      "Microsoft-1970393556914839 exact JD/Texas/experience/start/OPT-STEM",
+      "Honeywell-120511 official JD/open/Texas/remote/coreAI/experience/post-May2027-start/OPT-STEM/I983/upgrade",
+      "Mendix-cd55ab39-b30a-4b90-8881-52b8811c9dcf Dallas-Austin-hybrid/remote/post-May2027-start/OPT-STEM/I983/entry-Texas-pay/upgrade",
+      "Cotiviti-20757 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Gruve-5496454008 exact official JD/open/Texas/coreAI/experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "Cencora-R2613668 exact official JD/open/Texas/coreAI/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/upgrade",
+      "SpaceXGlobal-8968065002 exact official JD/open/full-time/core-AI-vs-tutoring/Texas/degree/minimum-experience/post-May2027-start/OPT-STEM/I983/Ryan-upgrade"
+    ],
+    "lastSuccessfulWriteAt": "2026-12-03T14:08:50Z",
+    "consecutiveWriteFailures": 0,
+    "evidence": {}
+  }
+}
