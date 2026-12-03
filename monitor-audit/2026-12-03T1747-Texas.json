@@ -461,8 +461,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -490,8 +490,11 @@
       "BCBST-R-52187 exact official JD/open/Texas-remote/direct-AI-ML-duties/minimum-experience/post-May2027-start/OPT-STEM/I983/pay/Ryan-upgrade",
       "Neurohire-EFA503D5EE exact official JD/open/fulltime/core-AI-vs-BI/degree/minimum-experience/Texas/post-May2027-start/OPT-STEM/I983/pay/Ryan-upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-03T22:15:12Z",
+    "lastSuccessfulWriteAt": "2026-12-03T23:49:34Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "b3ed8e2e693f0426a0c3104b6296a85903c4ec45",
+      "verifiedAuditBlob": "2289622e991f777187784cfed4e567face85e693"
+    }
   }
 }
