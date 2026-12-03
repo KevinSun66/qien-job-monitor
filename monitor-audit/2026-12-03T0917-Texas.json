@@ -146,8 +146,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -174,8 +174,11 @@
       "Virtusa-Dallas-AIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade",
       "HeartCentrix-JuniorAIEngineer exact official requisition/JD/open/experience/start/OPT-STEM/I983/pay/client/employment/Ryan-upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-03T14:35:36Z",
+    "lastSuccessfulWriteAt": "2026-12-03T15:19:25Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "a9500740e5ad84a2aa43fb6a338074a09d4c10eb",
+      "verifiedAuditBlob": "68e426614bf9106d7ae0d7b9afdafb96299e163b"
+    }
   }
 }
