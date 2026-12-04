@@ -272,8 +272,8 @@
     "dallasPage": "not-attempted",
     "austinPage": "not-attempted",
     "archives": "not-attempted",
-    "audit": "pending-write-and-readback",
-    "synced": false,
+    "audit": "succeeded-and-read-back",
+    "synced": true,
     "pending": [],
     "pendingVerification": [],
     "pendingCandidateVerification": [
@@ -304,8 +304,11 @@
       "FedExFreight-RC6650 exact official JD/open/coreAI/Texas/experience/start/OPT-STEM/I983/pay/Ryan-upgrade",
       "NVIDIA-JR2030766 exact official JD/open/software-AI-vs-hardware/Texas/experience/start/OPT-STEM/I983/pay/Ryan-upgrade"
     ],
-    "lastSuccessfulWriteAt": "2026-12-03T23:49:45Z",
+    "lastSuccessfulWriteAt": "2026-12-04T00:15:55Z",
     "consecutiveWriteFailures": 0,
-    "evidence": {}
+    "evidence": {
+      "verifiedAuditCommit": "6fede04285322582496c0cfbf931289686976558",
+      "verifiedAuditBlob": "b7a6874dd94114583ca2f645f95edea93db47b49"
+    }
   }
 }
